@@ -1,6 +1,6 @@
 {
   "system": "NGC 2546 Sector UZ-G d10-16",
-  "generatedAt": "2026-11-28T19:59:48.757688+00:00",
+  "generatedAt": "2026-11-29T07:23:04.193829+00:00",
   "minimumStoredDemand": 500,
   "commodities": {
     "Advanced Medicines": {
@@ -34,9 +34,9 @@
     "Aluminium": {
       "price": 3130,
       "station": "Saturn Ascending",
-      "demand": 388378,
+      "demand": 389376,
       "marketId": 4374632451,
-      "marketUpdated": "2026-11-28T13:48:07Z"
+      "marketUpdated": "2026-11-28T23:51:03Z"
     },
     "Animal Monitors": {
       "price": 1743,
@@ -76,9 +76,9 @@
     "Battle Weapons": {
       "price": 7446,
       "station": "Saturn Ascending",
-      "demand": 101025,
+      "demand": 101284,
       "marketId": 4374632451,
-      "marketUpdated": "2026-11-28T13:48:07Z"
+      "marketUpdated": "2026-11-28T23:51:03Z"
     },
     "Beer": {
       "price": 652,
@@ -105,13 +105,6 @@
       "price": 2979,
       "station": "Rival Monkeys Foundry",
       "demand": 178291,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
-    },
-    "Black Box": {
-      "price": 31082,
-      "station": "Rival Monkeys Foundry",
-      "demand": 4917,
       "marketId": 4388359171,
       "marketUpdated": "2026-11-04T03:51:43Z"
     },
@@ -167,9 +160,9 @@
     "Combat Stabilisers": {
       "price": 3462,
       "station": "Saturn Ascending",
-      "demand": 62383,
+      "demand": 62544,
       "marketId": 4374632451,
-      "marketUpdated": "2026-11-28T13:48:07Z"
+      "marketUpdated": "2026-11-28T23:51:03Z"
     },
     "Computer Components": {
       "price": 1037,
@@ -195,28 +188,21 @@
     "Copper": {
       "price": 1025,
       "station": "Saturn Ascending",
-      "demand": 1776627,
+      "demand": 1781195,
       "marketId": 4374632451,
-      "marketUpdated": "2026-11-28T13:48:07Z"
+      "marketUpdated": "2026-11-28T23:51:03Z"
     },
     "Crop Harvesters": {
       "price": 2783,
       "station": "Saturn Ascending",
-      "demand": 261694,
+      "demand": 262366,
       "marketId": 4374632451,
-      "marketUpdated": "2026-11-28T13:48:07Z"
+      "marketUpdated": "2026-11-28T23:51:03Z"
     },
     "Cryolite": {
       "price": 28340,
       "station": "Rival Monkeys Foundry",
       "demand": 661481,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
-    },
-    "Damaged Escape Pod": {
-      "price": 16932,
-      "station": "Rival Monkeys Foundry",
-      "demand": 5403,
       "marketId": 4388359171,
       "marketUpdated": "2026-11-04T03:51:43Z"
     },
@@ -237,9 +223,9 @@
     "Domestic Appliances": {
       "price": 1028,
       "station": "Saturn Ascending",
-      "demand": 193791,
+      "demand": 194291,
       "marketId": 4374632451,
-      "marketUpdated": "2026-11-28T13:48:07Z"
+      "marketUpdated": "2026-11-28T23:51:03Z"
     },
     "Emergency Power Cells": {
       "price": 2796,
@@ -279,16 +265,16 @@
     "Fruit and Vegetables": {
       "price": 793,
       "station": "Saturn Ascending",
-      "demand": 193825,
+      "demand": 194327,
       "marketId": 4374632451,
-      "marketUpdated": "2026-11-28T13:48:07Z"
+      "marketUpdated": "2026-11-28T23:51:03Z"
     },
     "Gallium": {
       "price": 26615,
       "station": "Saturn Ascending",
-      "demand": 170862,
+      "demand": 171301,
       "marketId": 4374632451,
-      "marketUpdated": "2026-11-28T13:48:07Z"
+      "marketUpdated": "2026-11-28T23:51:03Z"
     },
     "Goslarite": {
       "price": 14873,
@@ -346,13 +332,6 @@
       "marketId": 4388359171,
       "marketUpdated": "2026-11-04T03:51:43Z"
     },
-    "Hostages": {
-      "price": 34625,
-      "station": "Rival Monkeys Foundry",
-      "demand": 3314,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
-    },
     "Hydrogen Peroxide": {
       "price": 2983,
       "station": "Rival Monkeys Foundry",
@@ -363,9 +342,9 @@
     "Indium": {
       "price": 24935,
       "station": "Saturn Ascending",
-      "demand": 92875,
+      "demand": 93113,
       "marketId": 4374632451,
-      "marketUpdated": "2026-11-28T13:48:07Z"
+      "marketUpdated": "2026-11-28T23:51:03Z"
     },
     "Insulating Membrane": {
       "price": 11549,
@@ -412,9 +391,9 @@
     "Liquid oxygen": {
       "price": 2132,
       "station": "Saturn Ascending",
-      "demand": 803731,
+      "demand": 805798,
       "marketId": 4374632451,
-      "marketUpdated": "2026-11-28T13:48:07Z"
+      "marketUpdated": "2026-11-28T23:51:03Z"
     },
     "Liquor": {
       "price": 1145,
@@ -570,13 +549,6 @@
       "marketId": 4401113859,
       "marketUpdated": "2026-11-03T20:51:10Z"
     },
-    "Occupied Escape Pod": {
-      "price": 30371,
-      "station": "Rival Monkeys Foundry",
-      "demand": 4917,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
-    },
     "Olivine": {
       "price": 76754,
       "station": "Rival Monkeys Foundry",
@@ -601,21 +573,14 @@
     "Performance Enhancers": {
       "price": 7446,
       "station": "Saturn Ascending",
-      "demand": 111089,
+      "demand": 111372,
       "marketId": 4374632451,
-      "marketUpdated": "2026-11-28T13:48:07Z"
+      "marketUpdated": "2026-11-28T23:51:03Z"
     },
     "Periclase Dunite": {
       "price": 437348,
       "station": "Rival Monkeys Foundry",
       "demand": 68751,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
-    },
-    "Personal Effects": {
-      "price": 9564,
-      "station": "Rival Monkeys Foundry",
-      "demand": 4917,
       "marketId": 4388359171,
       "marketUpdated": "2026-11-04T03:51:43Z"
     },
@@ -727,9 +692,9 @@
     "Steel": {
       "price": 4934,
       "station": "Saturn Ascending",
-      "demand": 316441,
+      "demand": 317254,
       "marketId": 4374632451,
-      "marketUpdated": "2026-11-28T13:48:07Z"
+      "marketUpdated": "2026-11-28T23:51:03Z"
     },
     "Superconductors": {
       "price": 7540,
@@ -811,9 +776,9 @@
     "Titanium": {
       "price": 5234,
       "station": "Saturn Ascending",
-      "demand": 300018,
+      "demand": 300789,
       "marketId": 4374632451,
-      "marketUpdated": "2026-11-28T13:48:07Z"
+      "marketUpdated": "2026-11-28T23:51:03Z"
     },
     "Tobacco": {
       "price": 5516,
@@ -871,13 +836,6 @@
       "marketId": 4388359171,
       "marketUpdated": "2026-11-04T03:51:43Z"
     },
-    "Wreckage Components": {
-      "price": 8986,
-      "station": "Rival Monkeys Foundry",
-      "demand": 19611,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
-    },
     "Advanced Catalysers": {
       "price": 3476,
       "station": "Rival Monkeys Foundry",
@@ -923,9 +881,9 @@
     "Bertrandite": {
       "price": 21287,
       "station": "Eon Blue Apocalypse",
-      "demand": 8115654,
+      "demand": 8151020,
       "marketId": 4386105091,
-      "marketUpdated": "2026-11-28T12:49:47Z"
+      "marketUpdated": "2026-11-29T07:06:06Z"
     },
     "Cobalt": {
       "price": 14697,
@@ -986,9 +944,9 @@
     "Lepidolite": {
       "price": 5484,
       "station": "Eon Blue Apocalypse",
-      "demand": 13314597,
+      "demand": 13372620,
       "marketId": 4386105091,
-      "marketUpdated": "2026-11-28T12:49:47Z"
+      "marketUpdated": "2026-11-29T07:06:06Z"
     },
     "Marine Equipment": {
       "price": 4885,
@@ -1088,10 +1046,52 @@
       "marketId": 4388359171,
       "marketUpdated": "2026-11-04T03:51:43Z"
     },
+    "Black Box": {
+      "price": 31082,
+      "station": "Rival Monkeys Foundry",
+      "demand": 4917,
+      "marketId": 4388359171,
+      "marketUpdated": "2026-11-04T03:51:43Z"
+    },
+    "Damaged Escape Pod": {
+      "price": 16932,
+      "station": "Rival Monkeys Foundry",
+      "demand": 5403,
+      "marketId": 4388359171,
+      "marketUpdated": "2026-11-04T03:51:43Z"
+    },
+    "Hostages": {
+      "price": 34625,
+      "station": "Rival Monkeys Foundry",
+      "demand": 3314,
+      "marketId": 4388359171,
+      "marketUpdated": "2026-11-04T03:51:43Z"
+    },
+    "Occupied Escape Pod": {
+      "price": 30371,
+      "station": "Rival Monkeys Foundry",
+      "demand": 4917,
+      "marketId": 4388359171,
+      "marketUpdated": "2026-11-04T03:51:43Z"
+    },
+    "Personal Effects": {
+      "price": 9564,
+      "station": "Rival Monkeys Foundry",
+      "demand": 4917,
+      "marketId": 4388359171,
+      "marketUpdated": "2026-11-04T03:51:43Z"
+    },
     "Scrap": {
       "price": 602,
       "station": "Rival Monkeys Foundry",
       "demand": 676026,
+      "marketId": 4388359171,
+      "marketUpdated": "2026-11-04T03:51:43Z"
+    },
+    "Wreckage Components": {
+      "price": 8986,
+      "station": "Rival Monkeys Foundry",
+      "demand": 19611,
       "marketId": 4388359171,
       "marketUpdated": "2026-11-04T03:51:43Z"
     },
@@ -1140,9 +1140,9 @@
     "Muon Imager": {
       "price": 7003,
       "station": "Gao Base",
-      "demand": 198907,
+      "demand": 199446,
       "marketId": 4375494403,
-      "marketUpdated": "2026-11-28T05:04:10Z"
+      "marketUpdated": "2026-11-29T06:11:12Z"
     },
     "Power Transfer Bus": {
       "price": 2652,
@@ -1154,16 +1154,16 @@
     "Reinforced Mounting Plate": {
       "price": 2936,
       "station": "Gao Base",
-      "demand": 169066,
+      "demand": 169525,
       "marketId": 4375494403,
-      "marketUpdated": "2026-11-28T05:04:10Z"
+      "marketUpdated": "2026-11-29T06:11:12Z"
     },
     "Structural Regulators": {
       "price": 2498,
       "station": "Gao Base",
-      "demand": 148351,
+      "demand": 148751,
       "marketId": 4375494403,
-      "marketUpdated": "2026-11-28T05:04:10Z"
+      "marketUpdated": "2026-11-29T06:11:12Z"
     }
   },
   "markets": {
@@ -1185,16 +1185,16 @@
       {
         "price": 1697,
         "station": "Gao Base",
-        "demand": 1039118,
+        "demand": 1042021,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 1697,
         "station": "Saturn Ascending",
-        "demand": 220927,
+        "demand": 221496,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 1697,
@@ -1229,16 +1229,16 @@
       {
         "price": 1553,
         "station": "Saturn Ascending",
-        "demand": 112593,
+        "demand": 112881,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 1529,
         "station": "Gao Base",
-        "demand": 379755,
+        "demand": 380783,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 1468,
@@ -1273,9 +1273,9 @@
       {
         "price": 3397,
         "station": "Saturn Ascending",
-        "demand": 4201,
+        "demand": 4211,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 3240,
@@ -1296,9 +1296,9 @@
       {
         "price": 613,
         "station": "Gao Base",
-        "demand": 4998408,
+        "demand": 5012349,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 613,
@@ -1310,18 +1310,18 @@
       {
         "price": 613,
         "station": "Saturn Ascending",
-        "demand": 1112643,
+        "demand": 1115505,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       }
     ],
     "Aluminium": [
       {
         "price": 3130,
         "station": "Saturn Ascending",
-        "demand": 388378,
+        "demand": 389376,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 3130,
@@ -1333,9 +1333,9 @@
       {
         "price": 3101,
         "station": "X Gateway",
-        "demand": 41024,
+        "demand": 41217,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 3056,
@@ -1370,16 +1370,16 @@
       {
         "price": 777,
         "station": "Saturn Ascending",
-        "demand": 914785,
+        "demand": 917136,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 777,
         "station": "Gao Base",
-        "demand": 848863,
+        "demand": 851162,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 777,
@@ -1435,9 +1435,9 @@
       {
         "price": 2244,
         "station": "Saturn Ascending",
-        "demand": 414179,
+        "demand": 415243,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 2244,
@@ -1500,9 +1500,9 @@
       {
         "price": 7446,
         "station": "Eon Blue Apocalypse",
-        "demand": 145039,
+        "demand": 145672,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 7446,
@@ -1514,9 +1514,9 @@
       {
         "price": 7446,
         "station": "Gao Base",
-        "demand": 28361,
+        "demand": 28438,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 7446,
@@ -1528,16 +1528,16 @@
       {
         "price": 7446,
         "station": "X Gateway",
-        "demand": 11816,
+        "demand": 11871,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 7446,
         "station": "Saturn Ascending",
-        "demand": 5924,
+        "demand": 5938,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 7446,
@@ -1572,16 +1572,16 @@
       {
         "price": 4321,
         "station": "Gao Base",
-        "demand": 447967,
+        "demand": 449181,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 4320,
         "station": "Saturn Ascending",
-        "demand": 93155,
+        "demand": 93395,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 4144,
@@ -1609,30 +1609,30 @@
       {
         "price": 107105,
         "station": "Eon Blue Apocalypse",
-        "demand": 367955,
+        "demand": 369558,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 107105,
         "station": "Gao Base",
-        "demand": 347747,
+        "demand": 348688,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 107105,
         "station": "Saturn Ascending",
-        "demand": 4036,
+        "demand": 4046,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 107105,
         "station": "X Gateway",
-        "demand": 2760,
+        "demand": 2774,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 107105,
@@ -1674,9 +1674,9 @@
       {
         "price": 7446,
         "station": "Saturn Ascending",
-        "demand": 101025,
+        "demand": 101284,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 7413,
@@ -1704,16 +1704,16 @@
       {
         "price": 645,
         "station": "Gao Base",
-        "demand": 3796846,
+        "demand": 3807456,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 645,
         "station": "Eon Blue Apocalypse",
-        "demand": 3566977,
+        "demand": 3583068,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 645,
@@ -1725,16 +1725,16 @@
       {
         "price": 645,
         "station": "Saturn Ascending",
-        "demand": 796386,
+        "demand": 798437,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 645,
         "station": "X Gateway",
-        "demand": 733513,
+        "demand": 736961,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 645,
@@ -1776,16 +1776,16 @@
       {
         "price": 42130,
         "station": "Saturn Ascending",
-        "demand": 228264,
+        "demand": 228850,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 42130,
         "station": "X Gateway",
-        "demand": 78925,
+        "demand": 79296,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 42130,
@@ -1827,16 +1827,16 @@
       {
         "price": 1488,
         "station": "Gao Base",
-        "demand": 7376863,
+        "demand": 7396840,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 1488,
         "station": "Saturn Ascending",
-        "demand": 1495070,
+        "demand": 1498912,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 1488,
@@ -1871,16 +1871,16 @@
       {
         "price": 2966,
         "station": "Eon Blue Apocalypse",
-        "demand": 2721851,
+        "demand": 2733712,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 2966,
         "station": "X Gateway",
-        "demand": 370797,
+        "demand": 372542,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 2966,
@@ -1892,9 +1892,9 @@
       {
         "price": 2966,
         "station": "Saturn Ascending",
-        "demand": 111160,
+        "demand": 111446,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 2966,
@@ -1939,57 +1939,6 @@
         "marketUpdated": "2026-10-24T04:48:59Z"
       }
     ],
-    "Black Box": [
-      {
-        "price": 31082,
-        "station": "Rival Monkeys Foundry",
-        "demand": 4917,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
-        "price": 31039,
-        "station": "Eon Blue Apocalypse",
-        "demand": 69707,
-        "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
-      },
-      {
-        "price": 31039,
-        "station": "Saturn Ascending",
-        "demand": 11649,
-        "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
-      },
-      {
-        "price": 31039,
-        "station": "X Gateway",
-        "demand": 6086,
-        "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
-      },
-      {
-        "price": 31039,
-        "station": "Rivers Hub",
-        "demand": 1933,
-        "marketId": 4391607555,
-        "marketUpdated": "2026-10-24T04:48:59Z"
-      },
-      {
-        "price": 31039,
-        "station": "Arkwright Vista",
-        "demand": 959,
-        "marketId": 4388504067,
-        "marketUpdated": "2026-10-28T20:16:17Z"
-      },
-      {
-        "price": 31039,
-        "station": "Boltzmann Vision",
-        "demand": 956,
-        "marketId": 4392466179,
-        "marketUpdated": "2026-11-02T23:11:24Z"
-      }
-    ],
     "Bootleg Liquor": [
       {
         "price": 632,
@@ -2008,30 +1957,30 @@
       {
         "price": 625,
         "station": "Eon Blue Apocalypse",
-        "demand": 20786,
+        "demand": 20881,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 625,
         "station": "Gao Base",
-        "demand": 13754,
+        "demand": 13792,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 625,
         "station": "X Gateway",
-        "demand": 6263,
+        "demand": 6291,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 625,
         "station": "Saturn Ascending",
-        "demand": 4822,
+        "demand": 4833,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 625,
@@ -2073,9 +2022,9 @@
       {
         "price": 29983,
         "station": "Eon Blue Apocalypse",
-        "demand": 1799693,
+        "demand": 1807537,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 29983,
@@ -2087,16 +2036,16 @@
       {
         "price": 29983,
         "station": "Gao Base",
-        "demand": 351903,
+        "demand": 352855,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 29983,
         "station": "X Gateway",
-        "demand": 146624,
+        "demand": 147314,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 29983,
@@ -2108,9 +2057,9 @@
       {
         "price": 29983,
         "station": "Saturn Ascending",
-        "demand": 73499,
+        "demand": 73688,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 29983,
@@ -2138,16 +2087,16 @@
       {
         "price": 6589,
         "station": "Eon Blue Apocalypse",
-        "demand": 984304,
+        "demand": 988595,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 6589,
         "station": "Saturn Ascending",
-        "demand": 147306,
+        "demand": 147683,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 6589,
@@ -2159,9 +2108,9 @@
       {
         "price": 6589,
         "station": "X Gateway",
-        "demand": 77902,
+        "demand": 78268,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 6539,
@@ -2217,16 +2166,16 @@
       {
         "price": 1733,
         "station": "Saturn Ascending",
-        "demand": 3352449,
+        "demand": 3361066,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 1733,
         "station": "Eon Blue Apocalypse",
-        "demand": 3243735,
+        "demand": 3257875,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 1733,
@@ -2245,9 +2194,9 @@
       {
         "price": 1733,
         "station": "X Gateway",
-        "demand": 323291,
+        "demand": 324806,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 662,
@@ -2282,9 +2231,9 @@
       {
         "price": 610,
         "station": "Eon Blue Apocalypse",
-        "demand": 1148273,
+        "demand": 1153460,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 610,
@@ -2303,16 +2252,16 @@
       {
         "price": 610,
         "station": "Saturn Ascending",
-        "demand": 12385,
+        "demand": 12417,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 610,
         "station": "X Gateway",
-        "demand": 8469,
+        "demand": 8509,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 610,
@@ -2375,30 +2324,30 @@
       {
         "price": 793,
         "station": "Eon Blue Apocalypse",
-        "demand": 4591614,
+        "demand": 4612348,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 793,
         "station": "Gao Base",
-        "demand": 2784175,
+        "demand": 2791951,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 793,
         "station": "Saturn Ascending",
-        "demand": 709710,
+        "demand": 711535,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 793,
         "station": "X Gateway",
-        "demand": 648837,
+        "demand": 651891,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 793,
@@ -2433,16 +2382,16 @@
       {
         "price": 1860,
         "station": "Gao Base",
-        "demand": 239988,
+        "demand": 240654,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 1860,
         "station": "Saturn Ascending",
-        "demand": 59006,
+        "demand": 59154,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 1860,
@@ -2454,16 +2403,16 @@
       {
         "price": 1860,
         "station": "X Gateway",
-        "demand": 49373,
+        "demand": 49609,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 1801,
         "station": "Eon Blue Apocalypse",
-        "demand": 366617,
+        "demand": 368250,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 1457,
@@ -2484,9 +2433,9 @@
       {
         "price": 3462,
         "station": "Saturn Ascending",
-        "demand": 62383,
+        "demand": 62544,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       }
     ],
     "Computer Components": [
@@ -2514,30 +2463,30 @@
       {
         "price": 1028,
         "station": "Eon Blue Apocalypse",
-        "demand": 4071896,
+        "demand": 4090285,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 1028,
         "station": "Gao Base",
-        "demand": 1093261,
+        "demand": 1096298,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 1028,
         "station": "Saturn Ascending",
-        "demand": 200476,
+        "demand": 200994,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 1028,
         "station": "X Gateway",
-        "demand": 109872,
+        "demand": 110390,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 1023,
@@ -2565,9 +2514,9 @@
       {
         "price": 1084,
         "station": "Saturn Ascending",
-        "demand": 2237153,
+        "demand": 2242901,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 1084,
@@ -2579,9 +2528,9 @@
       {
         "price": 1084,
         "station": "X Gateway",
-        "demand": 1352284,
+        "demand": 1358644,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 1084,
@@ -2623,16 +2572,16 @@
       {
         "price": 7446,
         "station": "Gao Base",
-        "demand": 506629,
+        "demand": 508042,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 7446,
         "station": "Saturn Ascending",
-        "demand": 122706,
+        "demand": 123021,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 7179,
@@ -2653,9 +2602,9 @@
       {
         "price": 1025,
         "station": "Saturn Ascending",
-        "demand": 1776627,
+        "demand": 1781195,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 1025,
@@ -2674,9 +2623,9 @@
       {
         "price": 1020,
         "station": "X Gateway",
-        "demand": 106142,
+        "demand": 106642,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 961,
@@ -2704,9 +2653,9 @@
       {
         "price": 2783,
         "station": "Eon Blue Apocalypse",
-        "demand": 2990539,
+        "demand": 3003575,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 2783,
@@ -2718,16 +2667,16 @@
       {
         "price": 2783,
         "station": "Saturn Ascending",
-        "demand": 261694,
+        "demand": 262366,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 2783,
         "station": "X Gateway",
-        "demand": 152402,
+        "demand": 153118,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 2783,
@@ -2783,23 +2732,23 @@
       {
         "price": 14130,
         "station": "Eon Blue Apocalypse",
-        "demand": 9003082,
+        "demand": 9042317,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 14130,
         "station": "X Gateway",
-        "demand": 634131,
+        "demand": 637113,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 14130,
         "station": "Saturn Ascending",
-        "demand": 410468,
+        "demand": 411523,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 14130,
@@ -2830,57 +2779,6 @@
         "marketUpdated": "2026-11-27T19:32:39Z"
       }
     ],
-    "Damaged Escape Pod": [
-      {
-        "price": 16932,
-        "station": "Rival Monkeys Foundry",
-        "demand": 5403,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
-        "price": 16903,
-        "station": "Eon Blue Apocalypse",
-        "demand": 49254,
-        "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
-      },
-      {
-        "price": 16903,
-        "station": "Saturn Ascending",
-        "demand": 11460,
-        "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
-      },
-      {
-        "price": 16903,
-        "station": "X Gateway",
-        "demand": 4987,
-        "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
-      },
-      {
-        "price": 16903,
-        "station": "Boltzmann Vision",
-        "demand": 1084,
-        "marketId": 4392466179,
-        "marketUpdated": "2026-11-02T23:11:24Z"
-      },
-      {
-        "price": 16903,
-        "station": "Arkwright Vista",
-        "demand": 728,
-        "marketId": 4388504067,
-        "marketUpdated": "2026-10-28T20:16:17Z"
-      },
-      {
-        "price": 16903,
-        "station": "Rivers Hub",
-        "demand": 510,
-        "marketId": 4391607555,
-        "marketUpdated": "2026-10-24T04:48:59Z"
-      }
-    ],
     "Deuterium": [
       {
         "price": 99719,
@@ -2899,30 +2797,30 @@
       {
         "price": 55334,
         "station": "Eon Blue Apocalypse",
-        "demand": 367955,
+        "demand": 369558,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 55334,
         "station": "Gao Base",
-        "demand": 347747,
+        "demand": 348688,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 55334,
         "station": "Saturn Ascending",
-        "demand": 4036,
+        "demand": 4046,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 55334,
         "station": "X Gateway",
-        "demand": 2760,
+        "demand": 2774,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 55334,
@@ -2971,30 +2869,30 @@
       {
         "price": 161815,
         "station": "Eon Blue Apocalypse",
-        "demand": 367955,
+        "demand": 369558,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 161815,
         "station": "Gao Base",
-        "demand": 347747,
+        "demand": 348688,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 161815,
         "station": "Saturn Ascending",
-        "demand": 4036,
+        "demand": 4046,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 161815,
         "station": "X Gateway",
-        "demand": 2760,
+        "demand": 2774,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 161815,
@@ -3036,30 +2934,30 @@
       {
         "price": 1028,
         "station": "Eon Blue Apocalypse",
-        "demand": 1378589,
+        "demand": 1384814,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 1028,
         "station": "Gao Base",
-        "demand": 830721,
+        "demand": 833041,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 1028,
         "station": "X Gateway",
-        "demand": 193836,
+        "demand": 194747,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 1028,
         "station": "Saturn Ascending",
-        "demand": 193791,
+        "demand": 194291,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 1028,
@@ -3108,16 +3006,16 @@
       {
         "price": 2783,
         "station": "Saturn Ascending",
-        "demand": 104481,
+        "demand": 104748,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 2783,
         "station": "Eon Blue Apocalypse",
-        "demand": 36935,
+        "demand": 37096,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 2783,
@@ -3129,9 +3027,9 @@
       {
         "price": 2783,
         "station": "X Gateway",
-        "demand": 4988,
+        "demand": 5013,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 2658,
@@ -3159,16 +3057,16 @@
       {
         "price": 3099,
         "station": "Eon Blue Apocalypse",
-        "demand": 345862,
+        "demand": 347371,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 3099,
         "station": "Gao Base",
-        "demand": 84355,
+        "demand": 84582,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 3099,
@@ -3180,9 +3078,9 @@
       {
         "price": 3099,
         "station": "Saturn Ascending",
-        "demand": 74868,
+        "demand": 75060,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 3099,
@@ -3194,9 +3092,9 @@
       {
         "price": 3099,
         "station": "X Gateway",
-        "demand": 29371,
+        "demand": 29509,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 3099,
@@ -3238,9 +3136,9 @@
       {
         "price": 2261,
         "station": "Eon Blue Apocalypse",
-        "demand": 435115,
+        "demand": 437012,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 2261,
@@ -3252,9 +3150,9 @@
       {
         "price": 2261,
         "station": "Gao Base",
-        "demand": 85078,
+        "demand": 85309,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 2261,
@@ -3266,16 +3164,16 @@
       {
         "price": 2261,
         "station": "X Gateway",
-        "demand": 35445,
+        "demand": 35611,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 2261,
         "station": "Saturn Ascending",
-        "demand": 17768,
+        "demand": 17814,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 2261,
@@ -3310,16 +3208,16 @@
       {
         "price": 1157,
         "station": "X Gateway",
-        "demand": 2111779,
+        "demand": 2121714,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 1157,
         "station": "Saturn Ascending",
-        "demand": 974929,
+        "demand": 977435,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 1157,
@@ -3361,16 +3259,16 @@
       {
         "price": 890,
         "station": "Eon Blue Apocalypse",
-        "demand": 2557606,
+        "demand": 2569127,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 890,
         "station": "Gao Base",
-        "demand": 2402651,
+        "demand": 2409362,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 890,
@@ -3382,16 +3280,16 @@
       {
         "price": 890,
         "station": "Saturn Ascending",
-        "demand": 545967,
+        "demand": 547370,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 890,
         "station": "X Gateway",
-        "demand": 465746,
+        "demand": 467938,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 890,
@@ -3412,16 +3310,16 @@
       {
         "price": 793,
         "station": "Gao Base",
-        "demand": 863036,
+        "demand": 865437,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 793,
         "station": "Saturn Ascending",
-        "demand": 193825,
+        "demand": 194327,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 793,
@@ -3435,16 +3333,16 @@
       {
         "price": 26615,
         "station": "Saturn Ascending",
-        "demand": 170862,
+        "demand": 171301,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 26615,
         "station": "X Gateway",
-        "demand": 84990,
+        "demand": 85388,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 26615,
@@ -3507,9 +3405,9 @@
       {
         "price": 7407,
         "station": "Eon Blue Apocalypse",
-        "demand": 9610330,
+        "demand": 9652211,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 7407,
@@ -3521,9 +3419,9 @@
       {
         "price": 7407,
         "station": "X Gateway",
-        "demand": 72083,
+        "demand": 72422,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 7407,
@@ -3535,9 +3433,9 @@
       {
         "price": 7407,
         "station": "Saturn Ascending",
-        "demand": 31588,
+        "demand": 31668,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 7407,
@@ -3565,16 +3463,16 @@
       {
         "price": 676,
         "station": "Gao Base",
-        "demand": 5322111,
+        "demand": 5336971,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 676,
         "station": "Saturn Ascending",
-        "demand": 1424880,
+        "demand": 1428545,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 676,
@@ -3600,9 +3498,9 @@
       {
         "price": 669,
         "station": "X Gateway",
-        "demand": 1296027,
+        "demand": 1302124,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 207,
@@ -3623,16 +3521,16 @@
       {
         "price": 748,
         "station": "Gao Base",
-        "demand": 13828861,
+        "demand": 13866306,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 748,
         "station": "Saturn Ascending",
-        "demand": 3170852,
+        "demand": 3179002,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 748,
@@ -3695,9 +3593,9 @@
       {
         "price": 2379,
         "station": "Eon Blue Apocalypse",
-        "demand": 469682,
+        "demand": 471730,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 2379,
@@ -3709,16 +3607,16 @@
       {
         "price": 2379,
         "station": "X Gateway",
-        "demand": 40711,
+        "demand": 40902,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 2324,
         "station": "Saturn Ascending",
-        "demand": 146913,
+        "demand": 147291,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 2218,
@@ -3753,16 +3651,16 @@
       {
         "price": 7446,
         "station": "Eon Blue Apocalypse",
-        "demand": 206711,
+        "demand": 207612,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 7446,
         "station": "Gao Base",
-        "demand": 50415,
+        "demand": 50553,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 7446,
@@ -3774,9 +3672,9 @@
       {
         "price": 7446,
         "station": "Saturn Ascending",
-        "demand": 44750,
+        "demand": 44863,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 7446,
@@ -3788,9 +3686,9 @@
       {
         "price": 7446,
         "station": "X Gateway",
-        "demand": 17555,
+        "demand": 17637,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 7446,
@@ -3832,9 +3730,9 @@
       {
         "price": 2504,
         "station": "Eon Blue Apocalypse",
-        "demand": 401645,
+        "demand": 403395,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 2504,
@@ -3846,9 +3744,9 @@
       {
         "price": 2504,
         "station": "Gao Base",
-        "demand": 78535,
+        "demand": 78747,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 2504,
@@ -3860,16 +3758,16 @@
       {
         "price": 2504,
         "station": "X Gateway",
-        "demand": 32718,
+        "demand": 32872,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 2504,
         "station": "Saturn Ascending",
-        "demand": 16401,
+        "demand": 16443,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 2504,
@@ -3904,23 +3802,23 @@
       {
         "price": 130071,
         "station": "Gao Base",
-        "demand": 41134,
+        "demand": 41244,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 130071,
         "station": "Eon Blue Apocalypse",
-        "demand": 6156,
+        "demand": 6183,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 130071,
         "station": "Saturn Ascending",
-        "demand": 717,
+        "demand": 719,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 81295,
@@ -3941,23 +3839,23 @@
       {
         "price": 121725,
         "station": "Gao Base",
-        "demand": 41134,
+        "demand": 41244,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 121725,
         "station": "Eon Blue Apocalypse",
-        "demand": 6156,
+        "demand": 6183,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 121725,
         "station": "Saturn Ascending",
-        "demand": 717,
+        "demand": 719,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 76079,
@@ -3965,57 +3863,6 @@
         "demand": 7186,
         "marketId": 4376376323,
         "marketUpdated": "2026-11-27T19:32:39Z"
-      }
-    ],
-    "Hostages": [
-      {
-        "price": 34625,
-        "station": "Rival Monkeys Foundry",
-        "demand": 3314,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
-        "price": 34584,
-        "station": "Eon Blue Apocalypse",
-        "demand": 31943,
-        "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
-      },
-      {
-        "price": 34584,
-        "station": "Saturn Ascending",
-        "demand": 9537,
-        "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
-      },
-      {
-        "price": 34584,
-        "station": "X Gateway",
-        "demand": 3645,
-        "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
-      },
-      {
-        "price": 34584,
-        "station": "Rivers Hub",
-        "demand": 889,
-        "marketId": 4391607555,
-        "marketUpdated": "2026-10-24T04:48:59Z"
-      },
-      {
-        "price": 34584,
-        "station": "Boltzmann Vision",
-        "demand": 545,
-        "marketId": 4392466179,
-        "marketUpdated": "2026-11-02T23:11:24Z"
-      },
-      {
-        "price": 34584,
-        "station": "Arkwright Vista",
-        "demand": 515,
-        "marketId": 4388504067,
-        "marketUpdated": "2026-10-28T20:16:17Z"
       }
     ],
     "Hydrogen Peroxide": [
@@ -4036,16 +3883,16 @@
       {
         "price": 2967,
         "station": "Gao Base",
-        "demand": 19238213,
+        "demand": 19290299,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 2967,
         "station": "Eon Blue Apocalypse",
-        "demand": 2714158,
+        "demand": 2725986,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 2967,
@@ -4057,9 +3904,9 @@
       {
         "price": 2967,
         "station": "Saturn Ascending",
-        "demand": 759737,
+        "demand": 761690,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 2967,
@@ -4078,9 +3925,9 @@
       {
         "price": 2967,
         "station": "X Gateway",
-        "demand": 32721,
+        "demand": 32875,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 2967,
@@ -4108,16 +3955,16 @@
       {
         "price": 24935,
         "station": "X Gateway",
-        "demand": 159183,
+        "demand": 159931,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 24935,
         "station": "Saturn Ascending",
-        "demand": 92875,
+        "demand": 93113,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 24935,
@@ -4159,9 +4006,9 @@
       {
         "price": 11525,
         "station": "Gao Base",
-        "demand": 802747,
+        "demand": 804922,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 11525,
@@ -4173,9 +4020,9 @@
       {
         "price": 11525,
         "station": "Saturn Ascending",
-        "demand": 91250,
+        "demand": 91481,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 11525,
@@ -4187,9 +4034,9 @@
       {
         "price": 11525,
         "station": "X Gateway",
-        "demand": 49325,
+        "demand": 49558,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 11525,
@@ -4231,30 +4078,30 @@
       {
         "price": 238931,
         "station": "Eon Blue Apocalypse",
-        "demand": 408840,
+        "demand": 410621,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 238931,
         "station": "Gao Base",
-        "demand": 270470,
+        "demand": 271203,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 238931,
         "station": "Saturn Ascending",
-        "demand": 56492,
+        "demand": 56637,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 238931,
         "station": "X Gateway",
-        "demand": 34040,
+        "demand": 34199,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 238931,
@@ -4317,16 +4164,16 @@
       {
         "price": 41559,
         "station": "Eon Blue Apocalypse",
-        "demand": 224385,
+        "demand": 225364,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 41559,
         "station": "Gao Base",
-        "demand": 212062,
+        "demand": 212638,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 41559,
@@ -4352,16 +4199,16 @@
       {
         "price": 41559,
         "station": "Saturn Ascending",
-        "demand": 44293,
+        "demand": 44407,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 41559,
         "station": "X Gateway",
-        "demand": 30295,
+        "demand": 30438,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 41559,
@@ -4382,9 +4229,9 @@
       {
         "price": 5500,
         "station": "Gao Base",
-        "demand": 397010,
+        "demand": 398086,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 5500,
@@ -4396,9 +4243,9 @@
       {
         "price": 5500,
         "station": "Saturn Ascending",
-        "demand": 203837,
+        "demand": 204359,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 5500,
@@ -4440,16 +4287,16 @@
       {
         "price": 9542,
         "station": "Eon Blue Apocalypse",
-        "demand": 3257296,
+        "demand": 3271491,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 9542,
         "station": "X Gateway",
-        "demand": 265376,
+        "demand": 266623,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 9542,
@@ -4461,9 +4308,9 @@
       {
         "price": 9542,
         "station": "Saturn Ascending",
-        "demand": 133027,
+        "demand": 133370,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 9542,
@@ -4505,9 +4352,9 @@
       {
         "price": 645,
         "station": "Gao Base",
-        "demand": 11019052,
+        "demand": 11048891,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 645,
@@ -4519,23 +4366,23 @@
       {
         "price": 645,
         "station": "Saturn Ascending",
-        "demand": 1195588,
+        "demand": 1198661,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 645,
         "station": "Eon Blue Apocalypse",
-        "demand": 900410,
+        "demand": 904334,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 645,
         "station": "X Gateway",
-        "demand": 58958,
+        "demand": 59234,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 563,
@@ -4549,16 +4396,16 @@
       {
         "price": 2132,
         "station": "Saturn Ascending",
-        "demand": 803731,
+        "demand": 805798,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 2132,
         "station": "X Gateway",
-        "demand": 38853,
+        "demand": 39036,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 2132,
@@ -4628,30 +4475,30 @@
       {
         "price": 1136,
         "station": "Eon Blue Apocalypse",
-        "demand": 228547,
+        "demand": 229578,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 1136,
         "station": "Gao Base",
-        "demand": 192101,
+        "demand": 192637,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 1136,
         "station": "X Gateway",
-        "demand": 40602,
+        "demand": 40794,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 1136,
         "station": "Saturn Ascending",
-        "demand": 39732,
+        "demand": 39835,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 1088,
@@ -4672,16 +4519,16 @@
       {
         "price": 2284,
         "station": "Saturn Ascending",
-        "demand": 1684670,
+        "demand": 1688999,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 2284,
         "station": "X Gateway",
-        "demand": 1019804,
+        "demand": 1024602,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 2284,
@@ -4730,16 +4577,16 @@
       {
         "price": 5500,
         "station": "Eon Blue Apocalypse",
-        "demand": 4997497,
+        "demand": 5019274,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 5500,
         "station": "Gao Base",
-        "demand": 2783218,
+        "demand": 2790754,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 5500,
@@ -4751,16 +4598,16 @@
       {
         "price": 5500,
         "station": "X Gateway",
-        "demand": 228920,
+        "demand": 229996,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 5500,
         "station": "Saturn Ascending",
-        "demand": 132117,
+        "demand": 132457,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 5500,
@@ -4809,16 +4656,16 @@
       {
         "price": 156979,
         "station": "Gao Base",
-        "demand": 25029,
+        "demand": 25097,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 156979,
         "station": "Eon Blue Apocalypse",
-        "demand": 22580,
+        "demand": 22678,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 156979,
@@ -4830,16 +4677,16 @@
       {
         "price": 156979,
         "station": "Saturn Ascending",
-        "demand": 2462,
+        "demand": 2469,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 156979,
         "station": "X Gateway",
-        "demand": 902,
+        "demand": 907,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 156979,
@@ -4881,30 +4728,30 @@
       {
         "price": 51819,
         "station": "Eon Blue Apocalypse",
-        "demand": 367955,
+        "demand": 369558,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 51819,
         "station": "Gao Base",
-        "demand": 347747,
+        "demand": 348688,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 51819,
         "station": "Saturn Ascending",
-        "demand": 4036,
+        "demand": 4046,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 51819,
         "station": "X Gateway",
-        "demand": 2760,
+        "demand": 2774,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 51819,
@@ -4953,9 +4800,9 @@
       {
         "price": 1697,
         "station": "Eon Blue Apocalypse",
-        "demand": 602466,
+        "demand": 605093,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 1697,
@@ -4967,9 +4814,9 @@
       {
         "price": 1697,
         "station": "Gao Base",
-        "demand": 117802,
+        "demand": 118120,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 1697,
@@ -4981,16 +4828,16 @@
       {
         "price": 1697,
         "station": "X Gateway",
-        "demand": 49077,
+        "demand": 49308,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 1697,
         "station": "Saturn Ascending",
-        "demand": 24602,
+        "demand": 24665,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 1697,
@@ -5025,9 +4872,9 @@
       {
         "price": 3462,
         "station": "Saturn Ascending",
-        "demand": 154172,
+        "demand": 154569,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 3462,
@@ -5039,9 +4886,9 @@
       {
         "price": 3437,
         "station": "Gao Base",
-        "demand": 108998,
+        "demand": 109293,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       }
     ],
     "Meta-Alloys": [
@@ -5069,9 +4916,9 @@
       {
         "price": 194599,
         "station": "Eon Blue Apocalypse",
-        "demand": 126401,
+        "demand": 126952,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 194599,
@@ -5083,16 +4930,16 @@
       {
         "price": 194599,
         "station": "Gao Base",
-        "demand": 28670,
+        "demand": 28748,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 194599,
         "station": "Saturn Ascending",
-        "demand": 19526,
+        "demand": 19575,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 194599,
@@ -5104,9 +4951,9 @@
       {
         "price": 194599,
         "station": "X Gateway",
-        "demand": 10581,
+        "demand": 10632,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 194599,
@@ -5148,16 +4995,16 @@
       {
         "price": 1507,
         "station": "Eon Blue Apocalypse",
-        "demand": 4154322,
+        "demand": 4172426,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 1507,
         "station": "Gao Base",
-        "demand": 3926166,
+        "demand": 3936797,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 1507,
@@ -5176,9 +5023,9 @@
       {
         "price": 1507,
         "station": "X Gateway",
-        "demand": 155694,
+        "demand": 156426,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 1507,
@@ -5190,9 +5037,9 @@
       {
         "price": 1507,
         "station": "Saturn Ascending",
-        "demand": 68336,
+        "demand": 68511,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 1507,
@@ -5234,9 +5081,9 @@
       {
         "price": 2379,
         "station": "Eon Blue Apocalypse",
-        "demand": 5577562,
+        "demand": 5601868,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 2379,
@@ -5248,16 +5095,16 @@
       {
         "price": 2379,
         "station": "Gao Base",
-        "demand": 1090602,
+        "demand": 1093556,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 2379,
         "station": "X Gateway",
-        "demand": 454409,
+        "demand": 456546,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 2379,
@@ -5269,9 +5116,9 @@
       {
         "price": 2379,
         "station": "Saturn Ascending",
-        "demand": 227786,
+        "demand": 228370,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 2379,
@@ -5299,16 +5146,16 @@
       {
         "price": 6202,
         "station": "Gao Base",
-        "demand": 159273,
+        "demand": 159704,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 6202,
         "station": "Saturn Ascending",
-        "demand": 73820,
+        "demand": 74008,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 6202,
@@ -5343,9 +5190,9 @@
       {
         "price": 1776,
         "station": "Gao Base",
-        "demand": 3757779,
+        "demand": 3767956,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 1776,
@@ -5357,16 +5204,16 @@
       {
         "price": 1776,
         "station": "Saturn Ascending",
-        "demand": 376909,
+        "demand": 377880,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 1776,
         "station": "Eon Blue Apocalypse",
-        "demand": 313912,
+        "demand": 315281,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 1776,
@@ -5385,9 +5232,9 @@
       {
         "price": 1776,
         "station": "X Gateway",
-        "demand": 17658,
+        "demand": 17743,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 1776,
@@ -5422,16 +5269,16 @@
       {
         "price": 1396,
         "station": "Saturn Ascending",
-        "demand": 127412,
+        "demand": 127739,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 1396,
         "station": "X Gateway",
-        "demand": 67518,
+        "demand": 67840,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 1396,
@@ -5466,30 +5313,30 @@
       {
         "price": 1097,
         "station": "Gao Base",
-        "demand": 11353994,
+        "demand": 11384740,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 1097,
         "station": "X Gateway",
-        "demand": 4815063,
+        "demand": 4837715,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 1097,
         "station": "Eon Blue Apocalypse",
-        "demand": 2749010,
+        "demand": 2760992,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 1097,
         "station": "Saturn Ascending",
-        "demand": 572651,
+        "demand": 574124,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 1097,
@@ -5517,23 +5364,23 @@
       {
         "price": 1197,
         "station": "Eon Blue Apocalypse",
-        "demand": 30159664,
+        "demand": 30291123,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 1197,
         "station": "X Gateway",
-        "demand": 424924,
+        "demand": 426922,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 1197,
         "station": "Saturn Ascending",
-        "demand": 356117,
+        "demand": 357035,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 292,
@@ -5561,9 +5408,9 @@
       {
         "price": 2379,
         "station": "Eon Blue Apocalypse",
-        "demand": 423957,
+        "demand": 425805,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 2379,
@@ -5575,9 +5422,9 @@
       {
         "price": 2379,
         "station": "Gao Base",
-        "demand": 82898,
+        "demand": 83122,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 2379,
@@ -5589,16 +5436,16 @@
       {
         "price": 2379,
         "station": "X Gateway",
-        "demand": 34537,
+        "demand": 34699,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 2379,
         "station": "Saturn Ascending",
-        "demand": 17313,
+        "demand": 17357,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 2379,
@@ -5661,16 +5508,16 @@
       {
         "price": 24122,
         "station": "Eon Blue Apocalypse",
-        "demand": 459542,
+        "demand": 461544,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 24122,
         "station": "Gao Base",
-        "demand": 434303,
+        "demand": 435479,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 24122,
@@ -5696,16 +5543,16 @@
       {
         "price": 24122,
         "station": "Saturn Ascending",
-        "demand": 90710,
+        "demand": 90943,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 24122,
         "station": "X Gateway",
-        "demand": 62043,
+        "demand": 62335,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 24122,
@@ -5726,16 +5573,16 @@
       {
         "price": 393863,
         "station": "Eon Blue Apocalypse",
-        "demand": 25204,
+        "demand": 25314,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 393863,
         "station": "Gao Base",
-        "demand": 12781,
+        "demand": 12817,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 393863,
@@ -5747,16 +5594,16 @@
       {
         "price": 393863,
         "station": "X Gateway",
-        "demand": 1458,
+        "demand": 1465,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
-        "price": 390567,
+        "price": 390749,
         "station": "Saturn Ascending",
-        "demand": 912,
+        "demand": 916,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 354477,
@@ -5798,16 +5645,16 @@
       {
         "price": 2261,
         "station": "Eon Blue Apocalypse",
-        "demand": 620127,
+        "demand": 622831,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 2261,
         "station": "Gao Base",
-        "demand": 151243,
+        "demand": 151654,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 2261,
@@ -5819,9 +5666,9 @@
       {
         "price": 2261,
         "station": "Saturn Ascending",
-        "demand": 134243,
+        "demand": 134588,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 2261,
@@ -5833,9 +5680,9 @@
       {
         "price": 2261,
         "station": "X Gateway",
-        "demand": 52662,
+        "demand": 52908,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 2261,
@@ -5870,30 +5717,30 @@
       {
         "price": 1148,
         "station": "Gao Base",
-        "demand": 43627146,
+        "demand": 43745285,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 1148,
         "station": "Saturn Ascending",
-        "demand": 9111314,
+        "demand": 9134735,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 1148,
         "station": "Eon Blue Apocalypse",
-        "demand": 4671985,
+        "demand": 4692350,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 1148,
         "station": "X Gateway",
-        "demand": 499341,
+        "demand": 501689,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 890,
@@ -5928,9 +5775,9 @@
       {
         "price": 5839,
         "station": "Eon Blue Apocalypse",
-        "demand": 999179,
+        "demand": 1003533,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 5839,
@@ -5942,9 +5789,9 @@
       {
         "price": 5839,
         "station": "Gao Base",
-        "demand": 208443,
+        "demand": 209008,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 5839,
@@ -5956,16 +5803,16 @@
       {
         "price": 5839,
         "station": "Saturn Ascending",
-        "demand": 88281,
+        "demand": 88508,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 5839,
         "station": "X Gateway",
-        "demand": 82333,
+        "demand": 82719,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 5839,
@@ -6000,16 +5847,16 @@
       {
         "price": 13946,
         "station": "Saturn Ascending",
-        "demand": 5670,
+        "demand": 5684,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 13946,
         "station": "Eon Blue Apocalypse",
-        "demand": 2053,
+        "demand": 2062,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 13946,
@@ -6024,57 +5871,6 @@
         "demand": 133502,
         "marketId": 4376376323,
         "marketUpdated": "2026-11-27T19:32:39Z"
-      }
-    ],
-    "Occupied Escape Pod": [
-      {
-        "price": 30371,
-        "station": "Rival Monkeys Foundry",
-        "demand": 4917,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
-        "price": 30333,
-        "station": "Eon Blue Apocalypse",
-        "demand": 69707,
-        "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
-      },
-      {
-        "price": 30333,
-        "station": "Saturn Ascending",
-        "demand": 11649,
-        "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
-      },
-      {
-        "price": 30333,
-        "station": "X Gateway",
-        "demand": 6086,
-        "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
-      },
-      {
-        "price": 30333,
-        "station": "Rivers Hub",
-        "demand": 1933,
-        "marketId": 4391607555,
-        "marketUpdated": "2026-10-24T04:48:59Z"
-      },
-      {
-        "price": 30333,
-        "station": "Arkwright Vista",
-        "demand": 959,
-        "marketId": 4388504067,
-        "marketUpdated": "2026-10-28T20:16:17Z"
-      },
-      {
-        "price": 30333,
-        "station": "Boltzmann Vision",
-        "demand": 956,
-        "marketId": 4392466179,
-        "marketUpdated": "2026-11-02T23:11:24Z"
       }
     ],
     "Olivine": [
@@ -6095,30 +5891,30 @@
       {
         "price": 42584,
         "station": "Eon Blue Apocalypse",
-        "demand": 367955,
+        "demand": 369558,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 42584,
         "station": "Gao Base",
-        "demand": 347747,
+        "demand": 348688,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 42584,
         "station": "Saturn Ascending",
-        "demand": 4036,
+        "demand": 4046,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 42584,
         "station": "X Gateway",
-        "demand": 2760,
+        "demand": 2774,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 42584,
@@ -6174,16 +5970,16 @@
       {
         "price": 40431,
         "station": "Eon Blue Apocalypse",
-        "demand": 2153074,
+        "demand": 2162454,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 40431,
         "station": "Gao Base",
-        "demand": 1418269,
+        "demand": 1422111,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 40431,
@@ -6195,16 +5991,16 @@
       {
         "price": 40431,
         "station": "Saturn Ascending",
-        "demand": 333075,
+        "demand": 333929,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 40431,
         "station": "X Gateway",
-        "demand": 178719,
+        "demand": 179560,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 40431,
@@ -6246,16 +6042,16 @@
       {
         "price": 49679,
         "station": "Gao Base",
-        "demand": 76939,
+        "demand": 77147,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 49679,
         "station": "Eon Blue Apocalypse",
-        "demand": 52813,
+        "demand": 53044,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 49679,
@@ -6274,9 +6070,9 @@
       {
         "price": 49679,
         "station": "Saturn Ascending",
-        "demand": 5723,
+        "demand": 5738,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 49679,
@@ -6288,9 +6084,9 @@
       {
         "price": 49679,
         "station": "X Gateway",
-        "demand": 1613,
+        "demand": 1622,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 49679,
@@ -6311,9 +6107,9 @@
       {
         "price": 7446,
         "station": "Saturn Ascending",
-        "demand": 111089,
+        "demand": 111372,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 7432,
@@ -6325,9 +6121,9 @@
       {
         "price": 7415,
         "station": "Gao Base",
-        "demand": 425672,
+        "demand": 426852,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 7263,
@@ -6362,30 +6158,30 @@
       {
         "price": 238931,
         "station": "Eon Blue Apocalypse",
-        "demand": 367955,
+        "demand": 369558,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 238931,
         "station": "Gao Base",
-        "demand": 347747,
+        "demand": 348688,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 238931,
         "station": "Saturn Ascending",
-        "demand": 4036,
+        "demand": 4046,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 238931,
         "station": "X Gateway",
-        "demand": 2760,
+        "demand": 2774,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 238931,
@@ -6416,57 +6212,6 @@
         "marketUpdated": "2026-10-24T04:48:59Z"
       }
     ],
-    "Personal Effects": [
-      {
-        "price": 9564,
-        "station": "Rival Monkeys Foundry",
-        "demand": 4917,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
-        "price": 9542,
-        "station": "Eon Blue Apocalypse",
-        "demand": 69707,
-        "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
-      },
-      {
-        "price": 9542,
-        "station": "Saturn Ascending",
-        "demand": 11649,
-        "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
-      },
-      {
-        "price": 9542,
-        "station": "X Gateway",
-        "demand": 6086,
-        "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
-      },
-      {
-        "price": 9542,
-        "station": "Rivers Hub",
-        "demand": 1933,
-        "marketId": 4391607555,
-        "marketUpdated": "2026-10-24T04:48:59Z"
-      },
-      {
-        "price": 9542,
-        "station": "Arkwright Vista",
-        "demand": 959,
-        "marketId": 4388504067,
-        "marketUpdated": "2026-10-28T20:16:17Z"
-      },
-      {
-        "price": 9542,
-        "station": "Boltzmann Vision",
-        "demand": 956,
-        "marketId": 4392466179,
-        "marketUpdated": "2026-11-02T23:11:24Z"
-      }
-    ],
     "Pesticides": [
       {
         "price": 756,
@@ -6478,9 +6223,9 @@
       {
         "price": 748,
         "station": "Saturn Ascending",
-        "demand": 64622,
+        "demand": 64787,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 748,
@@ -6543,16 +6288,16 @@
       {
         "price": 55291,
         "station": "Eon Blue Apocalypse",
-        "demand": 419282,
+        "demand": 421113,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 55291,
         "station": "Gao Base",
-        "demand": 334213,
+        "demand": 335119,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 55291,
@@ -6571,9 +6316,9 @@
       {
         "price": 55291,
         "station": "Saturn Ascending",
-        "demand": 69807,
+        "demand": 69985,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 55291,
@@ -6585,9 +6330,9 @@
       {
         "price": 55291,
         "station": "X Gateway",
-        "demand": 45670,
+        "demand": 45886,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 55291,
@@ -6608,9 +6353,9 @@
       {
         "price": 1087,
         "station": "Saturn Ascending",
-        "demand": 5556831,
+        "demand": 5571115,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 1087,
@@ -6629,9 +6374,9 @@
       {
         "price": 1087,
         "station": "X Gateway",
-        "demand": 675203,
+        "demand": 678377,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 612,
@@ -6666,9 +6411,9 @@
       {
         "price": 1776,
         "station": "Eon Blue Apocalypse",
-        "demand": 568995,
+        "demand": 571475,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 1776,
@@ -6680,9 +6425,9 @@
       {
         "price": 1776,
         "station": "Gao Base",
-        "demand": 111257,
+        "demand": 111558,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 1776,
@@ -6694,16 +6439,16 @@
       {
         "price": 1776,
         "station": "X Gateway",
-        "demand": 46351,
+        "demand": 46570,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 1776,
         "station": "Saturn Ascending",
-        "demand": 23235,
+        "demand": 23295,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 1776,
@@ -6745,16 +6490,16 @@
       {
         "price": 8425,
         "station": "Eon Blue Apocalypse",
-        "demand": 1861752,
+        "demand": 1869867,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 8425,
         "station": "Gao Base",
-        "demand": 1231656,
+        "demand": 1234990,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 8425,
@@ -6766,16 +6511,16 @@
       {
         "price": 8425,
         "station": "Saturn Ascending",
-        "demand": 257246,
+        "demand": 257907,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 8425,
         "station": "X Gateway",
-        "demand": 155003,
+        "demand": 155734,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 8425,
@@ -6824,9 +6569,9 @@
       {
         "price": 7446,
         "station": "Saturn Ascending",
-        "demand": 39938,
+        "demand": 40039,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 6561,
@@ -6868,23 +6613,23 @@
       {
         "price": 13650,
         "station": "Eon Blue Apocalypse",
-        "demand": 22413845,
+        "demand": 22511523,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 13650,
         "station": "X Gateway",
-        "demand": 1216601,
+        "demand": 1222327,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 13650,
         "station": "Saturn Ascending",
-        "demand": 750625,
+        "demand": 752555,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 13650,
@@ -6940,30 +6685,30 @@
       {
         "price": 63109,
         "station": "Eon Blue Apocalypse",
-        "demand": 367955,
+        "demand": 369558,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 63109,
         "station": "Gao Base",
-        "demand": 347747,
+        "demand": 348688,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 63109,
         "station": "Saturn Ascending",
-        "demand": 4036,
+        "demand": 4046,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 63109,
         "station": "X Gateway",
-        "demand": 2760,
+        "demand": 2774,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 63109,
@@ -7012,9 +6757,9 @@
       {
         "price": 2151,
         "station": "Saturn Ascending",
-        "demand": 89292,
+        "demand": 89522,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 2151,
@@ -7026,16 +6771,16 @@
       {
         "price": 2151,
         "station": "Eon Blue Apocalypse",
-        "demand": 32318,
+        "demand": 32458,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 2151,
         "station": "Gao Base",
-        "demand": 30541,
+        "demand": 30625,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 2151,
@@ -7047,9 +6792,9 @@
       {
         "price": 2151,
         "station": "X Gateway",
-        "demand": 4363,
+        "demand": 4384,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 2151,
@@ -7091,16 +6836,16 @@
       {
         "price": 172464,
         "station": "Eon Blue Apocalypse",
-        "demand": 24490,
+        "demand": 24596,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 172464,
         "station": "Gao Base",
-        "demand": 19560,
+        "demand": 19614,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 172464,
@@ -7126,16 +6871,16 @@
       {
         "price": 172464,
         "station": "X Gateway",
-        "demand": 686,
+        "demand": 690,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 172464,
         "station": "Saturn Ascending",
-        "demand": 628,
+        "demand": 629,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       }
     ],
     "Robotics": [
@@ -7149,16 +6894,16 @@
       {
         "price": 2498,
         "station": "Gao Base",
-        "demand": 2151379,
+        "demand": 2157205,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 2498,
         "station": "Saturn Ascending",
-        "demand": 432955,
+        "demand": 434068,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 2498,
@@ -7193,30 +6938,30 @@
       {
         "price": 132665,
         "station": "Eon Blue Apocalypse",
-        "demand": 367955,
+        "demand": 369558,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 132665,
         "station": "Gao Base",
-        "demand": 347747,
+        "demand": 348688,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 132665,
         "station": "Saturn Ascending",
-        "demand": 4036,
+        "demand": 4046,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 132665,
         "station": "X Gateway",
-        "demand": 2760,
+        "demand": 2774,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 132665,
@@ -7265,30 +7010,30 @@
       {
         "price": 35655,
         "station": "Eon Blue Apocalypse",
-        "demand": 1184753,
+        "demand": 1189917,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 35655,
         "station": "Gao Base",
-        "demand": 783780,
+        "demand": 785903,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 35655,
         "station": "Saturn Ascending",
-        "demand": 163703,
+        "demand": 164124,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 35655,
         "station": "X Gateway",
-        "demand": 98640,
+        "demand": 99103,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 35655,
@@ -7344,30 +7089,30 @@
       {
         "price": 150328,
         "station": "Eon Blue Apocalypse",
-        "demand": 367955,
+        "demand": 369558,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 150328,
         "station": "Gao Base",
-        "demand": 347747,
+        "demand": 348688,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 150328,
         "station": "Saturn Ascending",
-        "demand": 4036,
+        "demand": 4046,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 150328,
         "station": "X Gateway",
-        "demand": 2760,
+        "demand": 2774,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 150328,
@@ -7416,16 +7161,16 @@
       {
         "price": 1584,
         "station": "Saturn Ascending",
-        "demand": 695852,
+        "demand": 697641,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 1584,
         "station": "X Gateway",
-        "demand": 222802,
+        "demand": 223853,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 1584,
@@ -7453,9 +7198,9 @@
       {
         "price": 4934,
         "station": "Saturn Ascending",
-        "demand": 316441,
+        "demand": 317254,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 4926,
@@ -7490,9 +7235,9 @@
       {
         "price": 7520,
         "station": "Saturn Ascending",
-        "demand": 666275,
+        "demand": 667986,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 7520,
@@ -7504,9 +7249,9 @@
       {
         "price": 7520,
         "station": "X Gateway",
-        "demand": 424844,
+        "demand": 426838,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 7520,
@@ -7541,9 +7286,9 @@
       {
         "price": 1265,
         "station": "Saturn Ascending",
-        "demand": 4734893,
+        "demand": 4747064,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 1265,
@@ -7555,9 +7300,9 @@
       {
         "price": 1265,
         "station": "X Gateway",
-        "demand": 314927,
+        "demand": 316411,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 1265,
@@ -7599,16 +7344,16 @@
       {
         "price": 724,
         "station": "Gao Base",
-        "demand": 556547,
+        "demand": 558098,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 724,
         "station": "Saturn Ascending",
-        "demand": 113924,
+        "demand": 114218,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 589,
@@ -7636,9 +7381,9 @@
       {
         "price": 7446,
         "station": "Eon Blue Apocalypse",
-        "demand": 429319,
+        "demand": 431192,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 7446,
@@ -7650,16 +7395,16 @@
       {
         "price": 7446,
         "station": "X Gateway",
-        "demand": 13747,
+        "demand": 13812,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 7446,
         "station": "Saturn Ascending",
-        "demand": 10329,
+        "demand": 10353,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 7388,
@@ -7715,16 +7460,16 @@
       {
         "price": 51207,
         "station": "Eon Blue Apocalypse",
-        "demand": 224385,
+        "demand": 225364,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 51207,
         "station": "Gao Base",
-        "demand": 212062,
+        "demand": 212638,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 51207,
@@ -7750,16 +7495,16 @@
       {
         "price": 51207,
         "station": "Saturn Ascending",
-        "demand": 44293,
+        "demand": 44407,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 51207,
         "station": "X Gateway",
-        "demand": 30295,
+        "demand": 30438,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 51207,
@@ -7780,16 +7525,16 @@
       {
         "price": 14867,
         "station": "Saturn Ascending",
-        "demand": 253538,
+        "demand": 254189,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 14867,
         "station": "X Gateway",
-        "demand": 202805,
+        "demand": 203761,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 14867,
@@ -7831,16 +7576,16 @@
       {
         "price": 2048,
         "station": "Eon Blue Apocalypse",
-        "demand": 979020,
+        "demand": 983422,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 2048,
         "station": "Gao Base",
-        "demand": 825229,
+        "demand": 827530,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 2048,
@@ -7852,16 +7597,16 @@
       {
         "price": 2048,
         "station": "X Gateway",
-        "demand": 159881,
+        "demand": 160635,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 2048,
         "station": "Saturn Ascending",
-        "demand": 129892,
+        "demand": 130224,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 1844,
@@ -7889,16 +7634,16 @@
       {
         "price": 3099,
         "station": "Eon Blue Apocalypse",
-        "demand": 461120,
+        "demand": 463131,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 3099,
         "station": "Gao Base",
-        "demand": 112463,
+        "demand": 112769,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 3099,
@@ -7910,9 +7655,9 @@
       {
         "price": 3099,
         "station": "Saturn Ascending",
-        "demand": 99823,
+        "demand": 100078,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 3099,
@@ -7924,9 +7669,9 @@
       {
         "price": 3099,
         "station": "X Gateway",
-        "demand": 39159,
+        "demand": 39343,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 3099,
@@ -7961,16 +7706,16 @@
       {
         "price": 4390,
         "station": "Eon Blue Apocalypse",
-        "demand": 3168055,
+        "demand": 3181861,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 4390,
         "station": "X Gateway",
-        "demand": 517419,
+        "demand": 519854,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 4390,
@@ -7982,9 +7727,9 @@
       {
         "price": 4390,
         "station": "Saturn Ascending",
-        "demand": 129383,
+        "demand": 129716,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 4310,
@@ -8040,23 +7785,23 @@
       {
         "price": 12278,
         "station": "Eon Blue Apocalypse",
-        "demand": 2665948,
+        "demand": 2677565,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 12278,
         "station": "X Gateway",
-        "demand": 218187,
+        "demand": 219214,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 12278,
         "station": "Saturn Ascending",
-        "demand": 159147,
+        "demand": 159557,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 12278,
@@ -8112,30 +7857,30 @@
       {
         "price": 238931,
         "station": "Eon Blue Apocalypse",
-        "demand": 367955,
+        "demand": 369558,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 238931,
         "station": "Gao Base",
-        "demand": 347747,
+        "demand": 348688,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 238931,
         "station": "Saturn Ascending",
-        "demand": 4036,
+        "demand": 4046,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 238931,
         "station": "X Gateway",
-        "demand": 2760,
+        "demand": 2774,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 238931,
@@ -8170,9 +7915,9 @@
       {
         "price": 5234,
         "station": "Saturn Ascending",
-        "demand": 300018,
+        "demand": 300789,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 5226,
@@ -8207,16 +7952,16 @@
       {
         "price": 5500,
         "station": "Eon Blue Apocalypse",
-        "demand": 392659,
+        "demand": 394399,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 5500,
         "station": "Gao Base",
-        "demand": 344353,
+        "demand": 345302,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 5500,
@@ -8228,16 +7973,16 @@
       {
         "price": 5500,
         "station": "Saturn Ascending",
-        "demand": 73651,
+        "demand": 73837,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 5427,
         "station": "X Gateway",
-        "demand": 92633,
+        "demand": 93066,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 5363,
@@ -8265,16 +8010,16 @@
       {
         "price": 57456,
         "station": "X Gateway",
-        "demand": 19651,
+        "demand": 19744,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
-        "price": 57396,
+        "price": 57397,
         "station": "Saturn Ascending",
-        "demand": 35520,
+        "demand": 35668,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 57084,
@@ -8302,9 +8047,9 @@
       {
         "price": 4103,
         "station": "Eon Blue Apocalypse",
-        "demand": 21476,
+        "demand": 21573,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 4103,
@@ -8316,23 +8061,23 @@
       {
         "price": 4103,
         "station": "Gao Base",
-        "demand": 11503,
+        "demand": 11535,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 4103,
         "station": "Saturn Ascending",
-        "demand": 4918,
+        "demand": 4930,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 4103,
         "station": "X Gateway",
-        "demand": 2139,
+        "demand": 2149,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 4103,
@@ -8360,16 +8105,16 @@
       {
         "price": 7919,
         "station": "Saturn Ascending",
-        "demand": 623394,
+        "demand": 624995,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 7919,
         "station": "X Gateway",
-        "demand": 339335,
+        "demand": 340928,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 7919,
@@ -8411,16 +8156,16 @@
       {
         "price": 132375,
         "station": "Eon Blue Apocalypse",
-        "demand": 29986,
+        "demand": 30117,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 132375,
         "station": "Gao Base",
-        "demand": 13405,
+        "demand": 13441,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 132375,
@@ -8439,9 +8184,9 @@
       {
         "price": 132375,
         "station": "X Gateway",
-        "demand": 1847,
+        "demand": 1857,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 132375,
@@ -8453,9 +8198,9 @@
       {
         "price": 132375,
         "station": "Saturn Ascending",
-        "demand": 1141,
+        "demand": 1144,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       }
     ],
     "Water": [
@@ -8469,9 +8214,9 @@
       {
         "price": 610,
         "station": "Saturn Ascending",
-        "demand": 445068,
+        "demand": 446210,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 610,
@@ -8497,9 +8242,9 @@
       {
         "price": 601,
         "station": "X Gateway",
-        "demand": 178671,
+        "demand": 179510,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       }
     ],
     "Water Purifiers": [
@@ -8513,23 +8258,23 @@
       {
         "price": 1157,
         "station": "Eon Blue Apocalypse",
-        "demand": 7990162,
+        "demand": 8024985,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 1157,
         "station": "Saturn Ascending",
-        "demand": 677330,
+        "demand": 679067,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 1157,
         "station": "X Gateway",
-        "demand": 610854,
+        "demand": 613740,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 1157,
@@ -8620,16 +8365,16 @@
       {
         "price": 724,
         "station": "Gao Base",
-        "demand": 4000546,
+        "demand": 4011724,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 724,
         "station": "Eon Blue Apocalypse",
-        "demand": 3701072,
+        "demand": 3717781,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 724,
@@ -8641,16 +8386,16 @@
       {
         "price": 724,
         "station": "Saturn Ascending",
-        "demand": 834681,
+        "demand": 836834,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
+        "marketUpdated": "2026-11-28T23:51:03Z"
       },
       {
         "price": 724,
         "station": "X Gateway",
-        "demand": 742299,
+        "demand": 745789,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 724,
@@ -8681,57 +8426,6 @@
         "marketUpdated": "2026-10-28T20:16:17Z"
       }
     ],
-    "Wreckage Components": [
-      {
-        "price": 8986,
-        "station": "Rival Monkeys Foundry",
-        "demand": 19611,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
-        "price": 8965,
-        "station": "Eon Blue Apocalypse",
-        "demand": 68810,
-        "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
-      },
-      {
-        "price": 8965,
-        "station": "Saturn Ascending",
-        "demand": 18295,
-        "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T13:48:07Z"
-      },
-      {
-        "price": 8965,
-        "station": "X Gateway",
-        "demand": 15243,
-        "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
-      },
-      {
-        "price": 8965,
-        "station": "Boltzmann Vision",
-        "demand": 1835,
-        "marketId": 4392466179,
-        "marketUpdated": "2026-11-02T23:11:24Z"
-      },
-      {
-        "price": 8965,
-        "station": "Arkwright Vista",
-        "demand": 1193,
-        "marketId": 4388504067,
-        "marketUpdated": "2026-10-28T20:16:17Z"
-      },
-      {
-        "price": 8965,
-        "station": "Rivers Hub",
-        "demand": 976,
-        "marketId": 4391607555,
-        "marketUpdated": "2026-10-24T04:48:59Z"
-      }
-    ],
     "Advanced Catalysers": [
       {
         "price": 3476,
@@ -8743,9 +8437,9 @@
       {
         "price": 3462,
         "station": "Gao Base",
-        "demand": 7184790,
+        "demand": 7204245,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 3462,
@@ -8787,16 +8481,16 @@
       {
         "price": 209603,
         "station": "Eon Blue Apocalypse",
-        "demand": 24159,
+        "demand": 24264,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 209603,
         "station": "Gao Base",
-        "demand": 22832,
+        "demand": 22894,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 209603,
@@ -8831,16 +8525,16 @@
       {
         "price": 890,
         "station": "Eon Blue Apocalypse",
-        "demand": 1538760,
+        "demand": 1545707,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 890,
         "station": "X Gateway",
-        "demand": 44916,
+        "demand": 45128,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 890,
@@ -8891,9 +8585,9 @@
       {
         "price": 4463,
         "station": "Eon Blue Apocalypse",
-        "demand": 8833646,
+        "demand": 8872142,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 4463,
@@ -8949,16 +8643,16 @@
       {
         "price": 144176,
         "station": "Eon Blue Apocalypse",
-        "demand": 24159,
+        "demand": 24264,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 144176,
         "station": "Gao Base",
-        "demand": 22832,
+        "demand": 22894,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 144176,
@@ -8986,9 +8680,9 @@
       {
         "price": 21287,
         "station": "Eon Blue Apocalypse",
-        "demand": 8115654,
+        "demand": 8151020,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 21236,
@@ -9074,9 +8768,9 @@
       {
         "price": 7420,
         "station": "Eon Blue Apocalypse",
-        "demand": 6495029,
+        "demand": 6523333,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 7420,
@@ -9141,9 +8835,9 @@
       {
         "price": 13461,
         "station": "Eon Blue Apocalypse",
-        "demand": 12694419,
+        "demand": 12749741,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 13461,
@@ -9243,16 +8937,16 @@
       {
         "price": 189989,
         "station": "Eon Blue Apocalypse",
-        "demand": 24159,
+        "demand": 24264,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 189989,
         "station": "Gao Base",
-        "demand": 22832,
+        "demand": 22894,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 189989,
@@ -9287,9 +8981,9 @@
       {
         "price": 4522,
         "station": "Eon Blue Apocalypse",
-        "demand": 2364484,
+        "demand": 2374789,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 4522,
@@ -9331,9 +9025,9 @@
       {
         "price": 13076,
         "station": "Eon Blue Apocalypse",
-        "demand": 8981466,
+        "demand": 9020607,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 13076,
@@ -9368,9 +9062,9 @@
       {
         "price": 5484,
         "station": "Eon Blue Apocalypse",
-        "demand": 13314597,
+        "demand": 13372620,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 5319,
@@ -9412,9 +9106,9 @@
       {
         "price": 4885,
         "station": "Eon Blue Apocalypse",
-        "demand": 353665,
+        "demand": 355205,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 4885,
@@ -9426,9 +9120,9 @@
       {
         "price": 4885,
         "station": "X Gateway",
-        "demand": 19388,
+        "demand": 19479,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 4885,
@@ -9470,9 +9164,9 @@
       {
         "price": 669,
         "station": "Gao Base",
-        "demand": 4400732,
+        "demand": 4412647,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 642,
@@ -9514,16 +9208,16 @@
       {
         "price": 191307,
         "station": "Eon Blue Apocalypse",
-        "demand": 24159,
+        "demand": 24264,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 191307,
         "station": "Gao Base",
-        "demand": 22832,
+        "demand": 22894,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 191307,
@@ -9602,9 +9296,9 @@
       {
         "price": 53719,
         "station": "Eon Blue Apocalypse",
-        "demand": 2716177,
+        "demand": 2728013,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 53719,
@@ -9646,9 +9340,9 @@
       {
         "price": 4829,
         "station": "Gao Base",
-        "demand": 109530,
+        "demand": 109833,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       }
     ],
     "Power Generators": [
@@ -9669,23 +9363,23 @@
       {
         "price": 3054,
         "station": "Eon Blue Apocalypse",
-        "demand": 4771709,
+        "demand": 4792507,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 3054,
         "station": "Gao Base",
-        "demand": 4003195,
+        "demand": 4014038,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 3054,
         "station": "X Gateway",
-        "demand": 231174,
+        "demand": 232263,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 3054,
@@ -9743,9 +9437,9 @@
       {
         "price": 6589,
         "station": "Gao Base",
-        "demand": 3937687,
+        "demand": 3948350,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 6589,
@@ -9780,9 +9474,9 @@
       {
         "price": 5008,
         "station": "Eon Blue Apocalypse",
-        "demand": 14797772,
+        "demand": 14862262,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 5008,
@@ -9838,16 +9532,16 @@
       {
         "price": 166524,
         "station": "Eon Blue Apocalypse",
-        "demand": 24159,
+        "demand": 24264,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 166524,
         "station": "Gao Base",
-        "demand": 22832,
+        "demand": 22894,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 166524,
@@ -9933,9 +9627,9 @@
       {
         "price": 3831,
         "station": "Eon Blue Apocalypse",
-        "demand": 18424742,
+        "demand": 18505037,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 3831,
@@ -9977,16 +9671,16 @@
       {
         "price": 1860,
         "station": "Eon Blue Apocalypse",
-        "demand": 1000829,
+        "demand": 1005330,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-28T12:49:47Z"
+        "marketUpdated": "2026-11-29T07:06:06Z"
       },
       {
         "price": 1860,
         "station": "Gao Base",
-        "demand": 860223,
+        "demand": 862625,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 1860,
@@ -9998,9 +9692,9 @@
       {
         "price": 1860,
         "station": "X Gateway",
-        "demand": 172954,
+        "demand": 173770,
         "marketId": 4394287619,
-        "marketUpdated": "2026-11-28T05:21:18Z"
+        "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
         "price": 1715,
@@ -10008,6 +9702,156 @@
         "demand": 4199,
         "marketId": 4401113859,
         "marketUpdated": "2026-11-03T20:51:10Z"
+      }
+    ],
+    "Black Box": [
+      {
+        "price": 31082,
+        "station": "Rival Monkeys Foundry",
+        "demand": 4917,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-04T03:51:43Z"
+      },
+      {
+        "price": 31039,
+        "station": "Rivers Hub",
+        "demand": 1933,
+        "marketId": 4391607555,
+        "marketUpdated": "2026-10-24T04:48:59Z"
+      },
+      {
+        "price": 31039,
+        "station": "Arkwright Vista",
+        "demand": 959,
+        "marketId": 4388504067,
+        "marketUpdated": "2026-10-28T20:16:17Z"
+      },
+      {
+        "price": 31039,
+        "station": "Boltzmann Vision",
+        "demand": 956,
+        "marketId": 4392466179,
+        "marketUpdated": "2026-11-02T23:11:24Z"
+      }
+    ],
+    "Damaged Escape Pod": [
+      {
+        "price": 16932,
+        "station": "Rival Monkeys Foundry",
+        "demand": 5403,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-04T03:51:43Z"
+      },
+      {
+        "price": 16903,
+        "station": "Boltzmann Vision",
+        "demand": 1084,
+        "marketId": 4392466179,
+        "marketUpdated": "2026-11-02T23:11:24Z"
+      },
+      {
+        "price": 16903,
+        "station": "Arkwright Vista",
+        "demand": 728,
+        "marketId": 4388504067,
+        "marketUpdated": "2026-10-28T20:16:17Z"
+      },
+      {
+        "price": 16903,
+        "station": "Rivers Hub",
+        "demand": 510,
+        "marketId": 4391607555,
+        "marketUpdated": "2026-10-24T04:48:59Z"
+      }
+    ],
+    "Hostages": [
+      {
+        "price": 34625,
+        "station": "Rival Monkeys Foundry",
+        "demand": 3314,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-04T03:51:43Z"
+      },
+      {
+        "price": 34584,
+        "station": "Rivers Hub",
+        "demand": 889,
+        "marketId": 4391607555,
+        "marketUpdated": "2026-10-24T04:48:59Z"
+      },
+      {
+        "price": 34584,
+        "station": "Boltzmann Vision",
+        "demand": 545,
+        "marketId": 4392466179,
+        "marketUpdated": "2026-11-02T23:11:24Z"
+      },
+      {
+        "price": 34584,
+        "station": "Arkwright Vista",
+        "demand": 515,
+        "marketId": 4388504067,
+        "marketUpdated": "2026-10-28T20:16:17Z"
+      }
+    ],
+    "Occupied Escape Pod": [
+      {
+        "price": 30371,
+        "station": "Rival Monkeys Foundry",
+        "demand": 4917,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-04T03:51:43Z"
+      },
+      {
+        "price": 30333,
+        "station": "Rivers Hub",
+        "demand": 1933,
+        "marketId": 4391607555,
+        "marketUpdated": "2026-10-24T04:48:59Z"
+      },
+      {
+        "price": 30333,
+        "station": "Arkwright Vista",
+        "demand": 959,
+        "marketId": 4388504067,
+        "marketUpdated": "2026-10-28T20:16:17Z"
+      },
+      {
+        "price": 30333,
+        "station": "Boltzmann Vision",
+        "demand": 956,
+        "marketId": 4392466179,
+        "marketUpdated": "2026-11-02T23:11:24Z"
+      }
+    ],
+    "Personal Effects": [
+      {
+        "price": 9564,
+        "station": "Rival Monkeys Foundry",
+        "demand": 4917,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-04T03:51:43Z"
+      },
+      {
+        "price": 9542,
+        "station": "Rivers Hub",
+        "demand": 1933,
+        "marketId": 4391607555,
+        "marketUpdated": "2026-10-24T04:48:59Z"
+      },
+      {
+        "price": 9542,
+        "station": "Arkwright Vista",
+        "demand": 959,
+        "marketId": 4388504067,
+        "marketUpdated": "2026-10-28T20:16:17Z"
+      },
+      {
+        "price": 9542,
+        "station": "Boltzmann Vision",
+        "demand": 956,
+        "marketId": 4392466179,
+        "marketUpdated": "2026-11-02T23:11:24Z"
       }
     ],
     "Scrap": [
@@ -10022,6 +9866,36 @@
         "price": 330,
         "station": "Rivers Hub",
         "demand": 6981,
+        "marketId": 4391607555,
+        "marketUpdated": "2026-10-24T04:48:59Z"
+      }
+    ],
+    "Wreckage Components": [
+      {
+        "price": 8986,
+        "station": "Rival Monkeys Foundry",
+        "demand": 19611,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-04T03:51:43Z"
+      },
+      {
+        "price": 8965,
+        "station": "Boltzmann Vision",
+        "demand": 1835,
+        "marketId": 4392466179,
+        "marketUpdated": "2026-11-02T23:11:24Z"
+      },
+      {
+        "price": 8965,
+        "station": "Arkwright Vista",
+        "demand": 1193,
+        "marketId": 4388504067,
+        "marketUpdated": "2026-10-28T20:16:17Z"
+      },
+      {
+        "price": 8965,
+        "station": "Rivers Hub",
+        "demand": 976,
         "marketId": 4391607555,
         "marketUpdated": "2026-10-24T04:48:59Z"
       }
@@ -10060,9 +9934,9 @@
       {
         "price": 2894,
         "station": "Gao Base",
-        "demand": 7770852,
+        "demand": 7791894,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 2894,
@@ -10187,9 +10061,9 @@
       {
         "price": 2783,
         "station": "Gao Base",
-        "demand": 124096,
+        "demand": 124432,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 2783,
@@ -10203,9 +10077,9 @@
       {
         "price": 7003,
         "station": "Gao Base",
-        "demand": 198907,
+        "demand": 199446,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       }
     ],
     "Power Transfer Bus": [
@@ -10226,18 +10100,18 @@
       {
         "price": 2639,
         "station": "Gao Base",
-        "demand": 74172,
+        "demand": 74372,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       }
     ],
     "Reinforced Mounting Plate": [
       {
         "price": 2936,
         "station": "Gao Base",
-        "demand": 169066,
+        "demand": 169525,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       },
       {
         "price": 2936,
@@ -10251,9 +10125,9 @@
       {
         "price": 2498,
         "station": "Gao Base",
-        "demand": 148351,
+        "demand": 148751,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-28T05:04:10Z"
+        "marketUpdated": "2026-11-29T06:11:12Z"
       }
     ]
   }
