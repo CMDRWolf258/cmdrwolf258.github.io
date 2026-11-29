@@ -1,91 +1,91 @@
 {
   "system": "NGC 2546 Sector UZ-G d10-16",
-  "generatedAt": "2026-11-29T07:23:04.193829+00:00",
+  "generatedAt": "2026-11-29T20:29:50.624168+00:00",
   "minimumStoredDemand": 500,
   "commodities": {
     "Advanced Medicines": {
-      "price": 1708,
-      "station": "Rival Monkeys Foundry",
-      "demand": 311282,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 1697,
+      "station": "Saturn Ascending",
+      "demand": 222064,
+      "marketId": 4374632451,
+      "marketUpdated": "2026-11-29T18:18:04Z"
     },
     "Agri-Medicines": {
-      "price": 1560,
-      "station": "Rival Monkeys Foundry",
-      "demand": 131843,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 1553,
+      "station": "Saturn Ascending",
+      "demand": 113172,
+      "marketId": 4374632451,
+      "marketUpdated": "2026-11-29T18:18:04Z"
     },
     "Agronomic Treatment": {
-      "price": 5817,
-      "station": "Rival Monkeys Foundry",
-      "demand": 2567,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 3397,
+      "station": "Saturn Ascending",
+      "demand": 4222,
+      "marketId": 4374632451,
+      "marketUpdated": "2026-11-29T18:18:04Z"
     },
     "Algae": {
-      "price": 620,
-      "station": "Rival Monkeys Foundry",
-      "demand": 1584504,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 613,
+      "station": "Saturn Ascending",
+      "demand": 1118375,
+      "marketId": 4374632451,
+      "marketUpdated": "2026-11-29T18:18:04Z"
     },
     "Aluminium": {
       "price": 3130,
       "station": "Saturn Ascending",
-      "demand": 389376,
+      "demand": 390376,
       "marketId": 4374632451,
-      "marketUpdated": "2026-11-28T23:51:03Z"
+      "marketUpdated": "2026-11-29T18:18:04Z"
     },
     "Animal Monitors": {
-      "price": 1743,
-      "station": "Rival Monkeys Foundry",
-      "demand": 486004,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 777,
+      "station": "Saturn Ascending",
+      "demand": 919491,
+      "marketId": 4374632451,
+      "marketUpdated": "2026-11-29T18:18:04Z"
     },
     "Aquaponic Systems": {
-      "price": 2268,
-      "station": "Rival Monkeys Foundry",
-      "demand": 427364,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 2244,
+      "station": "Saturn Ascending",
+      "demand": 416311,
+      "marketId": 4374632451,
+      "marketUpdated": "2026-11-29T18:18:04Z"
     },
     "Articulation Motors": {
       "price": 7465,
-      "station": "Rival Monkeys Foundry",
-      "demand": 5779,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "station": "Clarke Complex",
+      "demand": 1821,
+      "marketId": 4401113859,
+      "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Auto-Fabricators": {
-      "price": 4599,
+      "price": 4347,
       "station": "Rival Monkeys Foundry",
-      "demand": 169375,
+      "demand": 104887,
       "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "marketUpdated": "2026-11-29T09:20:27Z"
     },
     "Bastnasite": {
-      "price": 192960,
-      "station": "Rival Monkeys Foundry",
-      "demand": 68751,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 120493,
+      "station": "Arkwright Vista",
+      "demand": 12384,
+      "marketId": 4388504067,
+      "marketUpdated": "2026-10-28T20:16:17Z"
     },
     "Battle Weapons": {
       "price": 7446,
       "station": "Saturn Ascending",
-      "demand": 101284,
+      "demand": 101545,
       "marketId": 4374632451,
-      "marketUpdated": "2026-11-28T23:51:03Z"
+      "marketUpdated": "2026-11-29T18:18:04Z"
     },
     "Beer": {
       "price": 652,
-      "station": "Rival Monkeys Foundry",
-      "demand": 1237148,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "station": "Clarke Complex",
+      "demand": 31131,
+      "marketId": 4401113859,
+      "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Beryllium": {
       "price": 42175,
@@ -95,81 +95,81 @@
       "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Bioreducing Lichen": {
-      "price": 1498,
-      "station": "Rival Monkeys Foundry",
-      "demand": 707670,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 1488,
+      "station": "Saturn Ascending",
+      "demand": 1502762,
+      "marketId": 4374632451,
+      "marketUpdated": "2026-11-29T18:18:04Z"
     },
     "Bismuth": {
-      "price": 2979,
-      "station": "Rival Monkeys Foundry",
-      "demand": 178291,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 2966,
+      "station": "Saturn Ascending",
+      "demand": 111731,
+      "marketId": 4374632451,
+      "marketUpdated": "2026-11-29T18:18:04Z"
     },
     "Bootleg Liquor": {
-      "price": 632,
-      "station": "Rival Monkeys Foundry",
-      "demand": 12394,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 625,
+      "station": "Saturn Ascending",
+      "demand": 4845,
+      "marketId": 4374632451,
+      "marketUpdated": "2026-11-29T18:18:04Z"
     },
     "Bromellite": {
       "price": 75095,
-      "station": "Rival Monkeys Foundry",
-      "demand": 71689,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "station": "Clarke Complex",
+      "demand": 22582,
+      "marketId": 4401113859,
+      "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "CMM Composite": {
-      "price": 6608,
-      "station": "Rival Monkeys Foundry",
-      "demand": 187437,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 6589,
+      "station": "Saturn Ascending",
+      "demand": 148064,
+      "marketId": 4374632451,
+      "marketUpdated": "2026-11-29T18:18:04Z"
     },
     "Ceramic Composites": {
       "price": 1753,
-      "station": "Rival Monkeys Foundry",
-      "demand": 5387872,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "station": "Clarke Complex",
+      "demand": 56138,
+      "marketId": 4401113859,
+      "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Chemical Waste": {
-      "price": 617,
-      "station": "Rival Monkeys Foundry",
-      "demand": 307376,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 610,
+      "station": "Saturn Ascending",
+      "demand": 12450,
+      "marketId": 4374632451,
+      "marketUpdated": "2026-11-29T18:18:04Z"
     },
     "Clothing": {
       "price": 1201,
-      "station": "Rival Monkeys Foundry",
-      "demand": 850105,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "station": "Clarke Complex",
+      "demand": 33177,
+      "marketId": 4401113859,
+      "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Coffee": {
-      "price": 1871,
-      "station": "Rival Monkeys Foundry",
-      "demand": 77184,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 1860,
+      "station": "Saturn Ascending",
+      "demand": 59308,
+      "marketId": 4374632451,
+      "marketUpdated": "2026-11-29T18:18:04Z"
     },
     "Combat Stabilisers": {
       "price": 3462,
       "station": "Saturn Ascending",
-      "demand": 62544,
+      "demand": 62703,
       "marketId": 4374632451,
-      "marketUpdated": "2026-11-28T23:51:03Z"
+      "marketUpdated": "2026-11-29T18:18:04Z"
     },
     "Computer Components": {
       "price": 1037,
-      "station": "Rival Monkeys Foundry",
-      "demand": 171027,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "station": "Clarke Complex",
+      "demand": 51422,
+      "marketId": 4401113859,
+      "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Conductive Fabrics": {
       "price": 2187,
@@ -179,123 +179,123 @@
       "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Consumer Technology": {
-      "price": 7465,
-      "station": "Rival Monkeys Foundry",
-      "demand": 149054,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 7446,
+      "station": "Saturn Ascending",
+      "demand": 123341,
+      "marketId": 4374632451,
+      "marketUpdated": "2026-11-29T18:18:04Z"
     },
     "Copper": {
       "price": 1025,
       "station": "Saturn Ascending",
-      "demand": 1781195,
+      "demand": 1785768,
       "marketId": 4374632451,
-      "marketUpdated": "2026-11-28T23:51:03Z"
+      "marketUpdated": "2026-11-29T18:18:04Z"
     },
     "Crop Harvesters": {
       "price": 2783,
       "station": "Saturn Ascending",
-      "demand": 262366,
+      "demand": 263041,
       "marketId": 4374632451,
-      "marketUpdated": "2026-11-28T23:51:03Z"
+      "marketUpdated": "2026-11-29T18:18:04Z"
     },
     "Cryolite": {
       "price": 28340,
-      "station": "Rival Monkeys Foundry",
-      "demand": 661481,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "station": "Clarke Complex",
+      "demand": 133467,
+      "marketId": 4401113859,
+      "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Deuterium": {
-      "price": 99719,
-      "station": "Rival Monkeys Foundry",
-      "demand": 68751,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 62250,
+      "station": "Arkwright Vista",
+      "demand": 12384,
+      "marketId": 4388504067,
+      "marketUpdated": "2026-10-28T20:16:17Z"
     },
     "Diamond": {
-      "price": 295136,
-      "station": "Rival Monkeys Foundry",
-      "demand": 68751,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 182041,
+      "station": "Arkwright Vista",
+      "demand": 12384,
+      "marketId": 4388504067,
+      "marketUpdated": "2026-10-28T20:16:17Z"
     },
     "Domestic Appliances": {
       "price": 1028,
       "station": "Saturn Ascending",
-      "demand": 194291,
+      "demand": 194790,
       "marketId": 4374632451,
-      "marketUpdated": "2026-11-28T23:51:03Z"
+      "marketUpdated": "2026-11-29T18:18:04Z"
     },
     "Emergency Power Cells": {
-      "price": 2796,
-      "station": "Rival Monkeys Foundry",
-      "demand": 64500,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 2783,
+      "station": "Saturn Ascending",
+      "demand": 105018,
+      "marketId": 4374632451,
+      "marketUpdated": "2026-11-29T18:18:04Z"
     },
     "Energy Grid Assembly": {
       "price": 3113,
-      "station": "Rival Monkeys Foundry",
-      "demand": 17555,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "station": "Clarke Complex",
+      "demand": 4615,
+      "marketId": 4401113859,
+      "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Exhaust Manifold": {
       "price": 2273,
-      "station": "Rival Monkeys Foundry",
-      "demand": 17296,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "station": "Clarke Complex",
+      "demand": 5451,
+      "marketId": 4401113859,
+      "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Explosives": {
-      "price": 1410,
-      "station": "Rival Monkeys Foundry",
-      "demand": 2897284,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 1157,
+      "station": "Saturn Ascending",
+      "demand": 979944,
+      "marketId": 4374632451,
+      "marketUpdated": "2026-11-29T18:18:04Z"
     },
     "Fish": {
       "price": 899,
-      "station": "Rival Monkeys Foundry",
-      "demand": 759692,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "station": "Clarke Complex",
+      "demand": 19371,
+      "marketId": 4401113859,
+      "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Fruit and Vegetables": {
       "price": 793,
       "station": "Saturn Ascending",
-      "demand": 194327,
+      "demand": 194825,
       "marketId": 4374632451,
-      "marketUpdated": "2026-11-28T23:51:03Z"
+      "marketUpdated": "2026-11-29T18:18:04Z"
     },
     "Gallium": {
       "price": 26615,
       "station": "Saturn Ascending",
-      "demand": 171301,
+      "demand": 171742,
       "marketId": 4374632451,
-      "marketUpdated": "2026-11-28T23:51:03Z"
+      "marketUpdated": "2026-11-29T18:18:04Z"
     },
     "Goslarite": {
       "price": 14873,
-      "station": "Rival Monkeys Foundry",
-      "demand": 2595442,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "station": "Clarke Complex",
+      "demand": 29735,
+      "marketId": 4401113859,
+      "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Grain": {
-      "price": 684,
-      "station": "Rival Monkeys Foundry",
-      "demand": 1672120,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 676,
+      "station": "Saturn Ascending",
+      "demand": 1432220,
+      "marketId": 4374632451,
+      "marketUpdated": "2026-11-29T18:18:04Z"
     },
     "H.E. Suits": {
-      "price": 756,
-      "station": "Rival Monkeys Foundry",
-      "demand": 3451805,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 748,
+      "station": "Saturn Ascending",
+      "demand": 3187164,
+      "marketId": 4374632451,
+      "marketUpdated": "2026-11-29T18:18:04Z"
     },
     "HN Shock Mount": {
       "price": 2379,
@@ -306,45 +306,45 @@
     },
     "Hardware Diagnostic Sensor": {
       "price": 7465,
-      "station": "Rival Monkeys Foundry",
-      "demand": 10500,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "station": "Clarke Complex",
+      "demand": 2762,
+      "marketId": 4401113859,
+      "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Heatsink Interlink": {
       "price": 2517,
-      "station": "Rival Monkeys Foundry",
-      "demand": 15969,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "station": "Clarke Complex",
+      "demand": 5032,
+      "marketId": 4401113859,
+      "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Helium": {
-      "price": 236608,
-      "station": "Rival Monkeys Foundry",
-      "demand": 1839,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 130071,
+      "station": "Saturn Ascending",
+      "demand": 721,
+      "marketId": 4374632451,
+      "marketUpdated": "2026-11-29T18:18:04Z"
     },
     "Helium-3": {
-      "price": 221421,
-      "station": "Rival Monkeys Foundry",
-      "demand": 1839,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 121725,
+      "station": "Saturn Ascending",
+      "demand": 721,
+      "marketId": 4374632451,
+      "marketUpdated": "2026-11-29T18:18:04Z"
     },
     "Hydrogen Peroxide": {
       "price": 2983,
-      "station": "Rival Monkeys Foundry",
-      "demand": 1768092,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "station": "Clarke Complex",
+      "demand": 30412,
+      "marketId": 4401113859,
+      "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Indium": {
       "price": 24935,
       "station": "Saturn Ascending",
-      "demand": 93113,
+      "demand": 93351,
       "marketId": 4374632451,
-      "marketUpdated": "2026-11-28T23:51:03Z"
+      "marketUpdated": "2026-11-29T18:18:04Z"
     },
     "Insulating Membrane": {
       "price": 11549,
@@ -355,52 +355,52 @@
     },
     "Iridium": {
       "price": 437348,
-      "station": "Rival Monkeys Foundry",
-      "demand": 55983,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "station": "Clarke Complex",
+      "demand": 3639,
+      "marketId": 4401113859,
+      "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Jadeite": {
       "price": 49937,
-      "station": "Rival Monkeys Foundry",
-      "demand": 47130,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "station": "Clarke Complex",
+      "demand": 5634,
+      "marketId": 4401113859,
+      "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Land Enrichment Systems": {
-      "price": 5516,
-      "station": "Rival Monkeys Foundry",
-      "demand": 36695,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 5500,
+      "station": "Saturn Ascending",
+      "demand": 204885,
+      "marketId": 4374632451,
+      "marketUpdated": "2026-11-29T18:18:04Z"
     },
     "Lanthanum": {
       "price": 9564,
-      "station": "Rival Monkeys Foundry",
-      "demand": 128975,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "station": "Clarke Complex",
+      "demand": 40779,
+      "marketId": 4401113859,
+      "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Leather": {
-      "price": 652,
-      "station": "Rival Monkeys Foundry",
-      "demand": 2783050,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 645,
+      "station": "Saturn Ascending",
+      "demand": 1201740,
+      "marketId": 4374632451,
+      "marketUpdated": "2026-11-29T18:18:04Z"
     },
     "Liquid oxygen": {
       "price": 2132,
       "station": "Saturn Ascending",
-      "demand": 805798,
+      "demand": 807866,
       "marketId": 4374632451,
-      "marketUpdated": "2026-11-28T23:51:03Z"
+      "marketUpdated": "2026-11-29T18:18:04Z"
     },
     "Liquor": {
       "price": 1145,
-      "station": "Rival Monkeys Foundry",
-      "demand": 56456,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "station": "Clarke Complex",
+      "demand": 2093,
+      "marketId": 4401113859,
+      "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Lithium": {
       "price": 2296,
@@ -411,38 +411,38 @@
     },
     "Lithium Hydroxide": {
       "price": 5516,
-      "station": "Rival Monkeys Foundry",
-      "demand": 299141,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "station": "Clarke Complex",
+      "demand": 35838,
+      "marketId": 4401113859,
+      "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Low Temperature Diamonds": {
-      "price": 287420,
-      "station": "Rival Monkeys Foundry",
-      "demand": 5075,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 176602,
+      "station": "Arkwright Vista",
+      "demand": 812,
+      "marketId": 4388504067,
+      "marketUpdated": "2026-10-28T20:16:17Z"
     },
     "Magnesite": {
-      "price": 93389,
-      "station": "Rival Monkeys Foundry",
-      "demand": 68751,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 58296,
+      "station": "Arkwright Vista",
+      "demand": 12384,
+      "marketId": 4388504067,
+      "marketUpdated": "2026-10-28T20:16:17Z"
     },
     "Magnetic Emitter Coil": {
       "price": 1708,
-      "station": "Rival Monkeys Foundry",
-      "demand": 23934,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "station": "Clarke Complex",
+      "demand": 7541,
+      "marketId": 4401113859,
+      "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Medical Diagnostic Equipment": {
-      "price": 3476,
-      "station": "Rival Monkeys Foundry",
-      "demand": 18056,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 3462,
+      "station": "Saturn Ascending",
+      "demand": 154965,
+      "marketId": 4374632451,
+      "marketUpdated": "2026-11-29T18:18:04Z"
     },
     "Meta-Alloys": {
       "price": 213992,
@@ -460,24 +460,24 @@
     },
     "Methanol Monohydrate Crystals": {
       "price": 2870,
-      "station": "Rival Monkeys Foundry",
-      "demand": 222172,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "station": "Clarke Complex",
+      "demand": 69988,
+      "marketId": 4401113859,
+      "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Micro Controllers": {
-      "price": 6220,
-      "station": "Rival Monkeys Foundry",
-      "demand": 44317,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 6202,
+      "station": "Saturn Ascending",
+      "demand": 74200,
+      "marketId": 4374632451,
+      "marketUpdated": "2026-11-29T18:18:04Z"
     },
     "Micro-weave Cooling Hoses": {
       "price": 1787,
-      "station": "Rival Monkeys Foundry",
-      "demand": 516405,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "station": "Clarke Complex",
+      "demand": 7882,
+      "marketId": 4401113859,
+      "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Military Grade Fabrics": {
       "price": 4218,
@@ -487,60 +487,60 @@
       "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Mineral Extractors": {
-      "price": 1584,
-      "station": "Rival Monkeys Foundry",
-      "demand": 3851664,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 1366,
+      "station": "Clarke Complex",
+      "demand": 8107,
+      "marketId": 4401113859,
+      "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Mineral Oil": {
-      "price": 1211,
-      "station": "Rival Monkeys Foundry",
-      "demand": 8294572,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 1197,
+      "station": "Saturn Ascending",
+      "demand": 357953,
+      "marketId": 4374632451,
+      "marketUpdated": "2026-11-29T18:18:04Z"
     },
     "Modular Terminals": {
       "price": 2391,
-      "station": "Rival Monkeys Foundry",
-      "demand": 16887,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "station": "Clarke Complex",
+      "demand": 5320,
+      "marketId": 4401113859,
+      "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Moissanite": {
       "price": 72504,
-      "station": "Rival Monkeys Foundry",
-      "demand": 96518,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "station": "Clarke Complex",
+      "demand": 11536,
+      "marketId": 4401113859,
+      "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Monazite": {
-      "price": 716428,
-      "station": "Rival Monkeys Foundry",
-      "demand": 2245,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 393863,
+      "station": "King's Mountain View",
+      "demand": 5381,
+      "marketId": 4374964995,
+      "marketUpdated": "2026-11-28T12:42:04Z"
     },
     "Nanobreakers": {
       "price": 2273,
-      "station": "Rival Monkeys Foundry",
-      "demand": 31513,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "station": "Clarke Complex",
+      "demand": 8288,
+      "marketId": 4401113859,
+      "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Natural Fabrics": {
-      "price": 1159,
-      "station": "Rival Monkeys Foundry",
-      "demand": 2391762,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 1148,
+      "station": "Saturn Ascending",
+      "demand": 9158191,
+      "marketId": 4374632451,
+      "marketUpdated": "2026-11-29T18:18:04Z"
     },
     "Neofabric Insulation": {
       "price": 5857,
-      "station": "Rival Monkeys Foundry",
-      "demand": 42770,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "station": "Clarke Complex",
+      "demand": 12760,
+      "marketId": 4401113859,
+      "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Nerve Agents": {
       "price": 13972,
@@ -550,53 +550,53 @@
       "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Olivine": {
-      "price": 76754,
-      "station": "Rival Monkeys Foundry",
-      "demand": 68751,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 47906,
+      "station": "Arkwright Vista",
+      "demand": 12384,
+      "marketId": 4388504067,
+      "marketUpdated": "2026-10-28T20:16:17Z"
     },
     "Osmium": {
       "price": 164021,
-      "station": "Rival Monkeys Foundry",
-      "demand": 42668,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "station": "Clarke Complex",
+      "demand": 2789,
+      "marketId": 4401113859,
+      "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Painite": {
-      "price": 90761,
-      "station": "Rival Monkeys Foundry",
-      "demand": 13129,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 89422,
+      "station": "Arkwright Vista",
+      "demand": 874,
+      "marketId": 4388504067,
+      "marketUpdated": "2026-10-28T20:16:17Z"
     },
     "Performance Enhancers": {
       "price": 7446,
       "station": "Saturn Ascending",
-      "demand": 111372,
+      "demand": 111659,
       "marketId": 4374632451,
-      "marketUpdated": "2026-11-28T23:51:03Z"
+      "marketUpdated": "2026-11-29T18:18:04Z"
     },
     "Periclase Dunite": {
-      "price": 437348,
-      "station": "Rival Monkeys Foundry",
-      "demand": 68751,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 268797,
+      "station": "Arkwright Vista",
+      "demand": 12384,
+      "marketId": 4388504067,
+      "marketUpdated": "2026-10-28T20:16:17Z"
     },
     "Pesticides": {
-      "price": 756,
-      "station": "Rival Monkeys Foundry",
-      "demand": 66790,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 748,
+      "station": "Saturn Ascending",
+      "demand": 64955,
+      "marketId": 4374632451,
+      "marketUpdated": "2026-11-29T18:18:04Z"
     },
     "Platinum": {
       "price": 222648,
-      "station": "Rival Monkeys Foundry",
-      "demand": 8398,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "station": "Clarke Complex",
+      "demand": 804,
+      "marketId": 4401113859,
+      "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Polymers": {
       "price": 1099,
@@ -607,80 +607,80 @@
     },
     "Power Converter": {
       "price": 1787,
-      "station": "Rival Monkeys Foundry",
-      "demand": 22603,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "station": "Clarke Complex",
+      "demand": 7121,
+      "marketId": 4401113859,
+      "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Praseodymium": {
       "price": 8445,
-      "station": "Rival Monkeys Foundry",
-      "demand": 371469,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "station": "Clarke Complex",
+      "demand": 24143,
+      "marketId": 4401113859,
+      "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Progenitor Cells": {
-      "price": 7465,
-      "station": "Rival Monkeys Foundry",
-      "demand": 53119,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 7446,
+      "station": "Saturn Ascending",
+      "demand": 40145,
+      "marketId": 4374632451,
+      "marketUpdated": "2026-11-29T18:18:04Z"
     },
     "Pyrophyllite": {
       "price": 27384,
-      "station": "Rival Monkeys Foundry",
-      "demand": 2929187,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "station": "Clarke Complex",
+      "demand": 236967,
+      "marketId": 4401113859,
+      "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Quartz Pyroxenite": {
-      "price": 113724,
-      "station": "Rival Monkeys Foundry",
-      "demand": 68751,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 70997,
+      "station": "Arkwright Vista",
+      "demand": 12384,
+      "marketId": 4388504067,
+      "marketUpdated": "2026-10-28T20:16:17Z"
     },
     "Radiation Baffle": {
       "price": 2162,
-      "station": "Rival Monkeys Foundry",
-      "demand": 6777,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "station": "Clarke Complex",
+      "demand": 812,
+      "marketId": 4401113859,
+      "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Rhodplumsite": {
-      "price": 261411,
-      "station": "Rival Monkeys Foundry",
-      "demand": 3765,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 258695,
+      "station": "Arkwright Vista",
+      "demand": 827,
+      "marketId": 4388504067,
+      "marketUpdated": "2026-10-28T20:16:17Z"
     },
     "Robotics": {
-      "price": 2843,
-      "station": "Rival Monkeys Foundry",
-      "demand": 912734,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 2498,
+      "station": "Saturn Ascending",
+      "demand": 435184,
+      "marketId": 4374632451,
+      "marketUpdated": "2026-11-29T18:18:04Z"
     },
     "Ruby": {
-      "price": 241940,
-      "station": "Rival Monkeys Foundry",
-      "demand": 68751,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 149248,
+      "station": "Arkwright Vista",
+      "demand": 12384,
+      "marketId": 4388504067,
+      "marketUpdated": "2026-10-28T20:16:17Z"
     },
     "Samarium": {
       "price": 35712,
-      "station": "Rival Monkeys Foundry",
-      "demand": 236391,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "station": "Clarke Complex",
+      "demand": 15365,
+      "marketId": 4401113859,
+      "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Sapphire": {
-      "price": 275050,
-      "station": "Rival Monkeys Foundry",
-      "demand": 68751,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 169118,
+      "station": "Arkwright Vista",
+      "demand": 12384,
+      "marketId": 4388504067,
+      "marketUpdated": "2026-10-28T20:16:17Z"
     },
     "Semiconductors": {
       "price": 1595,
@@ -692,9 +692,9 @@
     "Steel": {
       "price": 4934,
       "station": "Saturn Ascending",
-      "demand": 317254,
+      "demand": 318069,
       "marketId": 4374632451,
-      "marketUpdated": "2026-11-28T23:51:03Z"
+      "marketUpdated": "2026-11-29T18:18:04Z"
     },
     "Superconductors": {
       "price": 7540,
@@ -711,25 +711,25 @@
       "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Synthetic Meat": {
-      "price": 732,
-      "station": "Rival Monkeys Foundry",
-      "demand": 157264,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 724,
+      "station": "Saturn Ascending",
+      "demand": 114510,
+      "marketId": 4374632451,
+      "marketUpdated": "2026-11-29T18:18:04Z"
     },
     "Synthetic Reagents": {
-      "price": 7465,
-      "station": "Rival Monkeys Foundry",
-      "demand": 7597,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 7446,
+      "station": "Saturn Ascending",
+      "demand": 10382,
+      "marketId": 4374632451,
+      "marketUpdated": "2026-11-29T18:18:04Z"
     },
     "Taaffeite": {
       "price": 61520,
-      "station": "Rival Monkeys Foundry",
-      "demand": 47130,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "station": "Clarke Complex",
+      "demand": 5634,
+      "marketId": 4401113859,
+      "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Tantalum": {
       "price": 14894,
@@ -739,46 +739,46 @@
       "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Tea": {
-      "price": 2059,
-      "station": "Rival Monkeys Foundry",
-      "demand": 255503,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 2048,
+      "station": "Saturn Ascending",
+      "demand": 130561,
+      "marketId": 4374632451,
+      "marketUpdated": "2026-11-29T18:18:04Z"
     },
     "Telemetry Suite": {
       "price": 3113,
-      "station": "Rival Monkeys Foundry",
-      "demand": 23435,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "station": "Clarke Complex",
+      "demand": 6162,
+      "marketId": 4401113859,
+      "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Thallium": {
-      "price": 4406,
-      "station": "Rival Monkeys Foundry",
-      "demand": 124674,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 4390,
+      "station": "Saturn Ascending",
+      "demand": 130048,
+      "marketId": 4374632451,
+      "marketUpdated": "2026-11-29T18:18:04Z"
     },
     "Thorium": {
       "price": 12303,
-      "station": "Rival Monkeys Foundry",
-      "demand": 124059,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "station": "Clarke Complex",
+      "demand": 71008,
+      "marketId": 4401113859,
+      "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Thortveitite": {
-      "price": 437348,
-      "station": "Rival Monkeys Foundry",
-      "demand": 68751,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 268797,
+      "station": "Arkwright Vista",
+      "demand": 12384,
+      "marketId": 4388504067,
+      "marketUpdated": "2026-10-28T20:16:17Z"
     },
     "Titanium": {
       "price": 5234,
       "station": "Saturn Ascending",
-      "demand": 300789,
+      "demand": 301563,
       "marketId": 4374632451,
-      "marketUpdated": "2026-11-28T23:51:03Z"
+      "marketUpdated": "2026-11-29T18:18:04Z"
     },
     "Tobacco": {
       "price": 5516,
@@ -795,11 +795,11 @@
       "marketUpdated": "2026-11-28T12:42:04Z"
     },
     "Unoccupied Escape Pod": {
-      "price": 4118,
-      "station": "Rival Monkeys Foundry",
-      "demand": 2164,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 4103,
+      "station": "Saturn Ascending",
+      "demand": 4941,
+      "marketId": 4374632451,
+      "marketUpdated": "2026-11-29T18:18:04Z"
     },
     "Uranium": {
       "price": 7939,
@@ -809,18 +809,18 @@
       "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Void Opal": {
-      "price": 202266,
-      "station": "Rival Monkeys Foundry",
-      "demand": 2377,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 198563,
+      "station": "Arkwright Vista",
+      "demand": 913,
+      "marketId": 4388504067,
+      "marketUpdated": "2026-10-28T20:16:17Z"
     },
     "Water": {
-      "price": 617,
-      "station": "Rival Monkeys Foundry",
-      "demand": 1097335,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 610,
+      "station": "Saturn Ascending",
+      "demand": 447361,
+      "marketId": 4374632451,
+      "marketUpdated": "2026-11-29T18:18:04Z"
     },
     "Water Purifiers": {
       "price": 1169,
@@ -831,24 +831,24 @@
     },
     "Wine": {
       "price": 732,
-      "station": "Rival Monkeys Foundry",
-      "demand": 1201554,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "station": "Clarke Complex",
+      "demand": 31073,
+      "marketId": 4401113859,
+      "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Advanced Catalysers": {
-      "price": 3476,
-      "station": "Rival Monkeys Foundry",
-      "demand": 1965389,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 3462,
+      "station": "King's Mountain View",
+      "demand": 58140,
+      "marketId": 4374964995,
+      "marketUpdated": "2026-11-28T12:42:04Z"
     },
     "Alexandrite": {
-      "price": 265890,
-      "station": "Rival Monkeys Foundry",
-      "demand": 4465,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 262004,
+      "station": "Arkwright Vista",
+      "demand": 845,
+      "marketId": 4388504067,
+      "marketUpdated": "2026-10-28T20:16:17Z"
     },
     "Atmospheric Processors": {
       "price": 890,
@@ -872,18 +872,18 @@
       "marketUpdated": "2026-11-28T12:42:04Z"
     },
     "Benitoite": {
-      "price": 234699,
-      "station": "Rival Monkeys Foundry",
-      "demand": 4465,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 230681,
+      "station": "Arkwright Vista",
+      "demand": 845,
+      "marketId": 4388504067,
+      "marketUpdated": "2026-10-28T20:16:17Z"
     },
     "Bertrandite": {
       "price": 21287,
       "station": "Eon Blue Apocalypse",
-      "demand": 8151020,
+      "demand": 8186350,
       "marketId": 4386105091,
-      "marketUpdated": "2026-11-29T07:06:06Z"
+      "marketUpdated": "2026-11-29T20:21:03Z"
     },
     "Cobalt": {
       "price": 14697,
@@ -921,11 +921,11 @@
       "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Grandidierite": {
-      "price": 264665,
-      "station": "Rival Monkeys Foundry",
-      "demand": 4465,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 260284,
+      "station": "Arkwright Vista",
+      "demand": 845,
+      "marketId": 4388504067,
+      "marketUpdated": "2026-10-28T20:16:17Z"
     },
     "Haematite": {
       "price": 8373,
@@ -944,9 +944,9 @@
     "Lepidolite": {
       "price": 5484,
       "station": "Eon Blue Apocalypse",
-      "demand": 13372620,
+      "demand": 13430583,
       "marketId": 4386105091,
-      "marketUpdated": "2026-11-29T07:06:06Z"
+      "marketUpdated": "2026-11-29T20:21:03Z"
     },
     "Marine Equipment": {
       "price": 4885,
@@ -956,25 +956,25 @@
       "marketUpdated": "2026-11-28T12:42:04Z"
     },
     "Microbial Furnaces": {
-      "price": 677,
+      "price": 669,
       "station": "Rival Monkeys Foundry",
-      "demand": 1172821,
+      "demand": 917748,
       "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "marketUpdated": "2026-11-29T09:20:27Z"
     },
     "Musgravite": {
-      "price": 388882,
-      "station": "Rival Monkeys Foundry",
-      "demand": 4465,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 382613,
+      "station": "Arkwright Vista",
+      "demand": 845,
+      "marketId": 4388504067,
+      "marketUpdated": "2026-10-28T20:16:17Z"
     },
     "Non-Lethal Weapons": {
-      "price": 2391,
-      "station": "Rival Monkeys Foundry",
-      "demand": 9943,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 2379,
+      "station": "King's Mountain View",
+      "demand": 275977,
+      "marketId": 4374964995,
+      "marketUpdated": "2026-11-28T12:42:04Z"
     },
     "Palladium": {
       "price": 59113,
@@ -992,10 +992,10 @@
     },
     "Power Generators": {
       "price": 3067,
-      "station": "Rival Monkeys Foundry",
-      "demand": 701364,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "station": "Clarke Complex",
+      "demand": 19652,
+      "marketId": 4401113859,
+      "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Reactive Armour": {
       "price": 2639,
@@ -1005,11 +1005,11 @@
       "marketUpdated": "2026-11-28T12:42:04Z"
     },
     "Resonating Separators": {
-      "price": 6694,
-      "station": "Rival Monkeys Foundry",
-      "demand": 309292,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 6589,
+      "station": "King's Mountain View",
+      "demand": 33079,
+      "marketId": 4374964995,
+      "marketUpdated": "2026-11-28T12:42:04Z"
     },
     "Rutile": {
       "price": 9396,
@@ -1019,11 +1019,11 @@
       "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Serendibite": {
-      "price": 245497,
-      "station": "Rival Monkeys Foundry",
-      "demand": 4465,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 241459,
+      "station": "Arkwright Vista",
+      "demand": 845,
+      "marketId": 4388504067,
+      "marketUpdated": "2026-10-28T20:16:17Z"
     },
     "Silver": {
       "price": 48902,
@@ -1040,60 +1040,60 @@
       "marketUpdated": "2026-11-28T12:42:04Z"
     },
     "Animal Meat": {
-      "price": 1871,
-      "station": "Rival Monkeys Foundry",
-      "demand": 281167,
-      "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "price": 1860,
+      "station": "Eon Blue Apocalypse",
+      "demand": 1009824,
+      "marketId": 4386105091,
+      "marketUpdated": "2026-11-29T20:21:03Z"
     },
     "Black Box": {
-      "price": 31082,
+      "price": 31039,
       "station": "Rival Monkeys Foundry",
-      "demand": 4917,
+      "demand": 5267,
       "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "marketUpdated": "2026-11-29T09:20:27Z"
     },
     "Damaged Escape Pod": {
-      "price": 16932,
+      "price": 16903,
       "station": "Rival Monkeys Foundry",
-      "demand": 5403,
+      "demand": 5776,
       "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "marketUpdated": "2026-11-29T09:20:27Z"
     },
     "Hostages": {
-      "price": 34625,
+      "price": 34584,
       "station": "Rival Monkeys Foundry",
-      "demand": 3314,
+      "demand": 3534,
       "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "marketUpdated": "2026-11-29T09:20:27Z"
     },
     "Occupied Escape Pod": {
-      "price": 30371,
+      "price": 30333,
       "station": "Rival Monkeys Foundry",
-      "demand": 4917,
+      "demand": 5267,
       "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "marketUpdated": "2026-11-29T09:20:27Z"
     },
     "Personal Effects": {
-      "price": 9564,
+      "price": 9542,
       "station": "Rival Monkeys Foundry",
-      "demand": 4917,
+      "demand": 5267,
       "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "marketUpdated": "2026-11-29T09:20:27Z"
     },
     "Scrap": {
-      "price": 602,
+      "price": 641,
       "station": "Rival Monkeys Foundry",
-      "demand": 676026,
+      "demand": 574505,
       "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "marketUpdated": "2026-11-29T09:20:27Z"
     },
     "Wreckage Components": {
-      "price": 8986,
+      "price": 8965,
       "station": "Rival Monkeys Foundry",
-      "demand": 19611,
+      "demand": 20700,
       "marketId": 4388359171,
-      "marketUpdated": "2026-11-04T03:51:43Z"
+      "marketUpdated": "2026-11-29T09:20:27Z"
     },
     "Onionhead Gamma Strain": {
       "price": 5809,
@@ -1140,9 +1140,9 @@
     "Muon Imager": {
       "price": 7003,
       "station": "Gao Base",
-      "demand": 199446,
+      "demand": 199983,
       "marketId": 4375494403,
-      "marketUpdated": "2026-11-29T06:11:12Z"
+      "marketUpdated": "2026-11-29T20:10:38Z"
     },
     "Power Transfer Bus": {
       "price": 2652,
@@ -1154,27 +1154,20 @@
     "Reinforced Mounting Plate": {
       "price": 2936,
       "station": "Gao Base",
-      "demand": 169525,
+      "demand": 169981,
       "marketId": 4375494403,
-      "marketUpdated": "2026-11-29T06:11:12Z"
+      "marketUpdated": "2026-11-29T20:10:38Z"
     },
     "Structural Regulators": {
       "price": 2498,
       "station": "Gao Base",
-      "demand": 148751,
+      "demand": 149154,
       "marketId": 4375494403,
-      "marketUpdated": "2026-11-29T06:11:12Z"
+      "marketUpdated": "2026-11-29T20:10:38Z"
     }
   },
   "markets": {
     "Advanced Medicines": [
-      {
-        "price": 1708,
-        "station": "Rival Monkeys Foundry",
-        "demand": 311282,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
       {
         "price": 1697,
         "station": "King's Mountain View",
@@ -1185,16 +1178,23 @@
       {
         "price": 1697,
         "station": "Gao Base",
-        "demand": 1042021,
+        "demand": 1044920,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
+      },
+      {
+        "price": 1697,
+        "station": "Rival Monkeys Foundry",
+        "demand": 242086,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 1697,
         "station": "Saturn Ascending",
-        "demand": 221496,
+        "demand": 222064,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 1697,
@@ -1213,13 +1213,6 @@
     ],
     "Agri-Medicines": [
       {
-        "price": 1560,
-        "station": "Rival Monkeys Foundry",
-        "demand": 131843,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 1553,
         "station": "King's Mountain View",
         "demand": 199168,
@@ -1229,16 +1222,23 @@
       {
         "price": 1553,
         "station": "Saturn Ascending",
-        "demand": 112881,
+        "demand": 113172,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
+      },
+      {
+        "price": 1553,
+        "station": "Rival Monkeys Foundry",
+        "demand": 105930,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 1529,
         "station": "Gao Base",
-        "demand": 380783,
+        "demand": 381812,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 1468,
@@ -1264,18 +1264,11 @@
     ],
     "Agronomic Treatment": [
       {
-        "price": 5817,
-        "station": "Rival Monkeys Foundry",
-        "demand": 2567,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 3397,
         "station": "Saturn Ascending",
-        "demand": 4211,
+        "demand": 4222,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 3240,
@@ -1283,22 +1276,22 @@
         "demand": 449883,
         "marketId": 4374964995,
         "marketUpdated": "2026-11-28T12:42:04Z"
+      },
+      {
+        "price": 3206,
+        "station": "Rival Monkeys Foundry",
+        "demand": 2885,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       }
     ],
     "Algae": [
       {
-        "price": 620,
-        "station": "Rival Monkeys Foundry",
-        "demand": 1584504,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 613,
         "station": "Gao Base",
-        "demand": 5012349,
+        "demand": 5026290,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 613,
@@ -1309,19 +1302,26 @@
       },
       {
         "price": 613,
+        "station": "Rival Monkeys Foundry",
+        "demand": 1262218,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
+      },
+      {
+        "price": 613,
         "station": "Saturn Ascending",
-        "demand": 1115505,
+        "demand": 1118375,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       }
     ],
     "Aluminium": [
       {
         "price": 3130,
         "station": "Saturn Ascending",
-        "demand": 389376,
+        "demand": 390376,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 3130,
@@ -1361,25 +1361,18 @@
     ],
     "Animal Monitors": [
       {
-        "price": 1743,
-        "station": "Rival Monkeys Foundry",
-        "demand": 486004,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 777,
         "station": "Saturn Ascending",
-        "demand": 917136,
+        "demand": 919491,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 777,
         "station": "Gao Base",
-        "demand": 851162,
+        "demand": 853460,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 777,
@@ -1387,6 +1380,13 @@
         "demand": 643018,
         "marketId": 4374964995,
         "marketUpdated": "2026-11-28T12:42:04Z"
+      },
+      {
+        "price": 777,
+        "station": "Rival Monkeys Foundry",
+        "demand": 282690,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 777,
@@ -1419,13 +1419,6 @@
     ],
     "Aquaponic Systems": [
       {
-        "price": 2268,
-        "station": "Rival Monkeys Foundry",
-        "demand": 427364,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 2244,
         "station": "King's Mountain View",
         "demand": 641692,
@@ -1435,9 +1428,16 @@
       {
         "price": 2244,
         "station": "Saturn Ascending",
-        "demand": 415243,
+        "demand": 416311,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
+      },
+      {
+        "price": 2244,
+        "station": "Rival Monkeys Foundry",
+        "demand": 339441,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 2244,
@@ -1485,13 +1485,6 @@
     "Articulation Motors": [
       {
         "price": 7465,
-        "station": "Rival Monkeys Foundry",
-        "demand": 5779,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
-        "price": 7465,
         "station": "Clarke Complex",
         "demand": 1821,
         "marketId": 4401113859,
@@ -1500,9 +1493,9 @@
       {
         "price": 7446,
         "station": "Eon Blue Apocalypse",
-        "demand": 145672,
+        "demand": 146302,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 7446,
@@ -1514,9 +1507,9 @@
       {
         "price": 7446,
         "station": "Gao Base",
-        "demand": 28438,
+        "demand": 28515,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 7446,
@@ -1535,9 +1528,16 @@
       {
         "price": 7446,
         "station": "Saturn Ascending",
-        "demand": 5938,
+        "demand": 5954,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
+      },
+      {
+        "price": 7446,
+        "station": "Rival Monkeys Foundry",
+        "demand": 4855,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 7446,
@@ -1563,25 +1563,25 @@
     ],
     "Auto-Fabricators": [
       {
-        "price": 4599,
+        "price": 4347,
         "station": "Rival Monkeys Foundry",
-        "demand": 169375,
+        "demand": 104887,
         "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 4321,
         "station": "Gao Base",
-        "demand": 449181,
+        "demand": 450394,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 4320,
         "station": "Saturn Ascending",
-        "demand": 93395,
+        "demand": 93634,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 4144,
@@ -1593,13 +1593,6 @@
     ],
     "Bastnasite": [
       {
-        "price": 192960,
-        "station": "Rival Monkeys Foundry",
-        "demand": 68751,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 120493,
         "station": "Arkwright Vista",
         "demand": 12384,
@@ -1609,23 +1602,30 @@
       {
         "price": 107105,
         "station": "Eon Blue Apocalypse",
-        "demand": 369558,
+        "demand": 371160,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 107105,
         "station": "Gao Base",
-        "demand": 348688,
+        "demand": 349629,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
+      },
+      {
+        "price": 107105,
+        "station": "Rival Monkeys Foundry",
+        "demand": 77162,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 107105,
         "station": "Saturn Ascending",
-        "demand": 4046,
+        "demand": 4056,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 107105,
@@ -1674,26 +1674,19 @@
       {
         "price": 7446,
         "station": "Saturn Ascending",
-        "demand": 101284,
+        "demand": 101545,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
-        "price": 7413,
+        "price": 7441,
         "station": "Rival Monkeys Foundry",
-        "demand": 9047,
+        "demand": 7324,
         "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
+        "marketUpdated": "2026-11-29T09:20:27Z"
       }
     ],
     "Beer": [
-      {
-        "price": 652,
-        "station": "Rival Monkeys Foundry",
-        "demand": 1237148,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
       {
         "price": 652,
         "station": "Clarke Complex",
@@ -1704,16 +1697,23 @@
       {
         "price": 645,
         "station": "Gao Base",
-        "demand": 3807456,
+        "demand": 3818068,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 645,
         "station": "Eon Blue Apocalypse",
-        "demand": 3583068,
+        "demand": 3599149,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
+      },
+      {
+        "price": 645,
+        "station": "Rival Monkeys Foundry",
+        "demand": 959546,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 645,
@@ -1725,9 +1725,9 @@
       {
         "price": 645,
         "station": "Saturn Ascending",
-        "demand": 798437,
+        "demand": 800490,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 645,
@@ -1776,9 +1776,9 @@
       {
         "price": 42130,
         "station": "Saturn Ascending",
-        "demand": 228850,
+        "demand": 229438,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 42130,
@@ -1818,25 +1818,25 @@
     ],
     "Bioreducing Lichen": [
       {
-        "price": 1498,
-        "station": "Rival Monkeys Foundry",
-        "demand": 707670,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 1488,
         "station": "Gao Base",
-        "demand": 7396840,
+        "demand": 7416812,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 1488,
         "station": "Saturn Ascending",
-        "demand": 1498912,
+        "demand": 1502762,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
+      },
+      {
+        "price": 1488,
+        "station": "Rival Monkeys Foundry",
+        "demand": 556513,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 1488,
@@ -1862,18 +1862,11 @@
     ],
     "Bismuth": [
       {
-        "price": 2979,
-        "station": "Rival Monkeys Foundry",
-        "demand": 178291,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 2966,
         "station": "Eon Blue Apocalypse",
-        "demand": 2733712,
+        "demand": 2745561,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 2966,
@@ -1891,10 +1884,17 @@
       },
       {
         "price": 2966,
+        "station": "Rival Monkeys Foundry",
+        "demand": 152333,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
+      },
+      {
+        "price": 2966,
         "station": "Saturn Ascending",
-        "demand": 111446,
+        "demand": 111731,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 2966,
@@ -1941,13 +1941,6 @@
     ],
     "Bootleg Liquor": [
       {
-        "price": 632,
-        "station": "Rival Monkeys Foundry",
-        "demand": 12394,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 625,
         "station": "King's Mountain View",
         "demand": 64002,
@@ -1957,16 +1950,23 @@
       {
         "price": 625,
         "station": "Eon Blue Apocalypse",
-        "demand": 20881,
+        "demand": 20973,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 625,
         "station": "Gao Base",
-        "demand": 13792,
+        "demand": 13831,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
+      },
+      {
+        "price": 625,
+        "station": "Rival Monkeys Foundry",
+        "demand": 9229,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 625,
@@ -1978,9 +1978,9 @@
       {
         "price": 625,
         "station": "Saturn Ascending",
-        "demand": 4833,
+        "demand": 4845,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 625,
@@ -2000,13 +2000,6 @@
     "Bromellite": [
       {
         "price": 75095,
-        "station": "Rival Monkeys Foundry",
-        "demand": 71689,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
-        "price": 75095,
         "station": "Clarke Complex",
         "demand": 22582,
         "marketId": 4401113859,
@@ -2022,9 +2015,9 @@
       {
         "price": 29983,
         "station": "Eon Blue Apocalypse",
-        "demand": 1807537,
+        "demand": 1815372,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 29983,
@@ -2036,9 +2029,9 @@
       {
         "price": 29983,
         "station": "Gao Base",
-        "demand": 352855,
+        "demand": 353807,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 29983,
@@ -2057,9 +2050,16 @@
       {
         "price": 29983,
         "station": "Saturn Ascending",
-        "demand": 73688,
+        "demand": 73878,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
+      },
+      {
+        "price": 29983,
+        "station": "Rival Monkeys Foundry",
+        "demand": 60237,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 29983,
@@ -2078,25 +2078,25 @@
     ],
     "CMM Composite": [
       {
-        "price": 6608,
-        "station": "Rival Monkeys Foundry",
-        "demand": 187437,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 6589,
         "station": "Eon Blue Apocalypse",
-        "demand": 988595,
+        "demand": 992881,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 6589,
         "station": "Saturn Ascending",
-        "demand": 147683,
+        "demand": 148064,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
+      },
+      {
+        "price": 6589,
+        "station": "Rival Monkeys Foundry",
+        "demand": 146859,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 6589,
@@ -2151,13 +2151,6 @@
     "Ceramic Composites": [
       {
         "price": 1753,
-        "station": "Rival Monkeys Foundry",
-        "demand": 5387872,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
-        "price": 1753,
         "station": "Clarke Complex",
         "demand": 56138,
         "marketId": 4401113859,
@@ -2165,17 +2158,24 @@
       },
       {
         "price": 1733,
+        "station": "Rival Monkeys Foundry",
+        "demand": 4174627,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
+      },
+      {
+        "price": 1733,
         "station": "Saturn Ascending",
-        "demand": 3361066,
+        "demand": 3369696,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 1733,
         "station": "Eon Blue Apocalypse",
-        "demand": 3257875,
+        "demand": 3272000,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 1733,
@@ -2222,18 +2222,11 @@
     ],
     "Chemical Waste": [
       {
-        "price": 617,
-        "station": "Rival Monkeys Foundry",
-        "demand": 307376,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 610,
         "station": "Eon Blue Apocalypse",
-        "demand": 1153460,
+        "demand": 1158644,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 610,
@@ -2241,6 +2234,13 @@
         "demand": 822614,
         "marketId": 4374964995,
         "marketUpdated": "2026-11-28T12:42:04Z"
+      },
+      {
+        "price": 610,
+        "station": "Rival Monkeys Foundry",
+        "demand": 236774,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 610,
@@ -2252,9 +2252,9 @@
       {
         "price": 610,
         "station": "Saturn Ascending",
-        "demand": 12417,
+        "demand": 12450,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 610,
@@ -2279,13 +2279,6 @@
       }
     ],
     "Clothing": [
-      {
-        "price": 1201,
-        "station": "Rival Monkeys Foundry",
-        "demand": 850105,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
       {
         "price": 1201,
         "station": "Clarke Complex",
@@ -2324,23 +2317,30 @@
       {
         "price": 793,
         "station": "Eon Blue Apocalypse",
-        "demand": 4612348,
+        "demand": 4633069,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 793,
         "station": "Gao Base",
-        "demand": 2791951,
+        "demand": 2799728,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 793,
         "station": "Saturn Ascending",
-        "demand": 711535,
+        "demand": 713366,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
+      },
+      {
+        "price": 793,
+        "station": "Rival Monkeys Foundry",
+        "demand": 670479,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 793,
@@ -2373,25 +2373,25 @@
     ],
     "Coffee": [
       {
-        "price": 1871,
-        "station": "Rival Monkeys Foundry",
-        "demand": 77184,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
+        "price": 1860,
+        "station": "Gao Base",
+        "demand": 241325,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 1860,
-        "station": "Gao Base",
-        "demand": 240654,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "station": "Rival Monkeys Foundry",
+        "demand": 62188,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 1860,
         "station": "Saturn Ascending",
-        "demand": 59154,
+        "demand": 59308,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 1860,
@@ -2410,9 +2410,9 @@
       {
         "price": 1801,
         "station": "Eon Blue Apocalypse",
-        "demand": 368250,
+        "demand": 369888,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 1457,
@@ -2433,19 +2433,12 @@
       {
         "price": 3462,
         "station": "Saturn Ascending",
-        "demand": 62544,
+        "demand": 62703,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       }
     ],
     "Computer Components": [
-      {
-        "price": 1037,
-        "station": "Rival Monkeys Foundry",
-        "demand": 171027,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
       {
         "price": 1037,
         "station": "Clarke Complex",
@@ -2463,23 +2456,30 @@
       {
         "price": 1028,
         "station": "Eon Blue Apocalypse",
-        "demand": 4090285,
+        "demand": 4108667,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 1028,
         "station": "Gao Base",
-        "demand": 1096298,
+        "demand": 1099332,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 1028,
         "station": "Saturn Ascending",
-        "demand": 200994,
+        "demand": 201512,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
+      },
+      {
+        "price": 1028,
+        "station": "Rival Monkeys Foundry",
+        "demand": 144761,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 1028,
@@ -2514,9 +2514,9 @@
       {
         "price": 1084,
         "station": "Saturn Ascending",
-        "demand": 2242901,
+        "demand": 2248663,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 1084,
@@ -2556,13 +2556,6 @@
     ],
     "Consumer Technology": [
       {
-        "price": 7465,
-        "station": "Rival Monkeys Foundry",
-        "demand": 149054,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 7446,
         "station": "King's Mountain View",
         "demand": 5887734,
@@ -2572,16 +2565,23 @@
       {
         "price": 7446,
         "station": "Gao Base",
-        "demand": 508042,
+        "demand": 509451,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 7446,
         "station": "Saturn Ascending",
-        "demand": 123021,
+        "demand": 123341,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
+      },
+      {
+        "price": 7446,
+        "station": "Rival Monkeys Foundry",
+        "demand": 118530,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 7179,
@@ -2602,9 +2602,9 @@
       {
         "price": 1025,
         "station": "Saturn Ascending",
-        "demand": 1781195,
+        "demand": 1785768,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 1025,
@@ -2653,9 +2653,9 @@
       {
         "price": 2783,
         "station": "Eon Blue Apocalypse",
-        "demand": 3003575,
+        "demand": 3016597,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 2783,
@@ -2667,9 +2667,9 @@
       {
         "price": 2783,
         "station": "Saturn Ascending",
-        "demand": 262366,
+        "demand": 263041,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 2783,
@@ -2710,13 +2710,6 @@
     "Cryolite": [
       {
         "price": 28340,
-        "station": "Rival Monkeys Foundry",
-        "demand": 661481,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
-        "price": 28340,
         "station": "Clarke Complex",
         "demand": 133467,
         "marketId": 4401113859,
@@ -2732,9 +2725,9 @@
       {
         "price": 14130,
         "station": "Eon Blue Apocalypse",
-        "demand": 9042317,
+        "demand": 9081511,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 14130,
@@ -2745,10 +2738,17 @@
       },
       {
         "price": 14130,
+        "station": "Rival Monkeys Foundry",
+        "demand": 538057,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
+      },
+      {
+        "price": 14130,
         "station": "Saturn Ascending",
-        "demand": 411523,
+        "demand": 412580,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 14130,
@@ -2781,13 +2781,6 @@
     ],
     "Deuterium": [
       {
-        "price": 99719,
-        "station": "Rival Monkeys Foundry",
-        "demand": 68751,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 62250,
         "station": "Arkwright Vista",
         "demand": 12384,
@@ -2797,23 +2790,30 @@
       {
         "price": 55334,
         "station": "Eon Blue Apocalypse",
-        "demand": 369558,
+        "demand": 371160,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 55334,
         "station": "Gao Base",
-        "demand": 348688,
+        "demand": 349629,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
+      },
+      {
+        "price": 55334,
+        "station": "Rival Monkeys Foundry",
+        "demand": 77162,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 55334,
         "station": "Saturn Ascending",
-        "demand": 4046,
+        "demand": 4056,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 55334,
@@ -2853,13 +2853,6 @@
     ],
     "Diamond": [
       {
-        "price": 295136,
-        "station": "Rival Monkeys Foundry",
-        "demand": 68751,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 182041,
         "station": "Arkwright Vista",
         "demand": 12384,
@@ -2869,23 +2862,30 @@
       {
         "price": 161815,
         "station": "Eon Blue Apocalypse",
-        "demand": 369558,
+        "demand": 371160,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 161815,
         "station": "Gao Base",
-        "demand": 348688,
+        "demand": 349629,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
+      },
+      {
+        "price": 161815,
+        "station": "Rival Monkeys Foundry",
+        "demand": 77162,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 161815,
         "station": "Saturn Ascending",
-        "demand": 4046,
+        "demand": 4056,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 161815,
@@ -2934,16 +2934,23 @@
       {
         "price": 1028,
         "station": "Eon Blue Apocalypse",
-        "demand": 1384814,
+        "demand": 1391031,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 1028,
         "station": "Gao Base",
-        "demand": 833041,
+        "demand": 835364,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
+      },
+      {
+        "price": 1028,
+        "station": "Saturn Ascending",
+        "demand": 194790,
+        "marketId": 4374632451,
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 1028,
@@ -2954,24 +2961,17 @@
       },
       {
         "price": 1028,
-        "station": "Saturn Ascending",
-        "demand": 194291,
-        "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
-      },
-      {
-        "price": 1028,
         "station": "Romano Territories",
         "demand": 1026,
         "marketId": 4374917123,
         "marketUpdated": "2026-11-03T15:31:33Z"
       },
       {
-        "price": 988,
+        "price": 1027,
         "station": "Rival Monkeys Foundry",
-        "demand": 312338,
+        "demand": 254321,
         "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 816,
@@ -2997,25 +2997,25 @@
     ],
     "Emergency Power Cells": [
       {
-        "price": 2796,
-        "station": "Rival Monkeys Foundry",
-        "demand": 64500,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
+        "price": 2783,
+        "station": "Saturn Ascending",
+        "demand": 105018,
+        "marketId": 4374632451,
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 2783,
-        "station": "Saturn Ascending",
-        "demand": 104748,
-        "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "station": "Rival Monkeys Foundry",
+        "demand": 49783,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 2783,
         "station": "Eon Blue Apocalypse",
-        "demand": 37096,
+        "demand": 37258,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 2783,
@@ -3042,13 +3042,6 @@
     "Energy Grid Assembly": [
       {
         "price": 3113,
-        "station": "Rival Monkeys Foundry",
-        "demand": 17555,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
-        "price": 3113,
         "station": "Clarke Complex",
         "demand": 4615,
         "marketId": 4401113859,
@@ -3057,16 +3050,16 @@
       {
         "price": 3099,
         "station": "Eon Blue Apocalypse",
-        "demand": 347371,
+        "demand": 348876,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 3099,
         "station": "Gao Base",
-        "demand": 84582,
+        "demand": 84811,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 3099,
@@ -3078,9 +3071,9 @@
       {
         "price": 3099,
         "station": "Saturn Ascending",
-        "demand": 75060,
+        "demand": 75252,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 3099,
@@ -3095,6 +3088,13 @@
         "demand": 29509,
         "marketId": 4394287619,
         "marketUpdated": "2026-11-29T02:15:10Z"
+      },
+      {
+        "price": 3099,
+        "station": "Rival Monkeys Foundry",
+        "demand": 14440,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 3099,
@@ -3121,13 +3121,6 @@
     "Exhaust Manifold": [
       {
         "price": 2273,
-        "station": "Rival Monkeys Foundry",
-        "demand": 17296,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
-        "price": 2273,
         "station": "Clarke Complex",
         "demand": 5451,
         "marketId": 4401113859,
@@ -3136,9 +3129,9 @@
       {
         "price": 2261,
         "station": "Eon Blue Apocalypse",
-        "demand": 437012,
+        "demand": 438906,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 2261,
@@ -3150,9 +3143,9 @@
       {
         "price": 2261,
         "station": "Gao Base",
-        "demand": 85309,
+        "demand": 85540,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 2261,
@@ -3171,9 +3164,16 @@
       {
         "price": 2261,
         "station": "Saturn Ascending",
-        "demand": 17814,
+        "demand": 17859,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
+      },
+      {
+        "price": 2261,
+        "station": "Rival Monkeys Foundry",
+        "demand": 14562,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 2261,
@@ -3199,13 +3199,6 @@
     ],
     "Explosives": [
       {
-        "price": 1410,
-        "station": "Rival Monkeys Foundry",
-        "demand": 2897284,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 1157,
         "station": "X Gateway",
         "demand": 2121714,
@@ -3215,9 +3208,9 @@
       {
         "price": 1157,
         "station": "Saturn Ascending",
-        "demand": 977435,
+        "demand": 979944,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 1157,
@@ -3244,13 +3237,6 @@
     "Fish": [
       {
         "price": 899,
-        "station": "Rival Monkeys Foundry",
-        "demand": 759692,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
-        "price": 899,
         "station": "Clarke Complex",
         "demand": 19371,
         "marketId": 4401113859,
@@ -3259,16 +3245,23 @@
       {
         "price": 890,
         "station": "Eon Blue Apocalypse",
-        "demand": 2569127,
+        "demand": 2580643,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 890,
         "station": "Gao Base",
-        "demand": 2409362,
+        "demand": 2416079,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
+      },
+      {
+        "price": 890,
+        "station": "Rival Monkeys Foundry",
+        "demand": 602005,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 890,
@@ -3280,9 +3273,9 @@
       {
         "price": 890,
         "station": "Saturn Ascending",
-        "demand": 547370,
+        "demand": 548781,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 890,
@@ -3310,16 +3303,16 @@
       {
         "price": 793,
         "station": "Gao Base",
-        "demand": 865437,
+        "demand": 867846,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 793,
         "station": "Saturn Ascending",
-        "demand": 194327,
+        "demand": 194825,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 793,
@@ -3333,9 +3326,9 @@
       {
         "price": 26615,
         "station": "Saturn Ascending",
-        "demand": 171301,
+        "demand": 171742,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 26615,
@@ -3376,13 +3369,6 @@
     "Goslarite": [
       {
         "price": 14873,
-        "station": "Rival Monkeys Foundry",
-        "demand": 2595442,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
-        "price": 14873,
         "station": "Clarke Complex",
         "demand": 29735,
         "marketId": 4401113859,
@@ -3405,9 +3391,16 @@
       {
         "price": 7407,
         "station": "Eon Blue Apocalypse",
-        "demand": 9652211,
+        "demand": 9694048,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
+      },
+      {
+        "price": 7407,
+        "station": "Rival Monkeys Foundry",
+        "demand": 2015323,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 7407,
@@ -3433,9 +3426,9 @@
       {
         "price": 7407,
         "station": "Saturn Ascending",
-        "demand": 31668,
+        "demand": 31751,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 7407,
@@ -3454,25 +3447,25 @@
     ],
     "Grain": [
       {
-        "price": 684,
-        "station": "Rival Monkeys Foundry",
-        "demand": 1672120,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 676,
         "station": "Gao Base",
-        "demand": 5336971,
+        "demand": 5351833,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 676,
         "station": "Saturn Ascending",
-        "demand": 1428545,
+        "demand": 1432220,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
+      },
+      {
+        "price": 676,
+        "station": "Rival Monkeys Foundry",
+        "demand": 1354224,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 676,
@@ -3512,25 +3505,25 @@
     ],
     "H.E. Suits": [
       {
-        "price": 756,
-        "station": "Rival Monkeys Foundry",
-        "demand": 3451805,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 748,
         "station": "Gao Base",
-        "demand": 13866306,
+        "demand": 13903750,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 748,
         "station": "Saturn Ascending",
-        "demand": 3179002,
+        "demand": 3187164,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
+      },
+      {
+        "price": 748,
+        "station": "Rival Monkeys Foundry",
+        "demand": 2674558,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 748,
@@ -3593,9 +3586,9 @@
       {
         "price": 2379,
         "station": "Eon Blue Apocalypse",
-        "demand": 471730,
+        "demand": 473775,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 2379,
@@ -3614,9 +3607,9 @@
       {
         "price": 2324,
         "station": "Saturn Ascending",
-        "demand": 147291,
+        "demand": 147668,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 2218,
@@ -3636,13 +3629,6 @@
     "Hardware Diagnostic Sensor": [
       {
         "price": 7465,
-        "station": "Rival Monkeys Foundry",
-        "demand": 10500,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
-        "price": 7465,
         "station": "Clarke Complex",
         "demand": 2762,
         "marketId": 4401113859,
@@ -3651,16 +3637,16 @@
       {
         "price": 7446,
         "station": "Eon Blue Apocalypse",
-        "demand": 207612,
+        "demand": 208512,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 7446,
         "station": "Gao Base",
-        "demand": 50553,
+        "demand": 50688,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 7446,
@@ -3672,9 +3658,9 @@
       {
         "price": 7446,
         "station": "Saturn Ascending",
-        "demand": 44863,
+        "demand": 44979,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 7446,
@@ -3689,6 +3675,13 @@
         "demand": 17637,
         "marketId": 4394287619,
         "marketUpdated": "2026-11-29T02:15:10Z"
+      },
+      {
+        "price": 7446,
+        "station": "Rival Monkeys Foundry",
+        "demand": 8632,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 7446,
@@ -3715,13 +3708,6 @@
     "Heatsink Interlink": [
       {
         "price": 2517,
-        "station": "Rival Monkeys Foundry",
-        "demand": 15969,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
-        "price": 2517,
         "station": "Clarke Complex",
         "demand": 5032,
         "marketId": 4401113859,
@@ -3730,9 +3716,9 @@
       {
         "price": 2504,
         "station": "Eon Blue Apocalypse",
-        "demand": 403395,
+        "demand": 405145,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 2504,
@@ -3744,9 +3730,9 @@
       {
         "price": 2504,
         "station": "Gao Base",
-        "demand": 78747,
+        "demand": 78960,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 2504,
@@ -3765,9 +3751,16 @@
       {
         "price": 2504,
         "station": "Saturn Ascending",
-        "demand": 16443,
+        "demand": 16485,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
+      },
+      {
+        "price": 2504,
+        "station": "Rival Monkeys Foundry",
+        "demand": 13442,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 2504,
@@ -3793,32 +3786,32 @@
     ],
     "Helium": [
       {
-        "price": 236608,
-        "station": "Rival Monkeys Foundry",
-        "demand": 1839,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 130071,
         "station": "Gao Base",
-        "demand": 41244,
+        "demand": 41357,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 130071,
         "station": "Eon Blue Apocalypse",
-        "demand": 6183,
+        "demand": 6209,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
+      },
+      {
+        "price": 130071,
+        "station": "Rival Monkeys Foundry",
+        "demand": 2064,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 130071,
         "station": "Saturn Ascending",
-        "demand": 719,
+        "demand": 721,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 81295,
@@ -3830,32 +3823,32 @@
     ],
     "Helium-3": [
       {
-        "price": 221421,
-        "station": "Rival Monkeys Foundry",
-        "demand": 1839,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 121725,
         "station": "Gao Base",
-        "demand": 41244,
+        "demand": 41357,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 121725,
         "station": "Eon Blue Apocalypse",
-        "demand": 6183,
+        "demand": 6209,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
+      },
+      {
+        "price": 121725,
+        "station": "Rival Monkeys Foundry",
+        "demand": 2064,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 121725,
         "station": "Saturn Ascending",
-        "demand": 719,
+        "demand": 721,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 76079,
@@ -3868,13 +3861,6 @@
     "Hydrogen Peroxide": [
       {
         "price": 2983,
-        "station": "Rival Monkeys Foundry",
-        "demand": 1768092,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
-        "price": 2983,
         "station": "Clarke Complex",
         "demand": 30412,
         "marketId": 4401113859,
@@ -3883,16 +3869,16 @@
       {
         "price": 2967,
         "station": "Gao Base",
-        "demand": 19290299,
+        "demand": 19342376,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 2967,
         "station": "Eon Blue Apocalypse",
-        "demand": 2725986,
+        "demand": 2737802,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 2967,
@@ -3903,10 +3889,17 @@
       },
       {
         "price": 2967,
+        "station": "Rival Monkeys Foundry",
+        "demand": 1361858,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
+      },
+      {
+        "price": 2967,
         "station": "Saturn Ascending",
-        "demand": 761690,
+        "demand": 763644,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 2967,
@@ -3962,9 +3955,9 @@
       {
         "price": 24935,
         "station": "Saturn Ascending",
-        "demand": 93113,
+        "demand": 93351,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 24935,
@@ -4006,9 +3999,9 @@
       {
         "price": 11525,
         "station": "Gao Base",
-        "demand": 804922,
+        "demand": 807094,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 11525,
@@ -4020,9 +4013,9 @@
       {
         "price": 11525,
         "station": "Saturn Ascending",
-        "demand": 91481,
+        "demand": 91719,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 11525,
@@ -4056,13 +4049,6 @@
     "Iridium": [
       {
         "price": 437348,
-        "station": "Rival Monkeys Foundry",
-        "demand": 55983,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
-        "price": 437348,
         "station": "Clarke Complex",
         "demand": 3639,
         "marketId": 4401113859,
@@ -4078,23 +4064,30 @@
       {
         "price": 238931,
         "station": "Eon Blue Apocalypse",
-        "demand": 410621,
+        "demand": 412400,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 238931,
         "station": "Gao Base",
-        "demand": 271203,
+        "demand": 271935,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
+      },
+      {
+        "price": 238931,
+        "station": "Rival Monkeys Foundry",
+        "demand": 63935,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 238931,
         "station": "Saturn Ascending",
-        "demand": 56637,
+        "demand": 56783,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 238931,
@@ -4135,13 +4128,6 @@
     "Jadeite": [
       {
         "price": 49937,
-        "station": "Rival Monkeys Foundry",
-        "demand": 47130,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
-        "price": 49937,
         "station": "Clarke Complex",
         "demand": 5634,
         "marketId": 4401113859,
@@ -4164,16 +4150,16 @@
       {
         "price": 41559,
         "station": "Eon Blue Apocalypse",
-        "demand": 225364,
+        "demand": 226340,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 41559,
         "station": "Gao Base",
-        "demand": 212638,
+        "demand": 213212,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 41559,
@@ -4199,9 +4185,16 @@
       {
         "price": 41559,
         "station": "Saturn Ascending",
-        "demand": 44407,
+        "demand": 44520,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
+      },
+      {
+        "price": 41559,
+        "station": "Rival Monkeys Foundry",
+        "demand": 36301,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 41559,
@@ -4220,18 +4213,11 @@
     ],
     "Land Enrichment Systems": [
       {
-        "price": 5516,
-        "station": "Rival Monkeys Foundry",
-        "demand": 36695,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 5500,
         "station": "Gao Base",
-        "demand": 398086,
+        "demand": 399160,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 5500,
@@ -4243,9 +4229,16 @@
       {
         "price": 5500,
         "station": "Saturn Ascending",
-        "demand": 204359,
+        "demand": 204885,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
+      },
+      {
+        "price": 5500,
+        "station": "Rival Monkeys Foundry",
+        "demand": 29124,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 5500,
@@ -4272,13 +4265,6 @@
     "Lanthanum": [
       {
         "price": 9564,
-        "station": "Rival Monkeys Foundry",
-        "demand": 128975,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
-        "price": 9564,
         "station": "Clarke Complex",
         "demand": 40779,
         "marketId": 4401113859,
@@ -4287,9 +4273,9 @@
       {
         "price": 9542,
         "station": "Eon Blue Apocalypse",
-        "demand": 3271491,
+        "demand": 3285671,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 9542,
@@ -4308,9 +4294,16 @@
       {
         "price": 9542,
         "station": "Saturn Ascending",
-        "demand": 133370,
+        "demand": 133711,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
+      },
+      {
+        "price": 9542,
+        "station": "Rival Monkeys Foundry",
+        "demand": 109022,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 9542,
@@ -4343,18 +4336,11 @@
     ],
     "Leather": [
       {
-        "price": 652,
-        "station": "Rival Monkeys Foundry",
-        "demand": 2783050,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 645,
         "station": "Gao Base",
-        "demand": 11048891,
+        "demand": 11078724,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 645,
@@ -4365,17 +4351,24 @@
       },
       {
         "price": 645,
+        "station": "Rival Monkeys Foundry",
+        "demand": 2168193,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
+      },
+      {
+        "price": 645,
         "station": "Saturn Ascending",
-        "demand": 1198661,
+        "demand": 1201740,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 645,
         "station": "Eon Blue Apocalypse",
-        "demand": 904334,
+        "demand": 908255,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 645,
@@ -4396,9 +4389,9 @@
       {
         "price": 2132,
         "station": "Saturn Ascending",
-        "demand": 805798,
+        "demand": 807866,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 2132,
@@ -4460,13 +4453,6 @@
     "Liquor": [
       {
         "price": 1145,
-        "station": "Rival Monkeys Foundry",
-        "demand": 56456,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
-        "price": 1145,
         "station": "Clarke Complex",
         "demand": 2093,
         "marketId": 4401113859,
@@ -4475,16 +4461,23 @@
       {
         "price": 1136,
         "station": "Eon Blue Apocalypse",
-        "demand": 229578,
+        "demand": 230608,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 1136,
         "station": "Gao Base",
-        "demand": 192637,
+        "demand": 193175,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
+      },
+      {
+        "price": 1136,
+        "station": "Rival Monkeys Foundry",
+        "demand": 42442,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 1136,
@@ -4496,9 +4489,9 @@
       {
         "price": 1136,
         "station": "Saturn Ascending",
-        "demand": 39835,
+        "demand": 39937,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 1088,
@@ -4519,9 +4512,9 @@
       {
         "price": 2284,
         "station": "Saturn Ascending",
-        "demand": 1688999,
+        "demand": 1693336,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 2284,
@@ -4562,13 +4555,6 @@
     "Lithium Hydroxide": [
       {
         "price": 5516,
-        "station": "Rival Monkeys Foundry",
-        "demand": 299141,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
-        "price": 5516,
         "station": "Clarke Complex",
         "demand": 35838,
         "marketId": 4401113859,
@@ -4577,16 +4563,16 @@
       {
         "price": 5500,
         "station": "Eon Blue Apocalypse",
-        "demand": 5019274,
+        "demand": 5041030,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 5500,
         "station": "Gao Base",
-        "demand": 2790754,
+        "demand": 2798286,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 5500,
@@ -4594,6 +4580,13 @@
         "demand": 625104,
         "marketId": 4376376323,
         "marketUpdated": "2026-11-27T19:32:39Z"
+      },
+      {
+        "price": 5500,
+        "station": "Rival Monkeys Foundry",
+        "demand": 237626,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 5500,
@@ -4605,9 +4598,9 @@
       {
         "price": 5500,
         "station": "Saturn Ascending",
-        "demand": 132457,
+        "demand": 132796,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 5500,
@@ -4640,13 +4633,6 @@
     ],
     "Low Temperature Diamonds": [
       {
-        "price": 287420,
-        "station": "Rival Monkeys Foundry",
-        "demand": 5075,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 176602,
         "station": "Arkwright Vista",
         "demand": 812,
@@ -4656,16 +4642,16 @@
       {
         "price": 156979,
         "station": "Gao Base",
-        "demand": 25097,
+        "demand": 25164,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 156979,
         "station": "Eon Blue Apocalypse",
-        "demand": 22678,
+        "demand": 22777,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 156979,
@@ -4676,10 +4662,17 @@
       },
       {
         "price": 156979,
+        "station": "Rival Monkeys Foundry",
+        "demand": 5709,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
+      },
+      {
+        "price": 156979,
         "station": "Saturn Ascending",
-        "demand": 2469,
+        "demand": 2475,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 156979,
@@ -4712,13 +4705,6 @@
     ],
     "Magnesite": [
       {
-        "price": 93389,
-        "station": "Rival Monkeys Foundry",
-        "demand": 68751,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 58296,
         "station": "Arkwright Vista",
         "demand": 12384,
@@ -4728,23 +4714,30 @@
       {
         "price": 51819,
         "station": "Eon Blue Apocalypse",
-        "demand": 369558,
+        "demand": 371160,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 51819,
         "station": "Gao Base",
-        "demand": 348688,
+        "demand": 349629,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
+      },
+      {
+        "price": 51819,
+        "station": "Rival Monkeys Foundry",
+        "demand": 77162,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 51819,
         "station": "Saturn Ascending",
-        "demand": 4046,
+        "demand": 4056,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 51819,
@@ -4785,13 +4778,6 @@
     "Magnetic Emitter Coil": [
       {
         "price": 1708,
-        "station": "Rival Monkeys Foundry",
-        "demand": 23934,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
-        "price": 1708,
         "station": "Clarke Complex",
         "demand": 7541,
         "marketId": 4401113859,
@@ -4800,9 +4786,9 @@
       {
         "price": 1697,
         "station": "Eon Blue Apocalypse",
-        "demand": 605093,
+        "demand": 607716,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 1697,
@@ -4814,9 +4800,9 @@
       {
         "price": 1697,
         "station": "Gao Base",
-        "demand": 118120,
+        "demand": 118439,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 1697,
@@ -4835,9 +4821,16 @@
       {
         "price": 1697,
         "station": "Saturn Ascending",
-        "demand": 24665,
+        "demand": 24728,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
+      },
+      {
+        "price": 1697,
+        "station": "Rival Monkeys Foundry",
+        "demand": 20162,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 1697,
@@ -4863,18 +4856,11 @@
     ],
     "Medical Diagnostic Equipment": [
       {
-        "price": 3476,
-        "station": "Rival Monkeys Foundry",
-        "demand": 18056,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 3462,
         "station": "Saturn Ascending",
-        "demand": 154569,
+        "demand": 154965,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 3462,
@@ -4884,11 +4870,18 @@
         "marketUpdated": "2026-11-28T12:42:04Z"
       },
       {
+        "price": 3462,
+        "station": "Rival Monkeys Foundry",
+        "demand": 14177,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
+      },
+      {
         "price": 3437,
         "station": "Gao Base",
-        "demand": 109293,
+        "demand": 109588,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       }
     ],
     "Meta-Alloys": [
@@ -4900,13 +4893,6 @@
         "marketUpdated": "2026-11-03T20:51:10Z"
       },
       {
-        "price": 213990,
-        "station": "Rival Monkeys Foundry",
-        "demand": 5703,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 213889,
         "station": "Arkwright Vista",
         "demand": 5054,
@@ -4916,9 +4902,9 @@
       {
         "price": 194599,
         "station": "Eon Blue Apocalypse",
-        "demand": 126952,
+        "demand": 127501,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 194599,
@@ -4930,16 +4916,16 @@
       {
         "price": 194599,
         "station": "Gao Base",
-        "demand": 28748,
+        "demand": 28825,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 194599,
         "station": "Saturn Ascending",
-        "demand": 19575,
+        "demand": 19626,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 194599,
@@ -4954,6 +4940,13 @@
         "demand": 10632,
         "marketId": 4394287619,
         "marketUpdated": "2026-11-29T02:15:10Z"
+      },
+      {
+        "price": 194599,
+        "station": "Rival Monkeys Foundry",
+        "demand": 4908,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 194599,
@@ -4980,13 +4973,6 @@
       },
       {
         "price": 1518,
-        "station": "Rival Monkeys Foundry",
-        "demand": 2823835,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
-        "price": 1518,
         "station": "Clarke Complex",
         "demand": 14463,
         "marketId": 4401113859,
@@ -4995,16 +4981,23 @@
       {
         "price": 1507,
         "station": "Eon Blue Apocalypse",
-        "demand": 4172426,
+        "demand": 4190512,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 1507,
         "station": "Gao Base",
-        "demand": 3936797,
+        "demand": 3947425,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
+      },
+      {
+        "price": 1507,
+        "station": "Rival Monkeys Foundry",
+        "demand": 2175039,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 1507,
@@ -5037,9 +5030,9 @@
       {
         "price": 1507,
         "station": "Saturn Ascending",
-        "demand": 68511,
+        "demand": 68688,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 1507,
@@ -5059,13 +5052,6 @@
     "Methanol Monohydrate Crystals": [
       {
         "price": 2870,
-        "station": "Rival Monkeys Foundry",
-        "demand": 222172,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
-        "price": 2870,
         "station": "Clarke Complex",
         "demand": 69988,
         "marketId": 4401113859,
@@ -5081,9 +5067,9 @@
       {
         "price": 2379,
         "station": "Eon Blue Apocalypse",
-        "demand": 5601868,
+        "demand": 5626149,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 2379,
@@ -5095,9 +5081,9 @@
       {
         "price": 2379,
         "station": "Gao Base",
-        "demand": 1093556,
+        "demand": 1096508,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 2379,
@@ -5116,9 +5102,16 @@
       {
         "price": 2379,
         "station": "Saturn Ascending",
-        "demand": 228370,
+        "demand": 228956,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
+      },
+      {
+        "price": 2379,
+        "station": "Rival Monkeys Foundry",
+        "demand": 186682,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 2379,
@@ -5137,25 +5130,25 @@
     ],
     "Micro Controllers": [
       {
-        "price": 6220,
-        "station": "Rival Monkeys Foundry",
-        "demand": 44317,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 6202,
         "station": "Gao Base",
-        "demand": 159704,
+        "demand": 160136,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 6202,
         "station": "Saturn Ascending",
-        "demand": 74008,
+        "demand": 74200,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
+      },
+      {
+        "price": 6202,
+        "station": "Rival Monkeys Foundry",
+        "demand": 34472,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 6202,
@@ -5175,13 +5168,6 @@
     "Micro-weave Cooling Hoses": [
       {
         "price": 1787,
-        "station": "Rival Monkeys Foundry",
-        "demand": 516405,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
-        "price": 1787,
         "station": "Clarke Complex",
         "demand": 7882,
         "marketId": 4401113859,
@@ -5190,9 +5176,9 @@
       {
         "price": 1776,
         "station": "Gao Base",
-        "demand": 3767956,
+        "demand": 3778130,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 1776,
@@ -5203,17 +5189,24 @@
       },
       {
         "price": 1776,
+        "station": "Rival Monkeys Foundry",
+        "demand": 397756,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
+      },
+      {
+        "price": 1776,
         "station": "Saturn Ascending",
-        "demand": 377880,
+        "demand": 378848,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 1776,
         "station": "Eon Blue Apocalypse",
-        "demand": 315281,
+        "demand": 316647,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 1776,
@@ -5269,9 +5262,9 @@
       {
         "price": 1396,
         "station": "Saturn Ascending",
-        "demand": 127739,
+        "demand": 128068,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 1396,
@@ -5297,13 +5290,6 @@
     ],
     "Mineral Extractors": [
       {
-        "price": 1584,
-        "station": "Rival Monkeys Foundry",
-        "demand": 3851664,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 1366,
         "station": "Clarke Complex",
         "demand": 8107,
@@ -5313,9 +5299,9 @@
       {
         "price": 1097,
         "station": "Gao Base",
-        "demand": 11384740,
+        "demand": 11415480,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 1097,
@@ -5326,17 +5312,24 @@
       },
       {
         "price": 1097,
+        "station": "Rival Monkeys Foundry",
+        "demand": 3092560,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
+      },
+      {
+        "price": 1097,
         "station": "Eon Blue Apocalypse",
-        "demand": 2760992,
+        "demand": 2772962,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 1097,
         "station": "Saturn Ascending",
-        "demand": 574124,
+        "demand": 575597,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 1097,
@@ -5355,18 +5348,18 @@
     ],
     "Mineral Oil": [
       {
-        "price": 1211,
-        "station": "Rival Monkeys Foundry",
-        "demand": 8294572,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
+        "price": 1197,
+        "station": "Eon Blue Apocalypse",
+        "demand": 30422442,
+        "marketId": 4386105091,
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 1197,
-        "station": "Eon Blue Apocalypse",
-        "demand": 30291123,
-        "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "station": "Rival Monkeys Foundry",
+        "demand": 6485218,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 1197,
@@ -5378,9 +5371,9 @@
       {
         "price": 1197,
         "station": "Saturn Ascending",
-        "demand": 357035,
+        "demand": 357953,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 292,
@@ -5393,13 +5386,6 @@
     "Modular Terminals": [
       {
         "price": 2391,
-        "station": "Rival Monkeys Foundry",
-        "demand": 16887,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
-        "price": 2391,
         "station": "Clarke Complex",
         "demand": 5320,
         "marketId": 4401113859,
@@ -5408,9 +5394,9 @@
       {
         "price": 2379,
         "station": "Eon Blue Apocalypse",
-        "demand": 425805,
+        "demand": 427651,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 2379,
@@ -5422,9 +5408,9 @@
       {
         "price": 2379,
         "station": "Gao Base",
-        "demand": 83122,
+        "demand": 83346,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 2379,
@@ -5443,9 +5429,16 @@
       {
         "price": 2379,
         "station": "Saturn Ascending",
-        "demand": 17357,
+        "demand": 17402,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
+      },
+      {
+        "price": 2379,
+        "station": "Rival Monkeys Foundry",
+        "demand": 14189,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 2379,
@@ -5470,13 +5463,6 @@
       }
     ],
     "Moissanite": [
-      {
-        "price": 72504,
-        "station": "Rival Monkeys Foundry",
-        "demand": 96518,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
       {
         "price": 72504,
         "station": "Clarke Complex",
@@ -5508,16 +5494,16 @@
       {
         "price": 24122,
         "station": "Eon Blue Apocalypse",
-        "demand": 461544,
+        "demand": 463544,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 24122,
         "station": "Gao Base",
-        "demand": 435479,
+        "demand": 436655,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 24122,
@@ -5543,9 +5529,16 @@
       {
         "price": 24122,
         "station": "Saturn Ascending",
-        "demand": 90943,
+        "demand": 91177,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
+      },
+      {
+        "price": 24122,
+        "station": "Rival Monkeys Foundry",
+        "demand": 74342,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 24122,
@@ -5564,25 +5557,18 @@
     ],
     "Monazite": [
       {
-        "price": 716428,
-        "station": "Rival Monkeys Foundry",
-        "demand": 2245,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 393863,
         "station": "Eon Blue Apocalypse",
-        "demand": 25314,
+        "demand": 25424,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 393863,
         "station": "Gao Base",
-        "demand": 12817,
+        "demand": 12852,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 393863,
@@ -5593,17 +5579,24 @@
       },
       {
         "price": 393863,
+        "station": "Rival Monkeys Foundry",
+        "demand": 2562,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
+      },
+      {
+        "price": 393863,
         "station": "X Gateway",
         "demand": 1465,
         "marketId": 4394287619,
         "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
-        "price": 390749,
+        "price": 390831,
         "station": "Saturn Ascending",
-        "demand": 916,
+        "demand": 919,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 354477,
@@ -5630,13 +5623,6 @@
     "Nanobreakers": [
       {
         "price": 2273,
-        "station": "Rival Monkeys Foundry",
-        "demand": 31513,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
-        "price": 2273,
         "station": "Clarke Complex",
         "demand": 8288,
         "marketId": 4401113859,
@@ -5645,16 +5631,16 @@
       {
         "price": 2261,
         "station": "Eon Blue Apocalypse",
-        "demand": 622831,
+        "demand": 625529,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 2261,
         "station": "Gao Base",
-        "demand": 151654,
+        "demand": 152062,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 2261,
@@ -5666,9 +5652,9 @@
       {
         "price": 2261,
         "station": "Saturn Ascending",
-        "demand": 134588,
+        "demand": 134935,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 2261,
@@ -5683,6 +5669,13 @@
         "demand": 52908,
         "marketId": 4394287619,
         "marketUpdated": "2026-11-29T02:15:10Z"
+      },
+      {
+        "price": 2261,
+        "station": "Rival Monkeys Foundry",
+        "demand": 25891,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 2261,
@@ -5708,32 +5701,32 @@
     ],
     "Natural Fabrics": [
       {
-        "price": 1159,
-        "station": "Rival Monkeys Foundry",
-        "demand": 2391762,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 1148,
         "station": "Gao Base",
-        "demand": 43745285,
+        "demand": 43863406,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 1148,
         "station": "Saturn Ascending",
-        "demand": 9134735,
+        "demand": 9158191,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 1148,
         "station": "Eon Blue Apocalypse",
-        "demand": 4692350,
+        "demand": 4712692,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
+      },
+      {
+        "price": 1148,
+        "station": "Rival Monkeys Foundry",
+        "demand": 1816741,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 1148,
@@ -5760,13 +5753,6 @@
     "Neofabric Insulation": [
       {
         "price": 5857,
-        "station": "Rival Monkeys Foundry",
-        "demand": 42770,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
-        "price": 5857,
         "station": "Clarke Complex",
         "demand": 12760,
         "marketId": 4401113859,
@@ -5775,9 +5761,9 @@
       {
         "price": 5839,
         "station": "Eon Blue Apocalypse",
-        "demand": 1003533,
+        "demand": 1007885,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 5839,
@@ -5789,9 +5775,9 @@
       {
         "price": 5839,
         "station": "Gao Base",
-        "demand": 209008,
+        "demand": 209572,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 5839,
@@ -5803,9 +5789,9 @@
       {
         "price": 5839,
         "station": "Saturn Ascending",
-        "demand": 88508,
+        "demand": 88737,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 5839,
@@ -5813,6 +5799,13 @@
         "demand": 82719,
         "marketId": 4394287619,
         "marketUpdated": "2026-11-29T02:15:10Z"
+      },
+      {
+        "price": 5839,
+        "station": "Rival Monkeys Foundry",
+        "demand": 35678,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 5839,
@@ -5847,16 +5840,16 @@
       {
         "price": 13946,
         "station": "Saturn Ascending",
-        "demand": 5684,
+        "demand": 5700,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 13946,
         "station": "Eon Blue Apocalypse",
-        "demand": 2062,
+        "demand": 2071,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 13946,
@@ -5875,13 +5868,6 @@
     ],
     "Olivine": [
       {
-        "price": 76754,
-        "station": "Rival Monkeys Foundry",
-        "demand": 68751,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 47906,
         "station": "Arkwright Vista",
         "demand": 12384,
@@ -5891,23 +5877,30 @@
       {
         "price": 42584,
         "station": "Eon Blue Apocalypse",
-        "demand": 369558,
+        "demand": 371160,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 42584,
         "station": "Gao Base",
-        "demand": 348688,
+        "demand": 349629,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
+      },
+      {
+        "price": 42584,
+        "station": "Rival Monkeys Foundry",
+        "demand": 77162,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 42584,
         "station": "Saturn Ascending",
-        "demand": 4046,
+        "demand": 4056,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 42584,
@@ -5948,13 +5941,6 @@
     "Osmium": [
       {
         "price": 164021,
-        "station": "Rival Monkeys Foundry",
-        "demand": 42668,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
-        "price": 164021,
         "station": "Clarke Complex",
         "demand": 2789,
         "marketId": 4401113859,
@@ -5970,16 +5956,16 @@
       {
         "price": 40431,
         "station": "Eon Blue Apocalypse",
-        "demand": 2162454,
+        "demand": 2171827,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 40431,
         "station": "Gao Base",
-        "demand": 1422111,
+        "demand": 1425950,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 40431,
@@ -5991,9 +5977,16 @@
       {
         "price": 40431,
         "station": "Saturn Ascending",
-        "demand": 333929,
+        "demand": 334789,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
+      },
+      {
+        "price": 40431,
+        "station": "Rival Monkeys Foundry",
+        "demand": 334370,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 40431,
@@ -6026,13 +6019,6 @@
     ],
     "Painite": [
       {
-        "price": 90761,
-        "station": "Rival Monkeys Foundry",
-        "demand": 13129,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 89422,
         "station": "Arkwright Vista",
         "demand": 874,
@@ -6042,16 +6028,16 @@
       {
         "price": 49679,
         "station": "Gao Base",
-        "demand": 77147,
+        "demand": 77357,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 49679,
         "station": "Eon Blue Apocalypse",
-        "demand": 53044,
+        "demand": 53274,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 49679,
@@ -6069,10 +6055,17 @@
       },
       {
         "price": 49679,
+        "station": "Rival Monkeys Foundry",
+        "demand": 14736,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
+      },
+      {
+        "price": 49679,
         "station": "Saturn Ascending",
-        "demand": 5738,
+        "demand": 5753,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 49679,
@@ -6107,23 +6100,23 @@
       {
         "price": 7446,
         "station": "Saturn Ascending",
-        "demand": 111372,
+        "demand": 111659,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
-        "price": 7432,
+        "price": 7446,
         "station": "Rival Monkeys Foundry",
-        "demand": 126901,
+        "demand": 100698,
         "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 7415,
         "station": "Gao Base",
-        "demand": 426852,
+        "demand": 428029,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 7263,
@@ -6142,13 +6135,6 @@
     ],
     "Periclase Dunite": [
       {
-        "price": 437348,
-        "station": "Rival Monkeys Foundry",
-        "demand": 68751,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 268797,
         "station": "Arkwright Vista",
         "demand": 12384,
@@ -6158,23 +6144,30 @@
       {
         "price": 238931,
         "station": "Eon Blue Apocalypse",
-        "demand": 369558,
+        "demand": 371160,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 238931,
         "station": "Gao Base",
-        "demand": 348688,
+        "demand": 349629,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
+      },
+      {
+        "price": 238931,
+        "station": "Rival Monkeys Foundry",
+        "demand": 77162,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 238931,
         "station": "Saturn Ascending",
-        "demand": 4046,
+        "demand": 4056,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 238931,
@@ -6214,18 +6207,18 @@
     ],
     "Pesticides": [
       {
-        "price": 756,
-        "station": "Rival Monkeys Foundry",
-        "demand": 66790,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
+        "price": 748,
+        "station": "Saturn Ascending",
+        "demand": 64955,
+        "marketId": 4374632451,
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 748,
-        "station": "Saturn Ascending",
-        "demand": 64787,
-        "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "station": "Rival Monkeys Foundry",
+        "demand": 52961,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 748,
@@ -6250,13 +6243,6 @@
       }
     ],
     "Platinum": [
-      {
-        "price": 222648,
-        "station": "Rival Monkeys Foundry",
-        "demand": 8398,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
       {
         "price": 222648,
         "station": "Clarke Complex",
@@ -6288,16 +6274,16 @@
       {
         "price": 55291,
         "station": "Eon Blue Apocalypse",
-        "demand": 421113,
+        "demand": 422936,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 55291,
         "station": "Gao Base",
-        "demand": 335119,
+        "demand": 336025,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 55291,
@@ -6316,9 +6302,16 @@
       {
         "price": 55291,
         "station": "Saturn Ascending",
-        "demand": 69985,
+        "demand": 70166,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
+      },
+      {
+        "price": 55291,
+        "station": "Rival Monkeys Foundry",
+        "demand": 65177,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 55291,
@@ -6353,9 +6346,9 @@
       {
         "price": 1087,
         "station": "Saturn Ascending",
-        "demand": 5571115,
+        "demand": 5585420,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 1087,
@@ -6396,13 +6389,6 @@
     "Power Converter": [
       {
         "price": 1787,
-        "station": "Rival Monkeys Foundry",
-        "demand": 22603,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
-        "price": 1787,
         "station": "Clarke Complex",
         "demand": 7121,
         "marketId": 4401113859,
@@ -6411,9 +6397,9 @@
       {
         "price": 1776,
         "station": "Eon Blue Apocalypse",
-        "demand": 571475,
+        "demand": 573953,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 1776,
@@ -6425,9 +6411,9 @@
       {
         "price": 1776,
         "station": "Gao Base",
-        "demand": 111558,
+        "demand": 111860,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 1776,
@@ -6446,9 +6432,16 @@
       {
         "price": 1776,
         "station": "Saturn Ascending",
-        "demand": 23295,
+        "demand": 23354,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
+      },
+      {
+        "price": 1776,
+        "station": "Rival Monkeys Foundry",
+        "demand": 19042,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 1776,
@@ -6475,13 +6468,6 @@
     "Praseodymium": [
       {
         "price": 8445,
-        "station": "Rival Monkeys Foundry",
-        "demand": 371469,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
-        "price": 8445,
         "station": "Clarke Complex",
         "demand": 24143,
         "marketId": 4401113859,
@@ -6490,16 +6476,16 @@
       {
         "price": 8425,
         "station": "Eon Blue Apocalypse",
-        "demand": 1869867,
+        "demand": 1877972,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 8425,
         "station": "Gao Base",
-        "demand": 1234990,
+        "demand": 1238324,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 8425,
@@ -6510,10 +6496,17 @@
       },
       {
         "price": 8425,
+        "station": "Rival Monkeys Foundry",
+        "demand": 291141,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
+      },
+      {
+        "price": 8425,
         "station": "Saturn Ascending",
-        "demand": 257907,
+        "demand": 258570,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 8425,
@@ -6553,13 +6546,6 @@
     ],
     "Progenitor Cells": [
       {
-        "price": 7465,
-        "station": "Rival Monkeys Foundry",
-        "demand": 53119,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 7446,
         "station": "King's Mountain View",
         "demand": 3023206,
@@ -6568,10 +6554,17 @@
       },
       {
         "price": 7446,
+        "station": "Rival Monkeys Foundry",
+        "demand": 41409,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
+      },
+      {
+        "price": 7446,
         "station": "Saturn Ascending",
-        "demand": 40039,
+        "demand": 40145,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 6561,
@@ -6582,13 +6575,6 @@
       }
     ],
     "Pyrophyllite": [
-      {
-        "price": 27384,
-        "station": "Rival Monkeys Foundry",
-        "demand": 2929187,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
       {
         "price": 27384,
         "station": "Clarke Complex",
@@ -6613,9 +6599,16 @@
       {
         "price": 13650,
         "station": "Eon Blue Apocalypse",
-        "demand": 22511523,
+        "demand": 22609098,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
+      },
+      {
+        "price": 13650,
+        "station": "Rival Monkeys Foundry",
+        "demand": 2320734,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 13650,
@@ -6627,9 +6620,9 @@
       {
         "price": 13650,
         "station": "Saturn Ascending",
-        "demand": 752555,
+        "demand": 754487,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 13650,
@@ -6669,13 +6662,6 @@
     ],
     "Quartz Pyroxenite": [
       {
-        "price": 113724,
-        "station": "Rival Monkeys Foundry",
-        "demand": 68751,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 70997,
         "station": "Arkwright Vista",
         "demand": 12384,
@@ -6685,23 +6671,30 @@
       {
         "price": 63109,
         "station": "Eon Blue Apocalypse",
-        "demand": 369558,
+        "demand": 371160,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 63109,
         "station": "Gao Base",
-        "demand": 348688,
+        "demand": 349629,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
+      },
+      {
+        "price": 63109,
+        "station": "Rival Monkeys Foundry",
+        "demand": 77162,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 63109,
         "station": "Saturn Ascending",
-        "demand": 4046,
+        "demand": 4056,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 63109,
@@ -6742,13 +6735,6 @@
     "Radiation Baffle": [
       {
         "price": 2162,
-        "station": "Rival Monkeys Foundry",
-        "demand": 6777,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
-        "price": 2162,
         "station": "Clarke Complex",
         "demand": 812,
         "marketId": 4401113859,
@@ -6757,9 +6743,9 @@
       {
         "price": 2151,
         "station": "Saturn Ascending",
-        "demand": 89522,
+        "demand": 89753,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 2151,
@@ -6771,16 +6757,16 @@
       {
         "price": 2151,
         "station": "Eon Blue Apocalypse",
-        "demand": 32458,
+        "demand": 32599,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 2151,
         "station": "Gao Base",
-        "demand": 30625,
+        "demand": 30708,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 2151,
@@ -6788,6 +6774,13 @@
         "demand": 11914,
         "marketId": 4376376323,
         "marketUpdated": "2026-11-27T19:32:39Z"
+      },
+      {
+        "price": 2151,
+        "station": "Rival Monkeys Foundry",
+        "demand": 5228,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 2151,
@@ -6820,13 +6813,6 @@
     ],
     "Rhodplumsite": [
       {
-        "price": 261411,
-        "station": "Rival Monkeys Foundry",
-        "demand": 3765,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 258695,
         "station": "Arkwright Vista",
         "demand": 827,
@@ -6836,16 +6822,16 @@
       {
         "price": 172464,
         "station": "Eon Blue Apocalypse",
-        "demand": 24596,
+        "demand": 24703,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 172464,
         "station": "Gao Base",
-        "demand": 19614,
+        "demand": 19667,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 172464,
@@ -6853,6 +6839,13 @@
         "demand": 4363,
         "marketId": 4376376323,
         "marketUpdated": "2026-11-27T19:32:39Z"
+      },
+      {
+        "price": 172464,
+        "station": "Rival Monkeys Foundry",
+        "demand": 4238,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 172464,
@@ -6878,32 +6871,32 @@
       {
         "price": 172464,
         "station": "Saturn Ascending",
-        "demand": 629,
+        "demand": 632,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       }
     ],
     "Robotics": [
       {
-        "price": 2843,
-        "station": "Rival Monkeys Foundry",
-        "demand": 912734,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
+        "price": 2498,
+        "station": "Gao Base",
+        "demand": 2163031,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 2498,
-        "station": "Gao Base",
-        "demand": 2157205,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "station": "Rival Monkeys Foundry",
+        "demand": 520177,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 2498,
         "station": "Saturn Ascending",
-        "demand": 434068,
+        "demand": 435184,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 2498,
@@ -6922,13 +6915,6 @@
     ],
     "Ruby": [
       {
-        "price": 241940,
-        "station": "Rival Monkeys Foundry",
-        "demand": 68751,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 149248,
         "station": "Arkwright Vista",
         "demand": 12384,
@@ -6938,23 +6924,30 @@
       {
         "price": 132665,
         "station": "Eon Blue Apocalypse",
-        "demand": 369558,
+        "demand": 371160,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 132665,
         "station": "Gao Base",
-        "demand": 348688,
+        "demand": 349629,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
+      },
+      {
+        "price": 132665,
+        "station": "Rival Monkeys Foundry",
+        "demand": 77162,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 132665,
         "station": "Saturn Ascending",
-        "demand": 4046,
+        "demand": 4056,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 132665,
@@ -6995,13 +6988,6 @@
     "Samarium": [
       {
         "price": 35712,
-        "station": "Rival Monkeys Foundry",
-        "demand": 236391,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
-        "price": 35712,
         "station": "Clarke Complex",
         "demand": 15365,
         "marketId": 4401113859,
@@ -7010,23 +6996,30 @@
       {
         "price": 35655,
         "station": "Eon Blue Apocalypse",
-        "demand": 1189917,
+        "demand": 1195074,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 35655,
         "station": "Gao Base",
-        "demand": 785903,
+        "demand": 788024,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
+      },
+      {
+        "price": 35655,
+        "station": "Rival Monkeys Foundry",
+        "demand": 185271,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 35655,
         "station": "Saturn Ascending",
-        "demand": 164124,
+        "demand": 164546,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 35655,
@@ -7073,13 +7066,6 @@
     ],
     "Sapphire": [
       {
-        "price": 275050,
-        "station": "Rival Monkeys Foundry",
-        "demand": 68751,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 169118,
         "station": "Arkwright Vista",
         "demand": 12384,
@@ -7089,23 +7075,30 @@
       {
         "price": 150328,
         "station": "Eon Blue Apocalypse",
-        "demand": 369558,
+        "demand": 371160,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 150328,
         "station": "Gao Base",
-        "demand": 348688,
+        "demand": 349629,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
+      },
+      {
+        "price": 150328,
+        "station": "Rival Monkeys Foundry",
+        "demand": 77162,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 150328,
         "station": "Saturn Ascending",
-        "demand": 4046,
+        "demand": 4056,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 150328,
@@ -7161,9 +7154,9 @@
       {
         "price": 1584,
         "station": "Saturn Ascending",
-        "demand": 697641,
+        "demand": 699431,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 1584,
@@ -7198,9 +7191,9 @@
       {
         "price": 4934,
         "station": "Saturn Ascending",
-        "demand": 317254,
+        "demand": 318069,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 4926,
@@ -7235,9 +7228,9 @@
       {
         "price": 7520,
         "station": "Saturn Ascending",
-        "demand": 667986,
+        "demand": 669702,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 7520,
@@ -7286,9 +7279,9 @@
       {
         "price": 1265,
         "station": "Saturn Ascending",
-        "demand": 4747064,
+        "demand": 4759255,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 1265,
@@ -7328,13 +7321,6 @@
     ],
     "Synthetic Meat": [
       {
-        "price": 732,
-        "station": "Rival Monkeys Foundry",
-        "demand": 157264,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 724,
         "station": "King's Mountain View",
         "demand": 2461007,
@@ -7344,16 +7330,23 @@
       {
         "price": 724,
         "station": "Gao Base",
-        "demand": 558098,
+        "demand": 559647,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
+      },
+      {
+        "price": 724,
+        "station": "Rival Monkeys Foundry",
+        "demand": 125590,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 724,
         "station": "Saturn Ascending",
-        "demand": 114218,
+        "demand": 114510,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 589,
@@ -7372,18 +7365,11 @@
     ],
     "Synthetic Reagents": [
       {
-        "price": 7465,
-        "station": "Rival Monkeys Foundry",
-        "demand": 7597,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 7446,
         "station": "Eon Blue Apocalypse",
-        "demand": 431192,
+        "demand": 433061,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 7446,
@@ -7402,9 +7388,16 @@
       {
         "price": 7446,
         "station": "Saturn Ascending",
-        "demand": 10353,
+        "demand": 10382,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
+      },
+      {
+        "price": 7446,
+        "station": "Rival Monkeys Foundry",
+        "demand": 5977,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 7388,
@@ -7431,13 +7424,6 @@
     "Taaffeite": [
       {
         "price": 61520,
-        "station": "Rival Monkeys Foundry",
-        "demand": 47130,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
-        "price": 61520,
         "station": "Clarke Complex",
         "demand": 5634,
         "marketId": 4401113859,
@@ -7460,16 +7446,16 @@
       {
         "price": 51207,
         "station": "Eon Blue Apocalypse",
-        "demand": 225364,
+        "demand": 226340,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 51207,
         "station": "Gao Base",
-        "demand": 212638,
+        "demand": 213212,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 51207,
@@ -7495,9 +7481,16 @@
       {
         "price": 51207,
         "station": "Saturn Ascending",
-        "demand": 44407,
+        "demand": 44520,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
+      },
+      {
+        "price": 51207,
+        "station": "Rival Monkeys Foundry",
+        "demand": 36301,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 51207,
@@ -7525,9 +7518,9 @@
       {
         "price": 14867,
         "station": "Saturn Ascending",
-        "demand": 254189,
+        "demand": 254842,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 14867,
@@ -7567,25 +7560,25 @@
     ],
     "Tea": [
       {
-        "price": 2059,
-        "station": "Rival Monkeys Foundry",
-        "demand": 255503,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 2048,
         "station": "Eon Blue Apocalypse",
-        "demand": 983422,
+        "demand": 987823,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 2048,
         "station": "Gao Base",
-        "demand": 827530,
+        "demand": 829833,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
+      },
+      {
+        "price": 2048,
+        "station": "Rival Monkeys Foundry",
+        "demand": 202553,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 2048,
@@ -7604,9 +7597,9 @@
       {
         "price": 2048,
         "station": "Saturn Ascending",
-        "demand": 130224,
+        "demand": 130561,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 1844,
@@ -7619,13 +7612,6 @@
     "Telemetry Suite": [
       {
         "price": 3113,
-        "station": "Rival Monkeys Foundry",
-        "demand": 23435,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
-        "price": 3113,
         "station": "Clarke Complex",
         "demand": 6162,
         "marketId": 4401113859,
@@ -7634,16 +7620,16 @@
       {
         "price": 3099,
         "station": "Eon Blue Apocalypse",
-        "demand": 463131,
+        "demand": 465138,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 3099,
         "station": "Gao Base",
-        "demand": 112769,
+        "demand": 113072,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 3099,
@@ -7655,9 +7641,9 @@
       {
         "price": 3099,
         "station": "Saturn Ascending",
-        "demand": 100078,
+        "demand": 100335,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 3099,
@@ -7672,6 +7658,13 @@
         "demand": 39343,
         "marketId": 4394287619,
         "marketUpdated": "2026-11-29T02:15:10Z"
+      },
+      {
+        "price": 3099,
+        "station": "Rival Monkeys Foundry",
+        "demand": 19251,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 3099,
@@ -7697,18 +7690,11 @@
     ],
     "Thallium": [
       {
-        "price": 4406,
-        "station": "Rival Monkeys Foundry",
-        "demand": 124674,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 4390,
         "station": "Eon Blue Apocalypse",
-        "demand": 3181861,
+        "demand": 3195653,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 4390,
@@ -7727,9 +7713,16 @@
       {
         "price": 4390,
         "station": "Saturn Ascending",
-        "demand": 129716,
+        "demand": 130048,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
+      },
+      {
+        "price": 4390,
+        "station": "Rival Monkeys Foundry",
+        "demand": 106036,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 4310,
@@ -7770,13 +7763,6 @@
     "Thorium": [
       {
         "price": 12303,
-        "station": "Rival Monkeys Foundry",
-        "demand": 124059,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
-        "price": 12303,
         "station": "Clarke Complex",
         "demand": 71008,
         "marketId": 4401113859,
@@ -7785,9 +7771,9 @@
       {
         "price": 12278,
         "station": "Eon Blue Apocalypse",
-        "demand": 2677565,
+        "demand": 2689172,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 12278,
@@ -7799,9 +7785,9 @@
       {
         "price": 12278,
         "station": "Saturn Ascending",
-        "demand": 159557,
+        "demand": 159967,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 12278,
@@ -7809,6 +7795,13 @@
         "demand": 127044,
         "marketId": 4374964995,
         "marketUpdated": "2026-11-28T12:42:04Z"
+      },
+      {
+        "price": 12278,
+        "station": "Rival Monkeys Foundry",
+        "demand": 103382,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 12278,
@@ -7841,13 +7834,6 @@
     ],
     "Thortveitite": [
       {
-        "price": 437348,
-        "station": "Rival Monkeys Foundry",
-        "demand": 68751,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 268797,
         "station": "Arkwright Vista",
         "demand": 12384,
@@ -7857,23 +7843,30 @@
       {
         "price": 238931,
         "station": "Eon Blue Apocalypse",
-        "demand": 369558,
+        "demand": 371160,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 238931,
         "station": "Gao Base",
-        "demand": 348688,
+        "demand": 349629,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
+      },
+      {
+        "price": 238931,
+        "station": "Rival Monkeys Foundry",
+        "demand": 77162,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 238931,
         "station": "Saturn Ascending",
-        "demand": 4046,
+        "demand": 4056,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 238931,
@@ -7915,9 +7908,9 @@
       {
         "price": 5234,
         "station": "Saturn Ascending",
-        "demand": 300789,
+        "demand": 301563,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 5226,
@@ -7952,16 +7945,16 @@
       {
         "price": 5500,
         "station": "Eon Blue Apocalypse",
-        "demand": 394399,
+        "demand": 396137,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 5500,
         "station": "Gao Base",
-        "demand": 345302,
+        "demand": 346248,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 5500,
@@ -7973,9 +7966,16 @@
       {
         "price": 5500,
         "station": "Saturn Ascending",
-        "demand": 73837,
+        "demand": 74029,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
+      },
+      {
+        "price": 5434,
+        "station": "Rival Monkeys Foundry",
+        "demand": 115170,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 5427,
@@ -7983,13 +7983,6 @@
         "demand": 93066,
         "marketId": 4394287619,
         "marketUpdated": "2026-11-29T02:15:10Z"
-      },
-      {
-        "price": 5363,
-        "station": "Rival Monkeys Foundry",
-        "demand": 140221,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
       },
       {
         "price": 5341,
@@ -8015,11 +8008,11 @@
         "marketUpdated": "2026-11-29T02:15:10Z"
       },
       {
-        "price": 57397,
+        "price": 57400,
         "station": "Saturn Ascending",
-        "demand": 35668,
+        "demand": 35878,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 57084,
@@ -8031,13 +8024,6 @@
     ],
     "Unoccupied Escape Pod": [
       {
-        "price": 4118,
-        "station": "Rival Monkeys Foundry",
-        "demand": 2164,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 4103,
         "station": "King's Mountain View",
         "demand": 276854,
@@ -8047,9 +8033,9 @@
       {
         "price": 4103,
         "station": "Eon Blue Apocalypse",
-        "demand": 21573,
+        "demand": 21670,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 4103,
@@ -8061,16 +8047,23 @@
       {
         "price": 4103,
         "station": "Gao Base",
-        "demand": 11535,
+        "demand": 11567,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 4103,
         "station": "Saturn Ascending",
-        "demand": 4930,
+        "demand": 4941,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
+      },
+      {
+        "price": 4103,
+        "station": "Rival Monkeys Foundry",
+        "demand": 2477,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 4103,
@@ -8105,9 +8098,9 @@
       {
         "price": 7919,
         "station": "Saturn Ascending",
-        "demand": 624995,
+        "demand": 626601,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 7919,
@@ -8140,13 +8133,6 @@
     ],
     "Void Opal": [
       {
-        "price": 202266,
-        "station": "Rival Monkeys Foundry",
-        "demand": 2377,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 198563,
         "station": "Arkwright Vista",
         "demand": 913,
@@ -8156,16 +8142,16 @@
       {
         "price": 132375,
         "station": "Eon Blue Apocalypse",
-        "demand": 30117,
+        "demand": 30248,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 132375,
         "station": "Gao Base",
-        "demand": 13441,
+        "demand": 13478,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 132375,
@@ -8180,6 +8166,13 @@
         "demand": 6247,
         "marketId": 4374964995,
         "marketUpdated": "2026-11-28T12:42:04Z"
+      },
+      {
+        "price": 132375,
+        "station": "Rival Monkeys Foundry",
+        "demand": 2722,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 132375,
@@ -8198,25 +8191,25 @@
       {
         "price": 132375,
         "station": "Saturn Ascending",
-        "demand": 1144,
+        "demand": 1148,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       }
     ],
     "Water": [
       {
-        "price": 617,
+        "price": 610,
         "station": "Rival Monkeys Foundry",
-        "demand": 1097335,
+        "demand": 903890,
         "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 610,
         "station": "Saturn Ascending",
-        "demand": 446210,
+        "demand": 447361,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 610,
@@ -8258,16 +8251,16 @@
       {
         "price": 1157,
         "station": "Eon Blue Apocalypse",
-        "demand": 8024985,
+        "demand": 8059776,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 1157,
         "station": "Saturn Ascending",
-        "demand": 679067,
+        "demand": 680817,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 1157,
@@ -8350,13 +8343,6 @@
     "Wine": [
       {
         "price": 732,
-        "station": "Rival Monkeys Foundry",
-        "demand": 1201554,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
-        "price": 732,
         "station": "Clarke Complex",
         "demand": 31073,
         "marketId": 4401113859,
@@ -8365,16 +8351,23 @@
       {
         "price": 724,
         "station": "Gao Base",
-        "demand": 4011724,
+        "demand": 4022906,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 724,
         "station": "Eon Blue Apocalypse",
-        "demand": 3717781,
+        "demand": 3734471,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
+      },
+      {
+        "price": 724,
+        "station": "Rival Monkeys Foundry",
+        "demand": 974424,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 724,
@@ -8386,9 +8379,9 @@
       {
         "price": 724,
         "station": "Saturn Ascending",
-        "demand": 836834,
+        "demand": 838983,
         "marketId": 4374632451,
-        "marketUpdated": "2026-11-28T23:51:03Z"
+        "marketUpdated": "2026-11-29T18:18:04Z"
       },
       {
         "price": 724,
@@ -8428,18 +8421,18 @@
     ],
     "Advanced Catalysers": [
       {
-        "price": 3476,
-        "station": "Rival Monkeys Foundry",
-        "demand": 1965389,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
+        "price": 3462,
+        "station": "Gao Base",
+        "demand": 7223699,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 3462,
-        "station": "Gao Base",
-        "demand": 7204245,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "station": "Rival Monkeys Foundry",
+        "demand": 1526140,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 3462,
@@ -8465,13 +8458,6 @@
     ],
     "Alexandrite": [
       {
-        "price": 265890,
-        "station": "Rival Monkeys Foundry",
-        "demand": 4465,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 262004,
         "station": "Arkwright Vista",
         "demand": 845,
@@ -8481,16 +8467,23 @@
       {
         "price": 209603,
         "station": "Eon Blue Apocalypse",
-        "demand": 24264,
+        "demand": 24370,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 209603,
         "station": "Gao Base",
-        "demand": 22894,
+        "demand": 22956,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
+      },
+      {
+        "price": 209603,
+        "station": "Rival Monkeys Foundry",
+        "demand": 5011,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 209603,
@@ -8525,9 +8518,9 @@
       {
         "price": 890,
         "station": "Eon Blue Apocalypse",
-        "demand": 1545707,
+        "demand": 1552650,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 890,
@@ -8585,9 +8578,9 @@
       {
         "price": 4463,
         "station": "Eon Blue Apocalypse",
-        "demand": 8872142,
+        "demand": 8910599,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 4463,
@@ -8627,13 +8620,6 @@
     ],
     "Benitoite": [
       {
-        "price": 234699,
-        "station": "Rival Monkeys Foundry",
-        "demand": 4465,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 230681,
         "station": "Arkwright Vista",
         "demand": 845,
@@ -8643,16 +8629,23 @@
       {
         "price": 144176,
         "station": "Eon Blue Apocalypse",
-        "demand": 24264,
+        "demand": 24370,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 144176,
         "station": "Gao Base",
-        "demand": 22894,
+        "demand": 22956,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
+      },
+      {
+        "price": 144176,
+        "station": "Rival Monkeys Foundry",
+        "demand": 5011,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 144176,
@@ -8680,9 +8673,9 @@
       {
         "price": 21287,
         "station": "Eon Blue Apocalypse",
-        "demand": 8151020,
+        "demand": 8186350,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 21236,
@@ -8768,9 +8761,9 @@
       {
         "price": 7420,
         "station": "Eon Blue Apocalypse",
-        "demand": 6523333,
+        "demand": 6551608,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 7420,
@@ -8835,9 +8828,9 @@
       {
         "price": 13461,
         "station": "Eon Blue Apocalypse",
-        "demand": 12749741,
+        "demand": 12805003,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 13461,
@@ -8921,13 +8914,6 @@
     ],
     "Grandidierite": [
       {
-        "price": 264665,
-        "station": "Rival Monkeys Foundry",
-        "demand": 4465,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 260284,
         "station": "Arkwright Vista",
         "demand": 845,
@@ -8937,16 +8923,23 @@
       {
         "price": 189989,
         "station": "Eon Blue Apocalypse",
-        "demand": 24264,
+        "demand": 24370,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 189989,
         "station": "Gao Base",
-        "demand": 22894,
+        "demand": 22956,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
+      },
+      {
+        "price": 189989,
+        "station": "Rival Monkeys Foundry",
+        "demand": 5011,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 189989,
@@ -8981,9 +8974,9 @@
       {
         "price": 4522,
         "station": "Eon Blue Apocalypse",
-        "demand": 2374789,
+        "demand": 2385082,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 4522,
@@ -9025,9 +9018,9 @@
       {
         "price": 13076,
         "station": "Eon Blue Apocalypse",
-        "demand": 9020607,
+        "demand": 9059707,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 13076,
@@ -9062,9 +9055,9 @@
       {
         "price": 5484,
         "station": "Eon Blue Apocalypse",
-        "demand": 13372620,
+        "demand": 13430583,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 5319,
@@ -9106,9 +9099,9 @@
       {
         "price": 4885,
         "station": "Eon Blue Apocalypse",
-        "demand": 355205,
+        "demand": 356745,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 4885,
@@ -9155,18 +9148,18 @@
     ],
     "Microbial Furnaces": [
       {
-        "price": 677,
-        "station": "Rival Monkeys Foundry",
-        "demand": 1172821,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
+        "price": 669,
+        "station": "Gao Base",
+        "demand": 4424563,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 669,
-        "station": "Gao Base",
-        "demand": 4412647,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "station": "Rival Monkeys Foundry",
+        "demand": 917748,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 642,
@@ -9192,13 +9185,6 @@
     ],
     "Musgravite": [
       {
-        "price": 388882,
-        "station": "Rival Monkeys Foundry",
-        "demand": 4465,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 382613,
         "station": "Arkwright Vista",
         "demand": 845,
@@ -9208,16 +9194,23 @@
       {
         "price": 191307,
         "station": "Eon Blue Apocalypse",
-        "demand": 24264,
+        "demand": 24370,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 191307,
         "station": "Gao Base",
-        "demand": 22894,
+        "demand": 22956,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
+      },
+      {
+        "price": 191307,
+        "station": "Rival Monkeys Foundry",
+        "demand": 5011,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 191307,
@@ -9243,18 +9236,18 @@
     ],
     "Non-Lethal Weapons": [
       {
-        "price": 2391,
-        "station": "Rival Monkeys Foundry",
-        "demand": 9943,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 2379,
         "station": "King's Mountain View",
         "demand": 275977,
         "marketId": 4374964995,
         "marketUpdated": "2026-11-28T12:42:04Z"
+      },
+      {
+        "price": 2379,
+        "station": "Rival Monkeys Foundry",
+        "demand": 6654,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       }
     ],
     "Palladium": [
@@ -9296,9 +9289,9 @@
       {
         "price": 53719,
         "station": "Eon Blue Apocalypse",
-        "demand": 2728013,
+        "demand": 2739837,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 53719,
@@ -9340,19 +9333,12 @@
       {
         "price": 4829,
         "station": "Gao Base",
-        "demand": 109833,
+        "demand": 110135,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       }
     ],
     "Power Generators": [
-      {
-        "price": 3067,
-        "station": "Rival Monkeys Foundry",
-        "demand": 701364,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
       {
         "price": 3067,
         "station": "Clarke Complex",
@@ -9363,16 +9349,23 @@
       {
         "price": 3054,
         "station": "Eon Blue Apocalypse",
-        "demand": 4792507,
+        "demand": 4813282,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 3054,
         "station": "Gao Base",
-        "demand": 4014038,
+        "demand": 4024873,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
+      },
+      {
+        "price": 3054,
+        "station": "Rival Monkeys Foundry",
+        "demand": 532887,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 3054,
@@ -9417,29 +9410,15 @@
         "demand": 752150,
         "marketId": 4374964995,
         "marketUpdated": "2026-11-28T12:42:04Z"
-      },
-      {
-        "price": 2522,
-        "station": "Rival Monkeys Foundry",
-        "demand": 35368,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
       }
     ],
     "Resonating Separators": [
       {
-        "price": 6694,
-        "station": "Rival Monkeys Foundry",
-        "demand": 309292,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 6589,
         "station": "Gao Base",
-        "demand": 3948350,
+        "demand": 3959013,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 6589,
@@ -9447,6 +9426,13 @@
         "demand": 33079,
         "marketId": 4374964995,
         "marketUpdated": "2026-11-28T12:42:04Z"
+      },
+      {
+        "price": 6550,
+        "station": "Rival Monkeys Foundry",
+        "demand": 194257,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 6488,
@@ -9474,9 +9460,9 @@
       {
         "price": 5008,
         "station": "Eon Blue Apocalypse",
-        "demand": 14862262,
+        "demand": 14926679,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 5008,
@@ -9516,13 +9502,6 @@
     ],
     "Serendibite": [
       {
-        "price": 245497,
-        "station": "Rival Monkeys Foundry",
-        "demand": 4465,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 241459,
         "station": "Arkwright Vista",
         "demand": 845,
@@ -9532,16 +9511,23 @@
       {
         "price": 166524,
         "station": "Eon Blue Apocalypse",
-        "demand": 24264,
+        "demand": 24370,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 166524,
         "station": "Gao Base",
-        "demand": 22894,
+        "demand": 22956,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
+      },
+      {
+        "price": 166524,
+        "station": "Rival Monkeys Foundry",
+        "demand": 5011,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 166524,
@@ -9627,9 +9613,9 @@
       {
         "price": 3831,
         "station": "Eon Blue Apocalypse",
-        "demand": 18505037,
+        "demand": 18585244,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 3831,
@@ -9662,25 +9648,25 @@
     ],
     "Animal Meat": [
       {
-        "price": 1871,
-        "station": "Rival Monkeys Foundry",
-        "demand": 281167,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
-      },
-      {
         "price": 1860,
         "station": "Eon Blue Apocalypse",
-        "demand": 1005330,
+        "demand": 1009824,
         "marketId": 4386105091,
-        "marketUpdated": "2026-11-29T07:06:06Z"
+        "marketUpdated": "2026-11-29T20:21:03Z"
       },
       {
         "price": 1860,
         "station": "Gao Base",
-        "demand": 862625,
+        "demand": 865030,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
+      },
+      {
+        "price": 1860,
+        "station": "Rival Monkeys Foundry",
+        "demand": 222953,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 1860,
@@ -9706,11 +9692,18 @@
     ],
     "Black Box": [
       {
-        "price": 31082,
+        "price": 31039,
+        "station": "Gao Base",
+        "demand": 27484,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-11-29T20:10:38Z"
+      },
+      {
+        "price": 31039,
         "station": "Rival Monkeys Foundry",
-        "demand": 4917,
+        "demand": 5267,
         "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 31039,
@@ -9736,11 +9729,18 @@
     ],
     "Damaged Escape Pod": [
       {
-        "price": 16932,
+        "price": 16903,
+        "station": "Gao Base",
+        "demand": 26571,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-11-29T20:10:38Z"
+      },
+      {
+        "price": 16903,
         "station": "Rival Monkeys Foundry",
-        "demand": 5403,
+        "demand": 5776,
         "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 16903,
@@ -9766,11 +9766,18 @@
     ],
     "Hostages": [
       {
-        "price": 34625,
+        "price": 34584,
+        "station": "Gao Base",
+        "demand": 17310,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-11-29T20:10:38Z"
+      },
+      {
+        "price": 34584,
         "station": "Rival Monkeys Foundry",
-        "demand": 3314,
+        "demand": 3534,
         "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 34584,
@@ -9796,11 +9803,18 @@
     ],
     "Occupied Escape Pod": [
       {
-        "price": 30371,
+        "price": 30333,
+        "station": "Gao Base",
+        "demand": 27484,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-11-29T20:10:38Z"
+      },
+      {
+        "price": 30333,
         "station": "Rival Monkeys Foundry",
-        "demand": 4917,
+        "demand": 5267,
         "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 30333,
@@ -9826,11 +9840,18 @@
     ],
     "Personal Effects": [
       {
-        "price": 9564,
+        "price": 9542,
+        "station": "Gao Base",
+        "demand": 27484,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-11-29T20:10:38Z"
+      },
+      {
+        "price": 9542,
         "station": "Rival Monkeys Foundry",
-        "demand": 4917,
+        "demand": 5267,
         "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 9542,
@@ -9856,11 +9877,11 @@
     ],
     "Scrap": [
       {
-        "price": 602,
+        "price": 641,
         "station": "Rival Monkeys Foundry",
-        "demand": 676026,
+        "demand": 574505,
         "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 330,
@@ -9872,11 +9893,18 @@
     ],
     "Wreckage Components": [
       {
-        "price": 8986,
+        "price": 8965,
+        "station": "Gao Base",
+        "demand": 87434,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-11-29T20:10:38Z"
+      },
+      {
+        "price": 8965,
         "station": "Rival Monkeys Foundry",
-        "demand": 19611,
+        "demand": 20700,
         "marketId": 4388359171,
-        "marketUpdated": "2026-11-04T03:51:43Z"
+        "marketUpdated": "2026-11-29T09:20:27Z"
       },
       {
         "price": 8965,
@@ -9934,9 +9962,9 @@
       {
         "price": 2894,
         "station": "Gao Base",
-        "demand": 7791894,
+        "demand": 7812932,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 2894,
@@ -10061,9 +10089,9 @@
       {
         "price": 2783,
         "station": "Gao Base",
-        "demand": 124432,
+        "demand": 124768,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 2783,
@@ -10077,9 +10105,9 @@
       {
         "price": 7003,
         "station": "Gao Base",
-        "demand": 199446,
+        "demand": 199983,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       }
     ],
     "Power Transfer Bus": [
@@ -10100,18 +10128,18 @@
       {
         "price": 2639,
         "station": "Gao Base",
-        "demand": 74372,
+        "demand": 74573,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       }
     ],
     "Reinforced Mounting Plate": [
       {
         "price": 2936,
         "station": "Gao Base",
-        "demand": 169525,
+        "demand": 169981,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       },
       {
         "price": 2936,
@@ -10125,9 +10153,9 @@
       {
         "price": 2498,
         "station": "Gao Base",
-        "demand": 148751,
+        "demand": 149154,
         "marketId": 4375494403,
-        "marketUpdated": "2026-11-29T06:11:12Z"
+        "marketUpdated": "2026-11-29T20:10:38Z"
       }
     ]
   }

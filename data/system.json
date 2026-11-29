@@ -1,5 +1,5 @@
 {
-  "population": 5834585378,
+  "population": 5857551246,
   "controllingFaction": "Regiment of Imperial Mongrels",
   "factions": [
     {
@@ -14,7 +14,7 @@
     {
       "name": "The Consortium",
       "influence": 0.150301,
-      "state": "None",
+      "state": "Outbreak",
       "allegiance": "Independent",
       "government": "Anarchy",
       "isPlayer": false,
@@ -48,5 +48,5 @@
       "controlling": false
     }
   ],
-  "lastUpdated": "2026-11-29T07:23:04.197749+00:00"
+  "lastUpdated": "2026-11-29T20:29:50.628428+00:00"
 }
