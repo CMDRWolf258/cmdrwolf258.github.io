@@ -1,6 +1,6 @@
 {
   "system": "NGC 2546 Sector UZ-G d10-16",
-  "generatedAt": "2026-12-04T07:54:08.470938+00:00",
+  "generatedAt": "2026-12-04T20:47:51.534682+00:00",
   "minimumStoredDemand": 500,
   "commodities": {
     "Advanced Medicines": {
@@ -911,7 +911,7 @@
       "station": "Eon Blue Apocalypse",
       "demand": 3602552,
       "marketId": 4386105091,
-      "marketUpdated": "2026-12-04T07:29:26Z"
+      "marketUpdated": "2026-12-04T11:15:38Z"
     },
     "Cobalt": {
       "price": 14697,
@@ -1046,54 +1046,54 @@
       "marketId": 4394287619,
       "marketUpdated": "2026-11-30T20:30:08Z"
     },
+    "Black Box": {
+      "price": 31039,
+      "station": "Eon Blue Apocalypse",
+      "demand": 30703,
+      "marketId": 4386105091,
+      "marketUpdated": "2026-12-04T11:15:38Z"
+    },
+    "Damaged Escape Pod": {
+      "price": 16903,
+      "station": "Eon Blue Apocalypse",
+      "demand": 21822,
+      "marketId": 4386105091,
+      "marketUpdated": "2026-12-04T11:15:38Z"
+    },
+    "Hostages": {
+      "price": 34584,
+      "station": "Eon Blue Apocalypse",
+      "demand": 14098,
+      "marketId": 4386105091,
+      "marketUpdated": "2026-12-04T11:15:38Z"
+    },
+    "Occupied Escape Pod": {
+      "price": 30333,
+      "station": "Eon Blue Apocalypse",
+      "demand": 30703,
+      "marketId": 4386105091,
+      "marketUpdated": "2026-12-04T11:15:38Z"
+    },
+    "Personal Effects": {
+      "price": 9542,
+      "station": "Eon Blue Apocalypse",
+      "demand": 30703,
+      "marketId": 4386105091,
+      "marketUpdated": "2026-12-04T11:15:38Z"
+    },
+    "Wreckage Components": {
+      "price": 8965,
+      "station": "Eon Blue Apocalypse",
+      "demand": 30814,
+      "marketId": 4386105091,
+      "marketUpdated": "2026-12-04T11:15:38Z"
+    },
     "Scrap": {
       "price": 492,
       "station": "Rival Monkeys Foundry",
       "demand": 191152,
       "marketId": 4388359171,
       "marketUpdated": "2026-12-03T03:34:41Z"
-    },
-    "Black Box": {
-      "price": 31039,
-      "station": "Arkwright Vista",
-      "demand": 959,
-      "marketId": 4388504067,
-      "marketUpdated": "2026-10-28T20:16:17Z"
-    },
-    "Damaged Escape Pod": {
-      "price": 16903,
-      "station": "Arkwright Vista",
-      "demand": 728,
-      "marketId": 4388504067,
-      "marketUpdated": "2026-10-28T20:16:17Z"
-    },
-    "Hostages": {
-      "price": 34584,
-      "station": "Arkwright Vista",
-      "demand": 515,
-      "marketId": 4388504067,
-      "marketUpdated": "2026-10-28T20:16:17Z"
-    },
-    "Occupied Escape Pod": {
-      "price": 30333,
-      "station": "Arkwright Vista",
-      "demand": 959,
-      "marketId": 4388504067,
-      "marketUpdated": "2026-10-28T20:16:17Z"
-    },
-    "Personal Effects": {
-      "price": 9542,
-      "station": "Arkwright Vista",
-      "demand": 959,
-      "marketId": 4388504067,
-      "marketUpdated": "2026-10-28T20:16:17Z"
-    },
-    "Wreckage Components": {
-      "price": 8965,
-      "station": "Arkwright Vista",
-      "demand": 1193,
-      "marketId": 4388504067,
-      "marketUpdated": "2026-10-28T20:16:17Z"
     },
     "Onionhead Gamma Strain": {
       "price": 5809,
@@ -1298,7 +1298,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 25220,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 209603,
@@ -1560,7 +1560,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 63764,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 7446,
@@ -1697,7 +1697,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 384438,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 66941,
@@ -1813,7 +1813,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 1537564,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 572,
@@ -1857,7 +1857,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 25220,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 144176,
@@ -2038,7 +2038,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 1195038,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 2920,
@@ -2103,7 +2103,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 9420,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 625,
@@ -2168,7 +2168,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 791198,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 29983,
@@ -2261,7 +2261,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 449146,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 6583,
@@ -2368,7 +2368,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 752837,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 661,
@@ -2405,7 +2405,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 514650,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 610,
@@ -2533,7 +2533,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 2019278,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 777,
@@ -2598,7 +2598,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 106365,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 1457,
@@ -2651,7 +2651,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 1791143,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 1027,
@@ -2883,7 +2883,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 1252603,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 2654,
@@ -2934,7 +2934,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 3968951,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 14130,
@@ -3027,7 +3027,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 384438,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 34584,
@@ -3106,7 +3106,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 384438,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 101134,
@@ -3178,7 +3178,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 602903,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 1000,
@@ -3250,7 +3250,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 18944,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 2783,
@@ -3287,7 +3287,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 152052,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 3099,
@@ -3373,7 +3373,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 191291,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 2261,
@@ -3552,7 +3552,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 1060936,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       }
     ],
     "Fruit and Vegetables": [
@@ -3656,7 +3656,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 4303220,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 7407,
@@ -3786,7 +3786,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 25220,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 189989,
@@ -3930,7 +3930,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 199241,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 2218,
@@ -3974,7 +3974,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 90878,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 7446,
@@ -4060,7 +4060,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 176576,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 2504,
@@ -4153,7 +4153,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 6540,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 81295,
@@ -4190,7 +4190,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 6540,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 76079,
@@ -4234,7 +4234,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 1235839,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 2967,
@@ -4457,7 +4457,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 426378,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 149332,
@@ -4536,7 +4536,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 98646,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 41559,
@@ -4659,7 +4659,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 1431946,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 9542,
@@ -4766,7 +4766,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 510414,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 563,
@@ -4868,7 +4868,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 101132,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 1131,
@@ -4970,7 +4970,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 2216661,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 5500,
@@ -5084,7 +5084,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 23727,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 98112,
@@ -5149,7 +5149,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 384438,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 32387,
@@ -5207,7 +5207,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 264864,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 1697,
@@ -5330,7 +5330,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 129662,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 194599,
@@ -5416,7 +5416,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 1860182,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 1507,
@@ -5509,7 +5509,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 2452058,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 2379,
@@ -5639,7 +5639,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 195507,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 1776,
@@ -5820,7 +5820,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 1172023,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 1065,
@@ -5871,7 +5871,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 6021344,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 644,
@@ -5908,7 +5908,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 186386,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 2379,
@@ -6022,7 +6022,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 202028,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 24122,
@@ -6108,7 +6108,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 26024,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 196932,
@@ -6166,7 +6166,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 25220,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 191307,
@@ -6224,7 +6224,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 272628,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 2261,
@@ -6345,7 +6345,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 915294,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       }
     ],
     "Neofabric Insulation": [
@@ -6361,7 +6361,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 439271,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 5839,
@@ -6461,7 +6461,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 883,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 13927,
@@ -6505,7 +6505,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 384438,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 26615,
@@ -6570,7 +6570,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 962111,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 40431,
@@ -6656,7 +6656,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 23838,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 49679,
@@ -6786,7 +6786,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 384438,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 149332,
@@ -6902,7 +6902,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 185682,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 55291,
@@ -7039,7 +7039,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 250149,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 1776,
@@ -7125,7 +7125,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 832123,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 8425,
@@ -7255,7 +7255,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 9920855,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 13650,
@@ -7355,7 +7355,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 384438,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 39443,
@@ -7427,7 +7427,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 14208,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 2151,
@@ -7499,7 +7499,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 25474,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 172464,
@@ -7622,7 +7622,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 384438,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 82916,
@@ -7701,7 +7701,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 529533,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 25468,
@@ -7787,7 +7787,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 384438,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 93955,
@@ -7903,7 +7903,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 25220,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 166524,
@@ -8172,7 +8172,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 188673,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 7428,
@@ -8237,7 +8237,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 98646,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 51207,
@@ -8395,7 +8395,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 382476,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 1844,
@@ -8418,7 +8418,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 202724,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 3099,
@@ -8518,7 +8518,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 1391674,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 4336,
@@ -8583,7 +8583,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 1171982,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 12278,
@@ -8683,7 +8683,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 384438,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 149332,
@@ -8806,7 +8806,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 164237,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 5341,
@@ -8873,7 +8873,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 22222,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 4103,
@@ -8996,7 +8996,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 30929,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 132375,
@@ -9168,7 +9168,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 1584912,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 770,
@@ -9254,7 +9254,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 1620087,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 683,
@@ -9356,7 +9356,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 668386,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 646,
@@ -9423,7 +9423,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 3887779,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 1392,
@@ -9453,7 +9453,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 3602552,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 21236,
@@ -9555,7 +9555,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 2858479,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 7267,
@@ -9629,7 +9629,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 5541087,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 13421,
@@ -9759,7 +9759,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 1033135,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 2174,
@@ -9789,7 +9789,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 3986989,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 12816,
@@ -9840,7 +9840,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 5859571,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 973,
@@ -9898,7 +9898,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 151713,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 4669,
@@ -10000,7 +10000,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 1194691,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 53714,
@@ -10074,7 +10074,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 948446,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 2904,
@@ -10192,7 +10192,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 6483916,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 2493,
@@ -10294,7 +10294,7 @@
         "station": "Eon Blue Apocalypse",
         "demand": 8178597,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       },
       {
         "price": 3663,
@@ -10359,26 +10359,17 @@
         "station": "Eon Blue Apocalypse",
         "demand": 389623,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T07:29:26Z"
-      }
-    ],
-    "Scrap": [
-      {
-        "price": 492,
-        "station": "Rival Monkeys Foundry",
-        "demand": 191152,
-        "marketId": 4388359171,
-        "marketUpdated": "2026-12-03T03:34:41Z"
-      },
-      {
-        "price": 330,
-        "station": "Rivers Hub",
-        "demand": 6981,
-        "marketId": 4391607555,
-        "marketUpdated": "2026-10-24T04:48:59Z"
+        "marketUpdated": "2026-12-04T11:15:38Z"
       }
     ],
     "Black Box": [
+      {
+        "price": 31039,
+        "station": "Eon Blue Apocalypse",
+        "demand": 30703,
+        "marketId": 4386105091,
+        "marketUpdated": "2026-12-04T11:15:38Z"
+      },
       {
         "price": 31039,
         "station": "Gao Base",
@@ -10418,6 +10409,13 @@
     "Damaged Escape Pod": [
       {
         "price": 16903,
+        "station": "Eon Blue Apocalypse",
+        "demand": 21822,
+        "marketId": 4386105091,
+        "marketUpdated": "2026-12-04T11:15:38Z"
+      },
+      {
+        "price": 16903,
         "station": "Gao Base",
         "demand": 11669,
         "marketId": 4375494403,
@@ -10455,6 +10453,13 @@
     "Hostages": [
       {
         "price": 34584,
+        "station": "Eon Blue Apocalypse",
+        "demand": 14098,
+        "marketId": 4386105091,
+        "marketUpdated": "2026-12-04T11:15:38Z"
+      },
+      {
+        "price": 34584,
         "station": "Gao Base",
         "demand": 7552,
         "marketId": 4375494403,
@@ -10483,6 +10488,13 @@
       }
     ],
     "Occupied Escape Pod": [
+      {
+        "price": 30333,
+        "station": "Eon Blue Apocalypse",
+        "demand": 30703,
+        "marketId": 4386105091,
+        "marketUpdated": "2026-12-04T11:15:38Z"
+      },
       {
         "price": 30333,
         "station": "Gao Base",
@@ -10520,6 +10532,13 @@
       }
     ],
     "Personal Effects": [
+      {
+        "price": 9542,
+        "station": "Eon Blue Apocalypse",
+        "demand": 30703,
+        "marketId": 4386105091,
+        "marketUpdated": "2026-12-04T11:15:38Z"
+      },
       {
         "price": 9542,
         "station": "Gao Base",
@@ -10566,6 +10585,13 @@
       },
       {
         "price": 8965,
+        "station": "Eon Blue Apocalypse",
+        "demand": 30814,
+        "marketId": 4386105091,
+        "marketUpdated": "2026-12-04T11:15:38Z"
+      },
+      {
+        "price": 8965,
         "station": "Boltzmann Vision",
         "demand": 1835,
         "marketId": 4392466179,
@@ -10591,6 +10617,22 @@
         "demand": 508,
         "marketId": 4398746627,
         "marketUpdated": "2026-12-03T04:45:37Z"
+      }
+    ],
+    "Scrap": [
+      {
+        "price": 492,
+        "station": "Rival Monkeys Foundry",
+        "demand": 191152,
+        "marketId": 4388359171,
+        "marketUpdated": "2026-12-03T03:34:41Z"
+      },
+      {
+        "price": 330,
+        "station": "Rivers Hub",
+        "demand": 6981,
+        "marketId": 4391607555,
+        "marketUpdated": "2026-10-24T04:48:59Z"
       }
     ],
     "Onionhead Gamma Strain": [
