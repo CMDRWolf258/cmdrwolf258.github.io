@@ -1,21 +1,21 @@
 {
   "system": "NGC 2546 Sector UZ-G d10-16",
-  "generatedAt": "2026-12-04T20:47:51.534682+00:00",
+  "generatedAt": "2026-12-05T07:42:08.923343+00:00",
   "minimumStoredDemand": 500,
   "commodities": {
     "Advanced Medicines": {
       "price": 1697,
-      "station": "King's Mountain View",
-      "demand": 13017773,
-      "marketId": 4374964995,
-      "marketUpdated": "2026-11-30T00:12:19Z"
+      "station": "Boltzmann Vision",
+      "demand": 24191,
+      "marketId": 4392466179,
+      "marketUpdated": "2026-11-02T23:11:24Z"
     },
     "Agri-Medicines": {
-      "price": 1553,
-      "station": "King's Mountain View",
-      "demand": 199935,
-      "marketId": 4374964995,
-      "marketUpdated": "2026-11-30T00:12:19Z"
+      "price": 1525,
+      "station": "Saturn Ascending",
+      "demand": 47058,
+      "marketId": 4374632451,
+      "marketUpdated": "2026-12-03T04:13:29Z"
     },
     "Agronomic Treatment": {
       "price": 3397,
@@ -39,25 +39,25 @@
       "marketUpdated": "2026-11-30T09:15:22Z"
     },
     "Aluminium": {
-      "price": 3130,
-      "station": "King's Mountain View",
-      "demand": 38760,
-      "marketId": 4374964995,
-      "marketUpdated": "2026-11-30T00:12:19Z"
+      "price": 3101,
+      "station": "X Gateway",
+      "demand": 41608,
+      "marketId": 4394287619,
+      "marketUpdated": "2026-11-30T20:30:08Z"
     },
     "Animal Monitors": {
       "price": 777,
-      "station": "King's Mountain View",
-      "demand": 645490,
-      "marketId": 4374964995,
-      "marketUpdated": "2026-11-30T00:12:19Z"
+      "station": "Xie Cultivations",
+      "demand": 4788,
+      "marketId": 4376365059,
+      "marketUpdated": "2026-10-25T06:46:19Z"
     },
     "Aquaponic Systems": {
       "price": 2244,
-      "station": "King's Mountain View",
-      "demand": 644158,
-      "marketId": 4374964995,
-      "marketUpdated": "2026-11-30T00:12:19Z"
+      "station": "Hara Astrophysics Expedition",
+      "demand": 3602,
+      "marketId": 4376370179,
+      "marketUpdated": "2026-10-30T19:59:19Z"
     },
     "Articulation Motors": {
       "price": 7465,
@@ -81,11 +81,11 @@
       "marketUpdated": "2026-10-28T20:16:17Z"
     },
     "Battle Weapons": {
-      "price": 7446,
+      "price": 7445,
       "station": "King's Mountain View",
-      "demand": 2738491,
+      "demand": 1183050,
       "marketId": 4374964995,
-      "marketUpdated": "2026-11-30T00:12:19Z"
+      "marketUpdated": "2026-12-05T06:27:19Z"
     },
     "Beer": {
       "price": 652,
@@ -110,17 +110,17 @@
     },
     "Bioreducing Lichen": {
       "price": 1488,
-      "station": "King's Mountain View",
-      "demand": 264303,
-      "marketId": 4374964995,
-      "marketUpdated": "2026-11-30T00:12:19Z"
+      "station": "Boltzmann Vision",
+      "demand": 20133,
+      "marketId": 4392466179,
+      "marketUpdated": "2026-11-02T23:11:24Z"
     },
     "Bismuth": {
       "price": 2966,
-      "station": "King's Mountain View",
-      "demand": 206698,
-      "marketId": 4374964995,
-      "marketUpdated": "2026-11-30T00:12:19Z"
+      "station": "X Gateway",
+      "demand": 376075,
+      "marketId": 4394287619,
+      "marketUpdated": "2026-11-30T20:30:08Z"
     },
     "Bootleg Liquor": {
       "price": 625,
@@ -138,10 +138,10 @@
     },
     "CMM Composite": {
       "price": 6589,
-      "station": "King's Mountain View",
-      "demand": 96258,
-      "marketId": 4374964995,
-      "marketUpdated": "2026-11-30T00:12:19Z"
+      "station": "Rival Monkeys Foundry",
+      "demand": 65105,
+      "marketId": 4388359171,
+      "marketUpdated": "2026-12-03T03:34:41Z"
     },
     "Ceramic Composites": {
       "price": 1753,
@@ -172,11 +172,11 @@
       "marketUpdated": "2026-11-30T20:30:08Z"
     },
     "Combat Stabilisers": {
-      "price": 3462,
+      "price": 3456,
       "station": "King's Mountain View",
-      "demand": 1573036,
+      "demand": 678966,
       "marketId": 4374964995,
-      "marketUpdated": "2026-11-30T00:12:19Z"
+      "marketUpdated": "2026-12-05T06:27:19Z"
     },
     "Computer Components": {
       "price": 1037,
@@ -193,25 +193,25 @@
       "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Consumer Technology": {
-      "price": 7446,
+      "price": 7445,
       "station": "King's Mountain View",
-      "demand": 5910360,
+      "demand": 2590882,
       "marketId": 4374964995,
-      "marketUpdated": "2026-11-30T00:12:19Z"
+      "marketUpdated": "2026-12-05T06:27:19Z"
     },
     "Copper": {
       "price": 1025,
-      "station": "King's Mountain View",
-      "demand": 50093,
-      "marketId": 4374964995,
-      "marketUpdated": "2026-11-30T00:12:19Z"
+      "station": "Hara Astrophysics Expedition",
+      "demand": 1969,
+      "marketId": 4376370179,
+      "marketUpdated": "2026-10-30T19:59:19Z"
     },
     "Crop Harvesters": {
       "price": 2783,
-      "station": "King's Mountain View",
-      "demand": 501064,
-      "marketId": 4374964995,
-      "marketUpdated": "2026-11-30T00:12:19Z"
+      "station": "X Gateway",
+      "demand": 154571,
+      "marketId": 4394287619,
+      "marketUpdated": "2026-11-30T20:30:08Z"
     },
     "Cryolite": {
       "price": 28340,
@@ -237,9 +237,9 @@
     "Domestic Appliances": {
       "price": 1028,
       "station": "King's Mountain View",
-      "demand": 16058957,
+      "demand": 6982737,
       "marketId": 4374964995,
-      "marketUpdated": "2026-11-30T00:12:19Z"
+      "marketUpdated": "2026-12-05T06:27:19Z"
     },
     "Emergency Power Cells": {
       "price": 2783,
@@ -264,10 +264,10 @@
     },
     "Explosives": {
       "price": 1157,
-      "station": "King's Mountain View",
-      "demand": 175607,
-      "marketId": 4374964995,
-      "marketUpdated": "2026-11-30T00:12:19Z"
+      "station": "Boltzmann Vision",
+      "demand": 51572,
+      "marketId": 4392466179,
+      "marketUpdated": "2026-11-02T23:11:24Z"
     },
     "Fish": {
       "price": 899,
@@ -285,10 +285,10 @@
     },
     "Gallium": {
       "price": 26615,
-      "station": "King's Mountain View",
-      "demand": 46329,
-      "marketId": 4374964995,
-      "marketUpdated": "2026-11-30T00:12:19Z"
+      "station": "X Gateway",
+      "demand": 86199,
+      "marketId": 4394287619,
+      "marketUpdated": "2026-11-30T20:30:08Z"
     },
     "Goslarite": {
       "price": 14873,
@@ -313,17 +313,17 @@
     },
     "H.E. Suits": {
       "price": 748,
-      "station": "King's Mountain View",
-      "demand": 737127,
-      "marketId": 4374964995,
-      "marketUpdated": "2026-11-30T00:12:19Z"
+      "station": "Boltzmann Vision",
+      "demand": 274819,
+      "marketId": 4392466179,
+      "marketUpdated": "2026-11-02T23:11:24Z"
     },
     "HN Shock Mount": {
       "price": 2379,
-      "station": "King's Mountain View",
-      "demand": 83083,
-      "marketId": 4374964995,
-      "marketUpdated": "2026-11-30T00:12:19Z"
+      "station": "X Gateway",
+      "demand": 41290,
+      "marketId": 4394287619,
+      "marketUpdated": "2026-11-30T20:30:08Z"
     },
     "Hardware Diagnostic Sensor": {
       "price": 7465,
@@ -362,10 +362,10 @@
     },
     "Indium": {
       "price": 24935,
-      "station": "King's Mountain View",
-      "demand": 87838,
-      "marketId": 4374964995,
-      "marketUpdated": "2026-11-30T00:12:19Z"
+      "station": "X Gateway",
+      "demand": 161449,
+      "marketId": 4394287619,
+      "marketUpdated": "2026-11-30T20:30:08Z"
     },
     "Insulating Membrane": {
       "price": 11549,
@@ -390,10 +390,10 @@
     },
     "Land Enrichment Systems": {
       "price": 5500,
-      "station": "King's Mountain View",
-      "demand": 313984,
-      "marketId": 4374964995,
-      "marketUpdated": "2026-11-30T00:12:19Z"
+      "station": "Xie Cultivations",
+      "demand": 2265,
+      "marketId": 4376365059,
+      "marketUpdated": "2026-10-25T06:46:19Z"
     },
     "Lanthanum": {
       "price": 9564,
@@ -411,10 +411,10 @@
     },
     "Liquid oxygen": {
       "price": 2132,
-      "station": "King's Mountain View",
-      "demand": 18798,
-      "marketId": 4374964995,
-      "marketUpdated": "2026-11-30T00:12:19Z"
+      "station": "X Gateway",
+      "demand": 39404,
+      "marketId": 4394287619,
+      "marketUpdated": "2026-11-30T20:30:08Z"
     },
     "Liquor": {
       "price": 1145,
@@ -459,11 +459,11 @@
       "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Medical Diagnostic Equipment": {
-      "price": 3462,
-      "station": "King's Mountain View",
-      "demand": 70560,
-      "marketId": 4374964995,
-      "marketUpdated": "2026-11-30T00:12:19Z"
+      "price": 3396,
+      "station": "Rival Monkeys Foundry",
+      "demand": 5715,
+      "marketId": 4388359171,
+      "marketUpdated": "2026-12-03T03:34:41Z"
     },
     "Meta-Alloys": {
       "price": 213992,
@@ -487,11 +487,11 @@
       "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Micro Controllers": {
-      "price": 6202,
-      "station": "King's Mountain View",
-      "demand": 17314,
-      "marketId": 4374964995,
-      "marketUpdated": "2026-11-30T00:12:19Z"
+      "price": 6164,
+      "station": "Rival Monkeys Foundry",
+      "demand": 14758,
+      "marketId": 4388359171,
+      "marketUpdated": "2026-12-03T03:34:41Z"
     },
     "Micro-weave Cooling Hoses": {
       "price": 1787,
@@ -544,10 +544,10 @@
     },
     "Monazite": {
       "price": 393863,
-      "station": "King's Mountain View",
-      "demand": 5402,
-      "marketId": 4374964995,
-      "marketUpdated": "2026-11-30T00:12:19Z"
+      "station": "X Gateway",
+      "demand": 1479,
+      "marketId": 4394287619,
+      "marketUpdated": "2026-11-30T20:30:08Z"
     },
     "Musgravite": {
       "price": 382613,
@@ -606,11 +606,11 @@
       "marketUpdated": "2026-10-28T20:16:17Z"
     },
     "Performance Enhancers": {
-      "price": 7446,
+      "price": 7445,
       "station": "King's Mountain View",
-      "demand": 3647234,
+      "demand": 1586771,
       "marketId": 4374964995,
-      "marketUpdated": "2026-11-30T00:12:19Z"
+      "marketUpdated": "2026-12-05T06:27:19Z"
     },
     "Periclase Dunite": {
       "price": 268797,
@@ -655,11 +655,11 @@
       "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Progenitor Cells": {
-      "price": 7446,
+      "price": 7444,
       "station": "King's Mountain View",
-      "demand": 3034827,
+      "demand": 1330933,
       "marketId": 4374964995,
-      "marketUpdated": "2026-11-30T00:12:19Z"
+      "marketUpdated": "2026-12-05T06:27:19Z"
     },
     "Pyrophyllite": {
       "price": 27384,
@@ -691,10 +691,10 @@
     },
     "Robotics": {
       "price": 2498,
-      "station": "King's Mountain View",
-      "demand": 30003,
-      "marketId": 4374964995,
-      "marketUpdated": "2026-11-30T00:12:19Z"
+      "station": "Boltzmann Vision",
+      "demand": 120495,
+      "marketId": 4392466179,
+      "marketUpdated": "2026-11-02T23:11:24Z"
     },
     "Ruby": {
       "price": 149248,
@@ -732,11 +732,11 @@
       "marketUpdated": "2026-10-28T20:16:17Z"
     },
     "Steel": {
-      "price": 4926,
-      "station": "King's Mountain View",
-      "demand": 29572,
-      "marketId": 4374964995,
-      "marketUpdated": "2026-11-30T00:12:19Z"
+      "price": 4836,
+      "station": "Saturn Ascending",
+      "demand": 136242,
+      "marketId": 4374632451,
+      "marketUpdated": "2026-12-03T04:13:29Z"
     },
     "Superconductors": {
       "price": 7540,
@@ -753,18 +753,18 @@
       "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Synthetic Meat": {
-      "price": 724,
+      "price": 719,
       "station": "King's Mountain View",
-      "demand": 2470465,
+      "demand": 1104732,
       "marketId": 4374964995,
-      "marketUpdated": "2026-11-30T00:12:19Z"
+      "marketUpdated": "2026-12-05T06:27:19Z"
     },
     "Synthetic Reagents": {
       "price": 7446,
-      "station": "King's Mountain View",
-      "demand": 17294,
-      "marketId": 4374964995,
-      "marketUpdated": "2026-11-30T00:12:19Z"
+      "station": "Rival Monkeys Foundry",
+      "demand": 2606,
+      "marketId": 4388359171,
+      "marketUpdated": "2026-12-03T03:34:41Z"
     },
     "Taaffeite": {
       "price": 61520,
@@ -796,10 +796,10 @@
     },
     "Thallium": {
       "price": 4390,
-      "station": "King's Mountain View",
-      "demand": 288432,
-      "marketId": 4374964995,
-      "marketUpdated": "2026-11-30T00:12:19Z"
+      "station": "X Gateway",
+      "demand": 524785,
+      "marketId": 4394287619,
+      "marketUpdated": "2026-11-30T20:30:08Z"
     },
     "Thorium": {
       "price": 12303,
@@ -816,11 +816,11 @@
       "marketUpdated": "2026-10-28T20:16:17Z"
     },
     "Titanium": {
-      "price": 5226,
-      "station": "King's Mountain View",
-      "demand": 28064,
-      "marketId": 4374964995,
-      "marketUpdated": "2026-11-30T00:12:19Z"
+      "price": 5132,
+      "station": "Saturn Ascending",
+      "demand": 129172,
+      "marketId": 4374632451,
+      "marketUpdated": "2026-12-03T04:13:29Z"
     },
     "Tobacco": {
       "price": 5516,
@@ -830,11 +830,11 @@
       "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Tritium": {
-      "price": 57488,
-      "station": "King's Mountain View",
-      "demand": 12076,
-      "marketId": 4374964995,
-      "marketUpdated": "2026-11-30T00:12:19Z"
+      "price": 57456,
+      "station": "X Gateway",
+      "demand": 19933,
+      "marketId": 4394287619,
+      "marketUpdated": "2026-11-30T20:30:08Z"
     },
     "Unoccupied Escape Pod": {
       "price": 4103,
@@ -879,39 +879,46 @@
       "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Advanced Catalysers": {
-      "price": 3462,
-      "station": "King's Mountain View",
-      "demand": 58363,
-      "marketId": 4374964995,
-      "marketUpdated": "2026-11-30T00:12:19Z"
+      "price": 3459,
+      "station": "Rival Monkeys Foundry",
+      "demand": 663333,
+      "marketId": 4388359171,
+      "marketUpdated": "2026-12-03T03:34:41Z"
     },
     "Atmospheric Processors": {
       "price": 890,
       "station": "King's Mountain View",
-      "demand": 10529062,
+      "demand": 4551822,
       "marketId": 4374964995,
-      "marketUpdated": "2026-11-30T00:12:19Z"
+      "marketUpdated": "2026-12-05T06:27:19Z"
     },
     "Basic Medicines": {
-      "price": 793,
+      "price": 783,
       "station": "King's Mountain View",
-      "demand": 2367886,
+      "demand": 1023089,
       "marketId": 4374964995,
-      "marketUpdated": "2026-11-30T00:12:19Z"
+      "marketUpdated": "2026-12-05T06:27:19Z"
     },
     "Bauxite": {
-      "price": 4463,
-      "station": "King's Mountain View",
-      "demand": 32663,
-      "marketId": 4374964995,
-      "marketUpdated": "2026-11-30T00:12:19Z"
+      "price": 4259,
+      "station": "Boltzmann Vision",
+      "demand": 15030,
+      "marketId": 4392466179,
+      "marketUpdated": "2026-11-02T23:11:24Z"
     },
     "Bertrandite": {
       "price": 21277,
       "station": "Eon Blue Apocalypse",
-      "demand": 3602552,
+      "demand": 3617325,
       "marketId": 4386105091,
-      "marketUpdated": "2026-12-04T11:15:38Z"
+      "marketUpdated": "2026-12-05T07:39:14Z"
+    },
+    "Black Box": {
+      "price": 31039,
+      "station": "King's Mountain View",
+      "demand": 6973,
+      "marketId": 4374964995,
+      "marketUpdated": "2026-12-05T06:27:19Z"
     },
     "Cobalt": {
       "price": 14697,
@@ -921,25 +928,32 @@
       "marketUpdated": "2026-10-30T19:59:19Z"
     },
     "Coltan": {
-      "price": 7420,
+      "price": 7395,
+      "station": "Eon Blue Apocalypse",
+      "demand": 2870202,
+      "marketId": 4386105091,
+      "marketUpdated": "2026-12-05T07:39:14Z"
+    },
+    "Damaged Escape Pod": {
+      "price": 16903,
       "station": "King's Mountain View",
-      "demand": 29704,
+      "demand": 3679,
       "marketId": 4374964995,
-      "marketUpdated": "2026-11-30T00:12:19Z"
+      "marketUpdated": "2026-12-05T06:27:19Z"
     },
     "Food Cartridges": {
-      "price": 617,
+      "price": 609,
       "station": "King's Mountain View",
-      "demand": 1241469,
+      "demand": 541024,
       "marketId": 4374964995,
-      "marketUpdated": "2026-11-30T00:12:19Z"
+      "marketUpdated": "2026-12-05T06:27:19Z"
     },
     "Gallite": {
-      "price": 13461,
-      "station": "King's Mountain View",
-      "demand": 493535,
-      "marketId": 4374964995,
-      "marketUpdated": "2026-11-30T00:12:19Z"
+      "price": 13440,
+      "station": "Eon Blue Apocalypse",
+      "demand": 5563810,
+      "marketId": 4386105091,
+      "marketUpdated": "2026-12-05T07:39:14Z"
     },
     "Gold": {
       "price": 55993,
@@ -955,33 +969,47 @@
       "marketId": 4401113859,
       "marketUpdated": "2026-11-03T20:51:10Z"
     },
-    "Indite": {
-      "price": 13076,
+    "Hostages": {
+      "price": 34584,
       "station": "King's Mountain View",
-      "demand": 36993,
+      "demand": 3774,
       "marketId": 4374964995,
-      "marketUpdated": "2026-11-30T00:12:19Z"
+      "marketUpdated": "2026-12-05T06:27:19Z"
+    },
+    "Indite": {
+      "price": 13065,
+      "station": "Eon Blue Apocalypse",
+      "demand": 4003339,
+      "marketId": 4386105091,
+      "marketUpdated": "2026-12-05T07:39:14Z"
     },
     "Lepidolite": {
-      "price": 5319,
-      "station": "King's Mountain View",
-      "demand": 73956,
-      "marketId": 4374964995,
-      "marketUpdated": "2026-11-30T00:12:19Z"
+      "price": 4720,
+      "station": "Clarke Complex",
+      "demand": 27846,
+      "marketId": 4401113859,
+      "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Marine Equipment": {
       "price": 4885,
-      "station": "King's Mountain View",
-      "demand": 61082,
-      "marketId": 4374964995,
-      "marketUpdated": "2026-11-30T00:12:19Z"
+      "station": "X Gateway",
+      "demand": 19663,
+      "marketId": 4394287619,
+      "marketUpdated": "2026-11-30T20:30:08Z"
     },
     "Non-Lethal Weapons": {
-      "price": 2379,
+      "price": 2363,
       "station": "King's Mountain View",
-      "demand": 277037,
+      "demand": 120369,
       "marketId": 4374964995,
-      "marketUpdated": "2026-11-30T00:12:19Z"
+      "marketUpdated": "2026-12-05T06:27:19Z"
+    },
+    "Occupied Escape Pod": {
+      "price": 30333,
+      "station": "King's Mountain View",
+      "demand": 6973,
+      "marketId": 4374964995,
+      "marketUpdated": "2026-12-05T06:27:19Z"
     },
     "Palladium": {
       "price": 59113,
@@ -990,12 +1018,19 @@
       "marketId": 4401113859,
       "marketUpdated": "2026-11-03T20:51:10Z"
     },
-    "Personal Weapons": {
-      "price": 4885,
+    "Personal Effects": {
+      "price": 9542,
       "station": "King's Mountain View",
-      "demand": 1135674,
+      "demand": 6973,
       "marketId": 4374964995,
-      "marketUpdated": "2026-11-30T00:12:19Z"
+      "marketUpdated": "2026-12-05T06:27:19Z"
+    },
+    "Personal Weapons": {
+      "price": 4884,
+      "station": "King's Mountain View",
+      "demand": 495034,
+      "marketId": 4374964995,
+      "marketUpdated": "2026-12-05T06:27:19Z"
     },
     "Power Generators": {
       "price": 3067,
@@ -1005,18 +1040,18 @@
       "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Reactive Armour": {
-      "price": 2639,
+      "price": 2604,
       "station": "King's Mountain View",
-      "demand": 755040,
+      "demand": 323995,
       "marketId": 4374964995,
-      "marketUpdated": "2026-11-30T00:12:19Z"
+      "marketUpdated": "2026-12-05T06:27:19Z"
     },
     "Resonating Separators": {
-      "price": 6589,
-      "station": "King's Mountain View",
-      "demand": 33206,
-      "marketId": 4374964995,
-      "marketUpdated": "2026-11-30T00:12:19Z"
+      "price": 6571,
+      "station": "Gao Base",
+      "demand": 1729860,
+      "marketId": 4375494403,
+      "marketUpdated": "2026-12-03T20:32:44Z"
     },
     "Rutile": {
       "price": 9396,
@@ -1033,11 +1068,18 @@
       "marketUpdated": "2026-11-03T20:51:10Z"
     },
     "Uraninite": {
-      "price": 3831,
+      "price": 3819,
+      "station": "Eon Blue Apocalypse",
+      "demand": 8212137,
+      "marketId": 4386105091,
+      "marketUpdated": "2026-12-05T07:39:14Z"
+    },
+    "Wreckage Components": {
+      "price": 8965,
       "station": "King's Mountain View",
-      "demand": 42546,
+      "demand": 3442,
       "marketId": 4374964995,
-      "marketUpdated": "2026-11-30T00:12:19Z"
+      "marketUpdated": "2026-12-05T06:27:19Z"
     },
     "Animal Meat": {
       "price": 1860,
@@ -1045,48 +1087,6 @@
       "demand": 175420,
       "marketId": 4394287619,
       "marketUpdated": "2026-11-30T20:30:08Z"
-    },
-    "Black Box": {
-      "price": 31039,
-      "station": "Eon Blue Apocalypse",
-      "demand": 30703,
-      "marketId": 4386105091,
-      "marketUpdated": "2026-12-04T11:15:38Z"
-    },
-    "Damaged Escape Pod": {
-      "price": 16903,
-      "station": "Eon Blue Apocalypse",
-      "demand": 21822,
-      "marketId": 4386105091,
-      "marketUpdated": "2026-12-04T11:15:38Z"
-    },
-    "Hostages": {
-      "price": 34584,
-      "station": "Eon Blue Apocalypse",
-      "demand": 14098,
-      "marketId": 4386105091,
-      "marketUpdated": "2026-12-04T11:15:38Z"
-    },
-    "Occupied Escape Pod": {
-      "price": 30333,
-      "station": "Eon Blue Apocalypse",
-      "demand": 30703,
-      "marketId": 4386105091,
-      "marketUpdated": "2026-12-04T11:15:38Z"
-    },
-    "Personal Effects": {
-      "price": 9542,
-      "station": "Eon Blue Apocalypse",
-      "demand": 30703,
-      "marketId": 4386105091,
-      "marketUpdated": "2026-12-04T11:15:38Z"
-    },
-    "Wreckage Components": {
-      "price": 8965,
-      "station": "Eon Blue Apocalypse",
-      "demand": 30814,
-      "marketId": 4386105091,
-      "marketUpdated": "2026-12-04T11:15:38Z"
     },
     "Scrap": {
       "price": 492,
@@ -1170,17 +1170,17 @@
     "Advanced Medicines": [
       {
         "price": 1697,
-        "station": "King's Mountain View",
-        "demand": 13017773,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
-        "price": 1697,
         "station": "Boltzmann Vision",
         "demand": 24191,
         "marketId": 4392466179,
         "marketUpdated": "2026-11-02T23:11:24Z"
+      },
+      {
+        "price": 1696,
+        "station": "King's Mountain View",
+        "demand": 5704203,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 1684,
@@ -1213,18 +1213,18 @@
     ],
     "Agri-Medicines": [
       {
-        "price": 1553,
-        "station": "King's Mountain View",
-        "demand": 199935,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
         "price": 1525,
         "station": "Saturn Ascending",
         "demand": 47058,
         "marketId": 4374632451,
         "marketUpdated": "2026-12-03T04:13:29Z"
+      },
+      {
+        "price": 1497,
+        "station": "King's Mountain View",
+        "demand": 79952,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 1468,
@@ -1273,9 +1273,9 @@
       {
         "price": 3240,
         "station": "King's Mountain View",
-        "demand": 451610,
+        "demand": 456427,
         "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 3207,
@@ -1296,9 +1296,9 @@
       {
         "price": 209603,
         "station": "Eon Blue Apocalypse",
-        "demand": 25220,
+        "demand": 25323,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 209603,
@@ -1317,9 +1317,9 @@
       {
         "price": 209603,
         "station": "King's Mountain View",
-        "demand": 2857,
+        "demand": 2995,
         "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 209603,
@@ -1375,13 +1375,6 @@
     ],
     "Aluminium": [
       {
-        "price": 3130,
-        "station": "King's Mountain View",
-        "demand": 38760,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
         "price": 3101,
         "station": "X Gateway",
         "demand": 41608,
@@ -1410,6 +1403,13 @@
         "marketUpdated": "2026-11-02T23:11:24Z"
       },
       {
+        "price": 2960,
+        "station": "King's Mountain View",
+        "demand": 16073,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
+      },
+      {
         "price": 2930,
         "station": "Clarke Complex",
         "demand": 2955,
@@ -1425,13 +1425,6 @@
       }
     ],
     "Animal Monitors": [
-      {
-        "price": 777,
-        "station": "King's Mountain View",
-        "demand": 645490,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
       {
         "price": 777,
         "station": "Xie Cultivations",
@@ -1461,6 +1454,13 @@
         "marketUpdated": "2026-12-03T04:13:29Z"
       },
       {
+        "price": 700,
+        "station": "King's Mountain View",
+        "demand": 247244,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
+      },
+      {
         "price": 695,
         "station": "Boltzmann Vision",
         "demand": 62532,
@@ -1483,13 +1483,6 @@
       }
     ],
     "Aquaponic Systems": [
-      {
-        "price": 2244,
-        "station": "King's Mountain View",
-        "demand": 644158,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
       {
         "price": 2244,
         "station": "Hara Astrophysics Expedition",
@@ -1526,6 +1519,13 @@
         "marketUpdated": "2026-10-15T06:17:37Z"
       },
       {
+        "price": 737,
+        "station": "King's Mountain View",
+        "demand": 274118,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
+      },
+      {
         "price": 679,
         "station": "Saturn Ascending",
         "demand": 161341,
@@ -1558,9 +1558,9 @@
       {
         "price": 7446,
         "station": "Eon Blue Apocalypse",
-        "demand": 63764,
+        "demand": 64026,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 7446,
@@ -1568,13 +1568,6 @@
         "demand": 32476,
         "marketId": 4376376323,
         "marketUpdated": "2026-11-30T09:15:22Z"
-      },
-      {
-        "price": 7446,
-        "station": "King's Mountain View",
-        "demand": 17563,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
       },
       {
         "price": 7446,
@@ -1589,6 +1582,13 @@
         "demand": 11984,
         "marketId": 4394287619,
         "marketUpdated": "2026-11-30T20:30:08Z"
+      },
+      {
+        "price": 7446,
+        "station": "King's Mountain View",
+        "demand": 7596,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 7446,
@@ -1680,13 +1680,6 @@
       },
       {
         "price": 107105,
-        "station": "King's Mountain View",
-        "demand": 1347,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
-        "price": 107105,
         "station": "Boltzmann Vision",
         "demand": 834,
         "marketId": 4392466179,
@@ -1695,9 +1688,9 @@
       {
         "price": 66941,
         "station": "Eon Blue Apocalypse",
-        "demand": 384438,
+        "demand": 386015,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 66941,
@@ -1736,6 +1729,13 @@
       },
       {
         "price": 66941,
+        "station": "King's Mountain View",
+        "demand": 1812,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
+      },
+      {
+        "price": 66941,
         "station": "Newton Landing",
         "demand": 1118,
         "marketId": 4398746627,
@@ -1744,11 +1744,11 @@
     ],
     "Battle Weapons": [
       {
-        "price": 7446,
+        "price": 7445,
         "station": "King's Mountain View",
-        "demand": 2738491,
+        "demand": 1183050,
         "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 7400,
@@ -1811,9 +1811,9 @@
       {
         "price": 606,
         "station": "Eon Blue Apocalypse",
-        "demand": 1537564,
+        "demand": 1544110,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 572,
@@ -1855,9 +1855,9 @@
       {
         "price": 144176,
         "station": "Eon Blue Apocalypse",
-        "demand": 25220,
+        "demand": 25323,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 144176,
@@ -1876,9 +1876,9 @@
       {
         "price": 144176,
         "station": "King's Mountain View",
-        "demand": 2857,
+        "demand": 2995,
         "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 144176,
@@ -1919,13 +1919,6 @@
       },
       {
         "price": 42130,
-        "station": "King's Mountain View",
-        "demand": 43627,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
-        "price": 42130,
         "station": "Boltzmann Vision",
         "demand": 16124,
         "marketId": 4392466179,
@@ -1946,6 +1939,13 @@
         "marketUpdated": "2026-12-03T04:45:37Z"
       },
       {
+        "price": 42076,
+        "station": "King's Mountain View",
+        "demand": 18632,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
+      },
+      {
         "price": 42051,
         "station": "Extra Pens And Clean Sheets",
         "demand": 412976,
@@ -1961,13 +1961,6 @@
       }
     ],
     "Bioreducing Lichen": [
-      {
-        "price": 1488,
-        "station": "King's Mountain View",
-        "demand": 264303,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
       {
         "price": 1488,
         "station": "Boltzmann Vision",
@@ -1997,6 +1990,13 @@
         "marketUpdated": "2026-12-03T20:32:44Z"
       },
       {
+        "price": 1403,
+        "station": "King's Mountain View",
+        "demand": 100735,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
+      },
+      {
         "price": 1160,
         "station": "Rivers Hub",
         "demand": 7730,
@@ -2011,13 +2011,6 @@
         "demand": 376075,
         "marketId": 4394287619,
         "marketUpdated": "2026-11-30T20:30:08Z"
-      },
-      {
-        "price": 2966,
-        "station": "King's Mountain View",
-        "demand": 206698,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
       },
       {
         "price": 2966,
@@ -2036,9 +2029,16 @@
       {
         "price": 2935,
         "station": "Eon Blue Apocalypse",
-        "demand": 1195038,
+        "demand": 1199943,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
+      },
+      {
+        "price": 2927,
+        "station": "King's Mountain View",
+        "demand": 87818,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 2920,
@@ -2094,16 +2094,16 @@
       {
         "price": 625,
         "station": "King's Mountain View",
-        "demand": 64247,
+        "demand": 31257,
         "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 625,
         "station": "Eon Blue Apocalypse",
-        "demand": 9420,
+        "demand": 9461,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 625,
@@ -2166,9 +2166,9 @@
       {
         "price": 29983,
         "station": "Eon Blue Apocalypse",
-        "demand": 791198,
+        "demand": 794442,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 29983,
@@ -2194,9 +2194,9 @@
       {
         "price": 29983,
         "station": "King's Mountain View",
-        "demand": 81734,
+        "demand": 35346,
         "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 29983,
@@ -2237,13 +2237,6 @@
     "CMM Composite": [
       {
         "price": 6589,
-        "station": "King's Mountain View",
-        "demand": 96258,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
-        "price": 6589,
         "station": "X Gateway",
         "demand": 79010,
         "marketId": 4394287619,
@@ -2259,9 +2252,16 @@
       {
         "price": 6588,
         "station": "Eon Blue Apocalypse",
-        "demand": 449146,
+        "demand": 450989,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
+      },
+      {
+        "price": 6584,
+        "station": "King's Mountain View",
+        "demand": 41900,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 6583,
@@ -2330,13 +2330,6 @@
       },
       {
         "price": 1733,
-        "station": "King's Mountain View",
-        "demand": 339679,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
-        "price": 1733,
         "station": "X Gateway",
         "demand": 327887,
         "marketId": 4394287619,
@@ -2366,9 +2359,9 @@
       {
         "price": 661,
         "station": "Eon Blue Apocalypse",
-        "demand": 752837,
+        "demand": 755927,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 661,
@@ -2376,6 +2369,13 @@
         "demand": 677763,
         "marketId": 4374632451,
         "marketUpdated": "2026-12-03T04:13:29Z"
+      },
+      {
+        "price": 658,
+        "station": "King's Mountain View",
+        "demand": 79856,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 652,
@@ -2395,17 +2395,17 @@
     "Chemical Waste": [
       {
         "price": 610,
-        "station": "King's Mountain View",
-        "demand": 825775,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
+        "station": "Eon Blue Apocalypse",
+        "demand": 516842,
+        "marketId": 4386105091,
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 610,
-        "station": "Eon Blue Apocalypse",
-        "demand": 514650,
-        "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "station": "King's Mountain View",
+        "demand": 476142,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 610,
@@ -2488,13 +2488,6 @@
       },
       {
         "price": 793,
-        "station": "King's Mountain View",
-        "demand": 53785516,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
-        "price": 793,
         "station": "X Gateway",
         "demand": 658080,
         "marketId": 4394287619,
@@ -2516,6 +2509,13 @@
       },
       {
         "price": 792,
+        "station": "King's Mountain View",
+        "demand": 23387149,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
+      },
+      {
+        "price": 792,
         "station": "Rivers Hub",
         "demand": 102484,
         "marketId": 4391607555,
@@ -2531,9 +2531,9 @@
       {
         "price": 783,
         "station": "Eon Blue Apocalypse",
-        "demand": 2019278,
+        "demand": 2027879,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 777,
@@ -2596,9 +2596,9 @@
       {
         "price": 1484,
         "station": "Eon Blue Apocalypse",
-        "demand": 106365,
+        "demand": 106819,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 1457,
@@ -2610,11 +2610,11 @@
     ],
     "Combat Stabilisers": [
       {
-        "price": 3462,
+        "price": 3456,
         "station": "King's Mountain View",
-        "demand": 1573036,
+        "demand": 678966,
         "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 3218,
@@ -2635,9 +2635,9 @@
       {
         "price": 1028,
         "station": "King's Mountain View",
-        "demand": 19096076,
+        "demand": 8257983,
         "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 1028,
@@ -2649,9 +2649,9 @@
       {
         "price": 1027,
         "station": "Eon Blue Apocalypse",
-        "demand": 1791143,
+        "demand": 1798770,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 1027,
@@ -2706,13 +2706,6 @@
       },
       {
         "price": 1084,
-        "station": "King's Mountain View",
-        "demand": 1472700,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
-        "price": 1084,
         "station": "X Gateway",
         "demand": 1371534,
         "marketId": 4394287619,
@@ -2731,6 +2724,13 @@
         "demand": 89862,
         "marketId": 4398746627,
         "marketUpdated": "2026-12-03T04:45:37Z"
+      },
+      {
+        "price": 960,
+        "station": "King's Mountain View",
+        "demand": 290815,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 953,
@@ -2756,11 +2756,11 @@
     ],
     "Consumer Technology": [
       {
-        "price": 7446,
+        "price": 7445,
         "station": "King's Mountain View",
-        "demand": 5910360,
+        "demand": 2590882,
         "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 7285,
@@ -2799,13 +2799,6 @@
       }
     ],
     "Copper": [
-      {
-        "price": 1025,
-        "station": "King's Mountain View",
-        "demand": 50093,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
       {
         "price": 1025,
         "station": "Hara Astrophysics Expedition",
@@ -2847,16 +2840,16 @@
         "demand": 25088,
         "marketId": 4401113859,
         "marketUpdated": "2026-11-03T20:51:10Z"
+      },
+      {
+        "price": 822,
+        "station": "King's Mountain View",
+        "demand": 23925,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       }
     ],
     "Crop Harvesters": [
-      {
-        "price": 2783,
-        "station": "King's Mountain View",
-        "demand": 501064,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
       {
         "price": 2783,
         "station": "X Gateway",
@@ -2872,6 +2865,13 @@
         "marketUpdated": "2026-10-25T06:46:19Z"
       },
       {
+        "price": 2781,
+        "station": "King's Mountain View",
+        "demand": 216338,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
+      },
+      {
         "price": 2771,
         "station": "Clarke Complex",
         "demand": 3215,
@@ -2881,9 +2881,9 @@
       {
         "price": 2725,
         "station": "Eon Blue Apocalypse",
-        "demand": 1252603,
+        "demand": 1257741,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 2654,
@@ -2932,9 +2932,9 @@
       {
         "price": 14130,
         "station": "Eon Blue Apocalypse",
-        "demand": 3968951,
+        "demand": 3985228,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 14130,
@@ -2942,13 +2942,6 @@
         "demand": 643157,
         "marketId": 4394287619,
         "marketUpdated": "2026-11-30T20:30:08Z"
-      },
-      {
-        "price": 14130,
-        "station": "King's Mountain View",
-        "demand": 352790,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
       },
       {
         "price": 14130,
@@ -2963,6 +2956,13 @@
         "demand": 192274,
         "marketId": 4374632451,
         "marketUpdated": "2026-12-03T04:13:29Z"
+      },
+      {
+        "price": 14130,
+        "station": "King's Mountain View",
+        "demand": 153272,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 14130,
@@ -3010,13 +3010,6 @@
       },
       {
         "price": 55334,
-        "station": "King's Mountain View",
-        "demand": 1347,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
-        "price": 55334,
         "station": "Boltzmann Vision",
         "demand": 834,
         "marketId": 4392466179,
@@ -3025,9 +3018,9 @@
       {
         "price": 34584,
         "station": "Eon Blue Apocalypse",
-        "demand": 384438,
+        "demand": 386015,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 34584,
@@ -3063,6 +3056,13 @@
         "demand": 5449,
         "marketId": 4374632451,
         "marketUpdated": "2026-12-03T04:13:29Z"
+      },
+      {
+        "price": 34584,
+        "station": "King's Mountain View",
+        "demand": 1812,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 34584,
@@ -3089,13 +3089,6 @@
       },
       {
         "price": 161815,
-        "station": "King's Mountain View",
-        "demand": 1347,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
-        "price": 161815,
         "station": "Boltzmann Vision",
         "demand": 834,
         "marketId": 4392466179,
@@ -3104,9 +3097,9 @@
       {
         "price": 101134,
         "station": "Eon Blue Apocalypse",
-        "demand": 384438,
+        "demand": 386015,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 101134,
@@ -3145,6 +3138,13 @@
       },
       {
         "price": 101134,
+        "station": "King's Mountain View",
+        "demand": 1812,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
+      },
+      {
+        "price": 101134,
         "station": "Newton Landing",
         "demand": 1118,
         "marketId": 4398746627,
@@ -3155,9 +3155,9 @@
       {
         "price": 1028,
         "station": "King's Mountain View",
-        "demand": 16058957,
+        "demand": 6982737,
         "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 1028,
@@ -3176,9 +3176,9 @@
       {
         "price": 1008,
         "station": "Eon Blue Apocalypse",
-        "demand": 602903,
+        "demand": 605470,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 1000,
@@ -3240,17 +3240,17 @@
       },
       {
         "price": 2783,
-        "station": "King's Mountain View",
-        "demand": 28102,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
+        "station": "Eon Blue Apocalypse",
+        "demand": 19021,
+        "marketId": 4386105091,
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 2783,
-        "station": "Eon Blue Apocalypse",
-        "demand": 18944,
-        "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "station": "King's Mountain View",
+        "demand": 12621,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 2783,
@@ -3285,9 +3285,9 @@
       {
         "price": 3099,
         "station": "Eon Blue Apocalypse",
-        "demand": 152052,
+        "demand": 152676,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 3099,
@@ -3295,13 +3295,6 @@
         "demand": 80726,
         "marketId": 4376376323,
         "marketUpdated": "2026-11-30T09:15:22Z"
-      },
-      {
-        "price": 3099,
-        "station": "King's Mountain View",
-        "demand": 62687,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
       },
       {
         "price": 3099,
@@ -3323,6 +3316,13 @@
         "demand": 29788,
         "marketId": 4394287619,
         "marketUpdated": "2026-11-30T20:30:08Z"
+      },
+      {
+        "price": 3099,
+        "station": "King's Mountain View",
+        "demand": 27109,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 3099,
@@ -3371,9 +3371,9 @@
       {
         "price": 2261,
         "station": "Eon Blue Apocalypse",
-        "demand": 191291,
+        "demand": 192075,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 2261,
@@ -3381,13 +3381,6 @@
         "demand": 97427,
         "marketId": 4376376323,
         "marketUpdated": "2026-11-30T09:15:22Z"
-      },
-      {
-        "price": 2261,
-        "station": "King's Mountain View",
-        "demand": 52689,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
       },
       {
         "price": 2261,
@@ -3402,6 +3395,13 @@
         "demand": 35949,
         "marketId": 4394287619,
         "marketUpdated": "2026-11-30T20:30:08Z"
+      },
+      {
+        "price": 2261,
+        "station": "King's Mountain View",
+        "demand": 22785,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 2261,
@@ -3456,13 +3456,6 @@
       },
       {
         "price": 1157,
-        "station": "King's Mountain View",
-        "demand": 175607,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
-        "price": 1157,
         "station": "Boltzmann Vision",
         "demand": 51572,
         "marketId": 4392466179,
@@ -3481,6 +3474,13 @@
         "demand": 188733,
         "marketId": 4374632451,
         "marketUpdated": "2026-12-03T04:13:29Z"
+      },
+      {
+        "price": 682,
+        "station": "King's Mountain View",
+        "demand": 28302,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 470,
@@ -3550,9 +3550,9 @@
       {
         "price": 813,
         "station": "Eon Blue Apocalypse",
-        "demand": 1060936,
+        "demand": 1065454,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       }
     ],
     "Fruit and Vegetables": [
@@ -3587,13 +3587,6 @@
         "marketUpdated": "2026-11-30T20:30:08Z"
       },
       {
-        "price": 26615,
-        "station": "King's Mountain View",
-        "demand": 46329,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
         "price": 26600,
         "station": "Saturn Ascending",
         "demand": 74859,
@@ -3606,6 +3599,13 @@
         "demand": 622793,
         "marketId": 4376376323,
         "marketUpdated": "2026-11-30T09:15:22Z"
+      },
+      {
+        "price": 26490,
+        "station": "King's Mountain View",
+        "demand": 19149,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 26323,
@@ -3654,9 +3654,9 @@
       {
         "price": 7407,
         "station": "Eon Blue Apocalypse",
-        "demand": 4303220,
+        "demand": 4320867,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 7407,
@@ -3681,17 +3681,17 @@
       },
       {
         "price": 7407,
-        "station": "King's Mountain View",
-        "demand": 35160,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
-        "price": 7407,
         "station": "Boltzmann Vision",
         "demand": 21762,
         "marketId": 4392466179,
         "marketUpdated": "2026-11-02T23:11:24Z"
+      },
+      {
+        "price": 7407,
+        "station": "King's Mountain View",
+        "demand": 20274,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 7407,
@@ -3784,9 +3784,9 @@
       {
         "price": 189989,
         "station": "Eon Blue Apocalypse",
-        "demand": 25220,
+        "demand": 25323,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 189989,
@@ -3805,9 +3805,9 @@
       {
         "price": 189989,
         "station": "King's Mountain View",
-        "demand": 2857,
+        "demand": 2995,
         "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 189989,
@@ -3832,13 +3832,6 @@
       }
     ],
     "H.E. Suits": [
-      {
-        "price": 748,
-        "station": "King's Mountain View",
-        "demand": 737127,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
       {
         "price": 748,
         "station": "Boltzmann Vision",
@@ -3908,16 +3901,16 @@
         "demand": 6063484,
         "marketId": 4375494403,
         "marketUpdated": "2026-12-03T20:32:44Z"
+      },
+      {
+        "price": 729,
+        "station": "King's Mountain View",
+        "demand": 321792,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       }
     ],
     "HN Shock Mount": [
-      {
-        "price": 2379,
-        "station": "King's Mountain View",
-        "demand": 83083,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
       {
         "price": 2379,
         "station": "X Gateway",
@@ -3926,11 +3919,18 @@
         "marketUpdated": "2026-11-30T20:30:08Z"
       },
       {
+        "price": 2365,
+        "station": "King's Mountain View",
+        "demand": 35522,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
+      },
+      {
         "price": 2306,
         "station": "Eon Blue Apocalypse",
-        "demand": 199241,
+        "demand": 200058,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 2218,
@@ -3972,9 +3972,9 @@
       {
         "price": 7446,
         "station": "Eon Blue Apocalypse",
-        "demand": 90878,
+        "demand": 91250,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 7446,
@@ -3982,13 +3982,6 @@
         "demand": 48248,
         "marketId": 4376376323,
         "marketUpdated": "2026-11-30T09:15:22Z"
-      },
-      {
-        "price": 7446,
-        "station": "King's Mountain View",
-        "demand": 28102,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
       },
       {
         "price": 7446,
@@ -4010,6 +4003,13 @@
         "demand": 17805,
         "marketId": 4394287619,
         "marketUpdated": "2026-11-30T20:30:08Z"
+      },
+      {
+        "price": 7446,
+        "station": "King's Mountain View",
+        "demand": 12153,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 7446,
@@ -4058,9 +4058,9 @@
       {
         "price": 2504,
         "station": "Eon Blue Apocalypse",
-        "demand": 176576,
+        "demand": 177300,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 2504,
@@ -4068,13 +4068,6 @@
         "demand": 89932,
         "marketId": 4376376323,
         "marketUpdated": "2026-11-30T09:15:22Z"
-      },
-      {
-        "price": 2504,
-        "station": "King's Mountain View",
-        "demand": 48636,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
       },
       {
         "price": 2504,
@@ -4089,6 +4082,13 @@
         "demand": 33184,
         "marketId": 4394287619,
         "marketUpdated": "2026-11-30T20:30:08Z"
+      },
+      {
+        "price": 2504,
+        "station": "King's Mountain View",
+        "demand": 21033,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 2504,
@@ -4151,9 +4151,9 @@
       {
         "price": 81295,
         "station": "Eon Blue Apocalypse",
-        "demand": 6540,
+        "demand": 6567,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 81295,
@@ -4188,9 +4188,9 @@
       {
         "price": 76079,
         "station": "Eon Blue Apocalypse",
-        "demand": 6540,
+        "demand": 6567,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 76079,
@@ -4232,9 +4232,9 @@
       {
         "price": 2967,
         "station": "Eon Blue Apocalypse",
-        "demand": 1235839,
+        "demand": 1240906,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 2967,
@@ -4274,9 +4274,9 @@
       {
         "price": 2967,
         "station": "King's Mountain View",
-        "demand": 15960,
+        "demand": 9663,
         "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 2967,
@@ -4309,11 +4309,11 @@
         "marketUpdated": "2026-11-30T20:30:08Z"
       },
       {
-        "price": 24935,
+        "price": 24867,
         "station": "King's Mountain View",
-        "demand": 87838,
+        "demand": 36874,
         "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 24853,
@@ -4375,13 +4375,6 @@
       },
       {
         "price": 11525,
-        "station": "King's Mountain View",
-        "demand": 60564,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
-        "price": 11525,
         "station": "X Gateway",
         "demand": 50027,
         "marketId": 4394287619,
@@ -4393,6 +4386,13 @@
         "demand": 22647,
         "marketId": 4392466179,
         "marketUpdated": "2026-11-02T23:11:24Z"
+      },
+      {
+        "price": 11524,
+        "station": "King's Mountain View",
+        "demand": 26584,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 11521,
@@ -4440,13 +4440,6 @@
       },
       {
         "price": 238931,
-        "station": "King's Mountain View",
-        "demand": 18847,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
-        "price": 238931,
         "station": "Boltzmann Vision",
         "demand": 15554,
         "marketId": 4392466179,
@@ -4455,9 +4448,9 @@
       {
         "price": 149332,
         "station": "Eon Blue Apocalypse",
-        "demand": 426378,
+        "demand": 428126,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 149332,
@@ -4486,6 +4479,13 @@
         "demand": 58571,
         "marketId": 4374632451,
         "marketUpdated": "2026-12-03T04:13:29Z"
+      },
+      {
+        "price": 149332,
+        "station": "King's Mountain View",
+        "demand": 19470,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 149332,
@@ -4526,17 +4526,10 @@
       },
       {
         "price": 41559,
-        "station": "King's Mountain View",
-        "demand": 122432,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
-        "price": 41559,
         "station": "Eon Blue Apocalypse",
-        "demand": 98646,
+        "demand": 99051,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 41559,
@@ -4558,6 +4551,13 @@
         "demand": 58557,
         "marketId": 4391607555,
         "marketUpdated": "2026-10-24T04:48:59Z"
+      },
+      {
+        "price": 41559,
+        "station": "King's Mountain View",
+        "demand": 52946,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 41559,
@@ -4598,13 +4598,6 @@
     "Land Enrichment Systems": [
       {
         "price": 5500,
-        "station": "King's Mountain View",
-        "demand": 313984,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
-        "price": 5500,
         "station": "Xie Cultivations",
         "demand": 2265,
         "marketId": 4376365059,
@@ -4623,6 +4616,13 @@
         "demand": 11394,
         "marketId": 4388359171,
         "marketUpdated": "2026-12-03T03:34:41Z"
+      },
+      {
+        "price": 5368,
+        "station": "King's Mountain View",
+        "demand": 116904,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 5300,
@@ -4657,9 +4657,9 @@
       {
         "price": 9542,
         "station": "Eon Blue Apocalypse",
-        "demand": 1431946,
+        "demand": 1437819,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 9542,
@@ -4671,9 +4671,9 @@
       {
         "price": 9542,
         "station": "King's Mountain View",
-        "demand": 147931,
+        "demand": 63917,
         "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 9542,
@@ -4764,9 +4764,9 @@
       {
         "price": 576,
         "station": "Eon Blue Apocalypse",
-        "demand": 510414,
+        "demand": 512508,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 563,
@@ -4783,13 +4783,6 @@
         "demand": 39404,
         "marketId": 4394287619,
         "marketUpdated": "2026-11-30T20:30:08Z"
-      },
-      {
-        "price": 2132,
-        "station": "King's Mountain View",
-        "demand": 18798,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
       },
       {
         "price": 2132,
@@ -4825,6 +4818,13 @@
         "demand": 1755141,
         "marketId": 4376376323,
         "marketUpdated": "2026-11-30T09:15:22Z"
+      },
+      {
+        "price": 2023,
+        "station": "King's Mountain View",
+        "demand": 10869,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 1954,
@@ -4866,9 +4866,9 @@
       {
         "price": 1134,
         "station": "Eon Blue Apocalypse",
-        "demand": 101132,
+        "demand": 101565,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 1131,
@@ -4916,13 +4916,6 @@
       },
       {
         "price": 2284,
-        "station": "King's Mountain View",
-        "demand": 561838,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
-        "price": 2284,
         "station": "Boltzmann Vision",
         "demand": 287213,
         "marketId": 4392466179,
@@ -4941,6 +4934,13 @@
         "demand": 746084,
         "marketId": 4374632451,
         "marketUpdated": "2026-12-03T04:13:29Z"
+      },
+      {
+        "price": 2232,
+        "station": "King's Mountain View",
+        "demand": 239221,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 2209,
@@ -4968,9 +4968,9 @@
       {
         "price": 5500,
         "station": "Eon Blue Apocalypse",
-        "demand": 2216661,
+        "demand": 2225751,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 5500,
@@ -4995,13 +4995,6 @@
       },
       {
         "price": 5500,
-        "station": "King's Mountain View",
-        "demand": 126351,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
-        "price": 5500,
         "station": "Rival Monkeys Foundry",
         "demand": 103588,
         "marketId": 4388359171,
@@ -5013,6 +5006,13 @@
         "demand": 61163,
         "marketId": 4374632451,
         "marketUpdated": "2026-12-03T04:13:29Z"
+      },
+      {
+        "price": 5500,
+        "station": "King's Mountain View",
+        "demand": 55911,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 5500,
@@ -5053,13 +5053,6 @@
       },
       {
         "price": 156979,
-        "station": "King's Mountain View",
-        "demand": 6480,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
-        "price": 156979,
         "station": "X Gateway",
         "demand": 916,
         "marketId": 4394287619,
@@ -5082,9 +5075,9 @@
       {
         "price": 98112,
         "station": "Eon Blue Apocalypse",
-        "demand": 23727,
+        "demand": 23824,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 98112,
@@ -5092,6 +5085,13 @@
         "demand": 13838,
         "marketId": 4376376323,
         "marketUpdated": "2026-11-30T09:15:22Z"
+      },
+      {
+        "price": 98112,
+        "station": "King's Mountain View",
+        "demand": 6685,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 98112,
@@ -5132,13 +5132,6 @@
       },
       {
         "price": 51819,
-        "station": "King's Mountain View",
-        "demand": 1347,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
-        "price": 51819,
         "station": "Boltzmann Vision",
         "demand": 834,
         "marketId": 4392466179,
@@ -5147,9 +5140,9 @@
       {
         "price": 32387,
         "station": "Eon Blue Apocalypse",
-        "demand": 384438,
+        "demand": 386015,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 32387,
@@ -5188,6 +5181,13 @@
       },
       {
         "price": 32387,
+        "station": "King's Mountain View",
+        "demand": 1812,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
+      },
+      {
+        "price": 32387,
         "station": "Newton Landing",
         "demand": 1118,
         "marketId": 4398746627,
@@ -5205,9 +5205,9 @@
       {
         "price": 1697,
         "station": "Eon Blue Apocalypse",
-        "demand": 264864,
+        "demand": 265950,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 1697,
@@ -5215,13 +5215,6 @@
         "demand": 134898,
         "marketId": 4376376323,
         "marketUpdated": "2026-11-30T09:15:22Z"
-      },
-      {
-        "price": 1697,
-        "station": "King's Mountain View",
-        "demand": 72953,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
       },
       {
         "price": 1697,
@@ -5236,6 +5229,13 @@
         "demand": 49776,
         "marketId": 4394287619,
         "marketUpdated": "2026-11-30T20:30:08Z"
+      },
+      {
+        "price": 1697,
+        "station": "King's Mountain View",
+        "demand": 31548,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 1697,
@@ -5282,13 +5282,6 @@
     ],
     "Medical Diagnostic Equipment": [
       {
-        "price": 3462,
-        "station": "King's Mountain View",
-        "demand": 70560,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
         "price": 3396,
         "station": "Rival Monkeys Foundry",
         "demand": 5715,
@@ -5301,6 +5294,13 @@
         "demand": 63975,
         "marketId": 4374632451,
         "marketUpdated": "2026-12-03T04:13:29Z"
+      },
+      {
+        "price": 3382,
+        "station": "King's Mountain View",
+        "demand": 27693,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 3236,
@@ -5328,9 +5328,9 @@
       {
         "price": 194599,
         "station": "Eon Blue Apocalypse",
-        "demand": 129662,
+        "demand": 130194,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 194599,
@@ -5356,9 +5356,9 @@
       {
         "price": 194599,
         "station": "King's Mountain View",
-        "demand": 15171,
+        "demand": 15308,
         "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 194599,
@@ -5414,9 +5414,9 @@
       {
         "price": 1507,
         "station": "Eon Blue Apocalypse",
-        "demand": 1860182,
+        "demand": 1867810,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 1507,
@@ -5456,9 +5456,9 @@
       {
         "price": 1507,
         "station": "King's Mountain View",
-        "demand": 75942,
+        "demand": 43788,
         "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 1507,
@@ -5507,9 +5507,9 @@
       {
         "price": 2379,
         "station": "Eon Blue Apocalypse",
-        "demand": 2452058,
+        "demand": 2462113,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 2379,
@@ -5535,9 +5535,9 @@
       {
         "price": 2379,
         "station": "King's Mountain View",
-        "demand": 253306,
+        "demand": 109542,
         "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 2379,
@@ -5577,13 +5577,6 @@
     ],
     "Micro Controllers": [
       {
-        "price": 6202,
-        "station": "King's Mountain View",
-        "demand": 17314,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
         "price": 6164,
         "station": "Rival Monkeys Foundry",
         "demand": 14758,
@@ -5603,6 +5596,13 @@
         "demand": 59106,
         "marketId": 4375494403,
         "marketUpdated": "2026-12-03T20:32:44Z"
+      },
+      {
+        "price": 6028,
+        "station": "King's Mountain View",
+        "demand": 6312,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 6000,
@@ -5637,9 +5637,9 @@
       {
         "price": 1776,
         "station": "Eon Blue Apocalypse",
-        "demand": 195507,
+        "demand": 196310,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 1776,
@@ -5665,9 +5665,9 @@
       {
         "price": 1776,
         "station": "King's Mountain View",
-        "demand": 51677,
+        "demand": 24583,
         "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 1776,
@@ -5707,13 +5707,6 @@
         "marketUpdated": "2026-12-03T03:34:41Z"
       },
       {
-        "price": 642,
-        "station": "King's Mountain View",
-        "demand": 46412,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
         "price": 580,
         "station": "Boltzmann Vision",
         "demand": 10081,
@@ -5735,6 +5728,13 @@
         "marketUpdated": "2026-10-24T04:48:59Z"
       },
       {
+        "price": 503,
+        "station": "King's Mountain View",
+        "demand": 17937,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
+      },
+      {
         "price": 468,
         "station": "Saturn Ascending",
         "demand": 26979,
@@ -5752,13 +5752,6 @@
       },
       {
         "price": 1396,
-        "station": "King's Mountain View",
-        "demand": 271669,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
-        "price": 1396,
         "station": "X Gateway",
         "demand": 68483,
         "marketId": 4394287619,
@@ -5770,6 +5763,13 @@
         "demand": 19574,
         "marketId": 4392466179,
         "marketUpdated": "2026-11-02T23:11:24Z"
+      },
+      {
+        "price": 1291,
+        "station": "King's Mountain View",
+        "demand": 50804,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 1159,
@@ -5809,18 +5809,18 @@
         "marketUpdated": "2026-11-30T20:30:08Z"
       },
       {
-        "price": 1097,
+        "price": 1090,
         "station": "King's Mountain View",
-        "demand": 353453,
+        "demand": 151825,
         "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 1065,
         "station": "Eon Blue Apocalypse",
-        "demand": 1172023,
+        "demand": 1176831,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 1065,
@@ -5869,9 +5869,9 @@
       {
         "price": 656,
         "station": "Eon Blue Apocalypse",
-        "demand": 6021344,
+        "demand": 6046041,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 644,
@@ -5906,9 +5906,9 @@
       {
         "price": 2379,
         "station": "Eon Blue Apocalypse",
-        "demand": 186386,
+        "demand": 187150,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 2379,
@@ -5916,13 +5916,6 @@
         "demand": 94929,
         "marketId": 4376376323,
         "marketUpdated": "2026-11-30T09:15:22Z"
-      },
-      {
-        "price": 2379,
-        "station": "King's Mountain View",
-        "demand": 51338,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
       },
       {
         "price": 2379,
@@ -5937,6 +5930,13 @@
         "demand": 35028,
         "marketId": 4394287619,
         "marketUpdated": "2026-11-30T20:30:08Z"
+      },
+      {
+        "price": 2379,
+        "station": "King's Mountain View",
+        "demand": 22201,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 2379,
@@ -6012,17 +6012,10 @@
       },
       {
         "price": 24122,
-        "station": "King's Mountain View",
-        "demand": 250739,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
-        "price": 24122,
         "station": "Eon Blue Apocalypse",
-        "demand": 202028,
+        "demand": 202856,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 24122,
@@ -6044,6 +6037,13 @@
         "demand": 119924,
         "marketId": 4391607555,
         "marketUpdated": "2026-10-24T04:48:59Z"
+      },
+      {
+        "price": 24122,
+        "station": "King's Mountain View",
+        "demand": 108432,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 24122,
@@ -6084,13 +6084,6 @@
     "Monazite": [
       {
         "price": 393863,
-        "station": "King's Mountain View",
-        "demand": 5402,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
-        "price": 393863,
         "station": "X Gateway",
         "demand": 1479,
         "marketId": 4394287619,
@@ -6106,9 +6099,9 @@
       {
         "price": 196932,
         "station": "Eon Blue Apocalypse",
-        "demand": 26024,
+        "demand": 26130,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 196932,
@@ -6123,6 +6116,13 @@
         "demand": 9627,
         "marketId": 4376376323,
         "marketUpdated": "2026-11-30T09:15:22Z"
+      },
+      {
+        "price": 196932,
+        "station": "King's Mountain View",
+        "demand": 5494,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 196932,
@@ -6164,9 +6164,9 @@
       {
         "price": 191307,
         "station": "Eon Blue Apocalypse",
-        "demand": 25220,
+        "demand": 25323,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 191307,
@@ -6185,9 +6185,9 @@
       {
         "price": 191307,
         "station": "King's Mountain View",
-        "demand": 2857,
+        "demand": 2995,
         "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 191307,
@@ -6222,9 +6222,9 @@
       {
         "price": 2261,
         "station": "Eon Blue Apocalypse",
-        "demand": 272628,
+        "demand": 273745,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 2261,
@@ -6232,13 +6232,6 @@
         "demand": 144742,
         "marketId": 4376376323,
         "marketUpdated": "2026-11-30T09:15:22Z"
-      },
-      {
-        "price": 2261,
-        "station": "King's Mountain View",
-        "demand": 84303,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
       },
       {
         "price": 2261,
@@ -6260,6 +6253,13 @@
         "demand": 53413,
         "marketId": 4394287619,
         "marketUpdated": "2026-11-30T20:30:08Z"
+      },
+      {
+        "price": 2261,
+        "station": "King's Mountain View",
+        "demand": 36456,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 2261,
@@ -6343,9 +6343,9 @@
       {
         "price": 774,
         "station": "Eon Blue Apocalypse",
-        "demand": 915294,
+        "demand": 919049,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       }
     ],
     "Neofabric Insulation": [
@@ -6359,9 +6359,9 @@
       {
         "price": 5839,
         "station": "Eon Blue Apocalypse",
-        "demand": 439271,
+        "demand": 441072,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 5839,
@@ -6369,13 +6369,6 @@
         "demand": 226295,
         "marketId": 4376376323,
         "marketUpdated": "2026-11-30T09:15:22Z"
-      },
-      {
-        "price": 5839,
-        "station": "King's Mountain View",
-        "demand": 102947,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
       },
       {
         "price": 5839,
@@ -6390,6 +6383,13 @@
         "demand": 83504,
         "marketId": 4394287619,
         "marketUpdated": "2026-11-30T20:30:08Z"
+      },
+      {
+        "price": 5839,
+        "station": "King's Mountain View",
+        "demand": 44519,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 5839,
@@ -6443,13 +6443,6 @@
         "marketUpdated": "2026-11-03T20:51:10Z"
       },
       {
-        "price": 13946,
-        "station": "King's Mountain View",
-        "demand": 1623,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
         "price": 13934,
         "station": "Saturn Ascending",
         "demand": 2441,
@@ -6457,11 +6450,11 @@
         "marketUpdated": "2026-12-03T04:13:29Z"
       },
       {
-        "price": 13929,
+        "price": 13928,
         "station": "Eon Blue Apocalypse",
-        "demand": 883,
+        "demand": 886,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 13927,
@@ -6469,6 +6462,13 @@
         "demand": 134369,
         "marketId": 4376376323,
         "marketUpdated": "2026-11-30T09:15:22Z"
+      },
+      {
+        "price": 13924,
+        "station": "King's Mountain View",
+        "demand": 682,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       }
     ],
     "Olivine": [
@@ -6488,13 +6488,6 @@
       },
       {
         "price": 42584,
-        "station": "King's Mountain View",
-        "demand": 1347,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
-        "price": 42584,
         "station": "Boltzmann Vision",
         "demand": 834,
         "marketId": 4392466179,
@@ -6503,9 +6496,9 @@
       {
         "price": 26615,
         "station": "Eon Blue Apocalypse",
-        "demand": 384438,
+        "demand": 386015,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 26615,
@@ -6544,6 +6537,13 @@
       },
       {
         "price": 26615,
+        "station": "King's Mountain View",
+        "demand": 1812,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
+      },
+      {
+        "price": 26615,
         "station": "Newton Landing",
         "demand": 1118,
         "marketId": 4398746627,
@@ -6568,9 +6568,9 @@
       {
         "price": 40431,
         "station": "Eon Blue Apocalypse",
-        "demand": 962111,
+        "demand": 966057,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 40431,
@@ -6609,17 +6609,17 @@
       },
       {
         "price": 40431,
-        "station": "King's Mountain View",
-        "demand": 103556,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
-        "price": 40431,
         "station": "Boltzmann Vision",
         "demand": 81357,
         "marketId": 4392466179,
         "marketUpdated": "2026-11-02T23:11:24Z"
+      },
+      {
+        "price": 40431,
+        "station": "King's Mountain View",
+        "demand": 45790,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 40431,
@@ -6654,16 +6654,9 @@
       {
         "price": 49679,
         "station": "Eon Blue Apocalypse",
-        "demand": 23838,
+        "demand": 23936,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
-      },
-      {
-        "price": 49679,
-        "station": "King's Mountain View",
-        "demand": 19078,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 49679,
@@ -6671,6 +6664,13 @@
         "demand": 16884,
         "marketId": 4376376323,
         "marketUpdated": "2026-11-30T09:15:22Z"
+      },
+      {
+        "price": 49679,
+        "station": "King's Mountain View",
+        "demand": 8411,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 49679,
@@ -6710,11 +6710,11 @@
     ],
     "Performance Enhancers": [
       {
-        "price": 7446,
+        "price": 7445,
         "station": "King's Mountain View",
-        "demand": 3647234,
+        "demand": 1586771,
         "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 7428,
@@ -6769,13 +6769,6 @@
       },
       {
         "price": 238931,
-        "station": "King's Mountain View",
-        "demand": 1347,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
-        "price": 238931,
         "station": "Boltzmann Vision",
         "demand": 834,
         "marketId": 4392466179,
@@ -6784,9 +6777,9 @@
       {
         "price": 149332,
         "station": "Eon Blue Apocalypse",
-        "demand": 384438,
+        "demand": 386015,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 149332,
@@ -6822,6 +6815,13 @@
         "demand": 5449,
         "marketId": 4374632451,
         "marketUpdated": "2026-12-03T04:13:29Z"
+      },
+      {
+        "price": 149332,
+        "station": "King's Mountain View",
+        "demand": 1812,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 149332,
@@ -6900,9 +6900,9 @@
       {
         "price": 55291,
         "station": "Eon Blue Apocalypse",
-        "demand": 185682,
+        "demand": 186445,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 55291,
@@ -6920,17 +6920,17 @@
       },
       {
         "price": 55291,
-        "station": "King's Mountain View",
-        "demand": 130944,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
-        "price": 55291,
         "station": "Rivers Hub",
         "demand": 59694,
         "marketId": 4391607555,
         "marketUpdated": "2026-10-24T04:48:59Z"
+      },
+      {
+        "price": 55291,
+        "station": "King's Mountain View",
+        "demand": 56716,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 55291,
@@ -6978,13 +6978,6 @@
       },
       {
         "price": 1087,
-        "station": "King's Mountain View",
-        "demand": 2033017,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
-        "price": 1087,
         "station": "Boltzmann Vision",
         "demand": 1563048,
         "marketId": 4392466179,
@@ -7012,6 +7005,13 @@
         "marketUpdated": "2026-11-30T09:15:22Z"
       },
       {
+        "price": 603,
+        "station": "King's Mountain View",
+        "demand": 403371,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
+      },
+      {
         "price": 304,
         "station": "Rivers Hub",
         "demand": 48698,
@@ -7037,9 +7037,9 @@
       {
         "price": 1776,
         "station": "Eon Blue Apocalypse",
-        "demand": 250149,
+        "demand": 251175,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 1776,
@@ -7047,13 +7047,6 @@
         "demand": 127404,
         "marketId": 4376376323,
         "marketUpdated": "2026-11-30T09:15:22Z"
-      },
-      {
-        "price": 1776,
-        "station": "King's Mountain View",
-        "demand": 68900,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
       },
       {
         "price": 1776,
@@ -7068,6 +7061,13 @@
         "demand": 47011,
         "marketId": 4394287619,
         "marketUpdated": "2026-11-30T20:30:08Z"
+      },
+      {
+        "price": 1776,
+        "station": "King's Mountain View",
+        "demand": 29796,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 1776,
@@ -7123,9 +7123,9 @@
       {
         "price": 8425,
         "station": "Eon Blue Apocalypse",
-        "demand": 832123,
+        "demand": 835535,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 8425,
@@ -7164,17 +7164,17 @@
       },
       {
         "price": 8425,
-        "station": "King's Mountain View",
-        "demand": 85822,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
-        "price": 8425,
         "station": "Boltzmann Vision",
         "demand": 70820,
         "marketId": 4392466179,
         "marketUpdated": "2026-11-02T23:11:24Z"
+      },
+      {
+        "price": 8425,
+        "station": "King's Mountain View",
+        "demand": 37998,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 8425,
@@ -7200,11 +7200,11 @@
     ],
     "Progenitor Cells": [
       {
-        "price": 7446,
+        "price": 7444,
         "station": "King's Mountain View",
-        "demand": 3034827,
+        "demand": 1330933,
         "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 7425,
@@ -7253,9 +7253,9 @@
       {
         "price": 13650,
         "station": "Eon Blue Apocalypse",
-        "demand": 9920855,
+        "demand": 9961539,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 13650,
@@ -7273,17 +7273,17 @@
       },
       {
         "price": 13650,
-        "station": "King's Mountain View",
-        "demand": 673877,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
-        "price": 13650,
         "station": "Saturn Ascending",
         "demand": 329712,
         "marketId": 4374632451,
         "marketUpdated": "2026-12-03T04:13:29Z"
+      },
+      {
+        "price": 13650,
+        "station": "King's Mountain View",
+        "demand": 295764,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 13650,
@@ -7338,13 +7338,6 @@
       },
       {
         "price": 63109,
-        "station": "King's Mountain View",
-        "demand": 1347,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
-        "price": 63109,
         "station": "Boltzmann Vision",
         "demand": 834,
         "marketId": 4392466179,
@@ -7353,9 +7346,9 @@
       {
         "price": 39443,
         "station": "Eon Blue Apocalypse",
-        "demand": 384438,
+        "demand": 386015,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 39443,
@@ -7394,6 +7387,13 @@
       },
       {
         "price": 39443,
+        "station": "King's Mountain View",
+        "demand": 1812,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
+      },
+      {
+        "price": 39443,
         "station": "Newton Landing",
         "demand": 1118,
         "marketId": 4398746627,
@@ -7418,16 +7418,16 @@
       {
         "price": 2151,
         "station": "King's Mountain View",
-        "demand": 34045,
+        "demand": 14723,
         "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 2151,
         "station": "Eon Blue Apocalypse",
-        "demand": 14208,
+        "demand": 14266,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 2151,
@@ -7497,9 +7497,9 @@
       {
         "price": 172464,
         "station": "Eon Blue Apocalypse",
-        "demand": 25474,
+        "demand": 25579,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 172464,
@@ -7525,9 +7525,9 @@
       {
         "price": 172464,
         "station": "King's Mountain View",
-        "demand": 3661,
+        "demand": 3785,
         "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 172464,
@@ -7560,13 +7560,6 @@
         "marketUpdated": "2026-11-02T23:11:24Z"
       },
       {
-        "price": 2498,
-        "station": "King's Mountain View",
-        "demand": 30003,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
         "price": 2334,
         "station": "Rival Monkeys Foundry",
         "demand": 95622,
@@ -7586,6 +7579,13 @@
         "demand": 370618,
         "marketId": 4375494403,
         "marketUpdated": "2026-12-03T20:32:44Z"
+      },
+      {
+        "price": 2201,
+        "station": "King's Mountain View",
+        "demand": 4930,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       }
     ],
     "Ruby": [
@@ -7605,13 +7605,6 @@
       },
       {
         "price": 132665,
-        "station": "King's Mountain View",
-        "demand": 1347,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
-        "price": 132665,
         "station": "Boltzmann Vision",
         "demand": 834,
         "marketId": 4392466179,
@@ -7620,9 +7613,9 @@
       {
         "price": 82916,
         "station": "Eon Blue Apocalypse",
-        "demand": 384438,
+        "demand": 386015,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 82916,
@@ -7661,6 +7654,13 @@
       },
       {
         "price": 82916,
+        "station": "King's Mountain View",
+        "demand": 1812,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
+      },
+      {
+        "price": 82916,
         "station": "Newton Landing",
         "demand": 1118,
         "marketId": 4398746627,
@@ -7684,13 +7684,6 @@
       },
       {
         "price": 35655,
-        "station": "King's Mountain View",
-        "demand": 54617,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
-        "price": 35655,
         "station": "Boltzmann Vision",
         "demand": 45069,
         "marketId": 4392466179,
@@ -7699,9 +7692,9 @@
       {
         "price": 25468,
         "station": "Eon Blue Apocalypse",
-        "demand": 529533,
+        "demand": 531704,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 25468,
@@ -7730,6 +7723,13 @@
         "demand": 72740,
         "marketId": 4374632451,
         "marketUpdated": "2026-12-03T04:13:29Z"
+      },
+      {
+        "price": 25468,
+        "station": "King's Mountain View",
+        "demand": 24182,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 25468,
@@ -7770,13 +7770,6 @@
       },
       {
         "price": 150328,
-        "station": "King's Mountain View",
-        "demand": 1347,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
-        "price": 150328,
         "station": "Boltzmann Vision",
         "demand": 834,
         "marketId": 4392466179,
@@ -7785,9 +7778,9 @@
       {
         "price": 93955,
         "station": "Eon Blue Apocalypse",
-        "demand": 384438,
+        "demand": 386015,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 93955,
@@ -7826,6 +7819,13 @@
       },
       {
         "price": 93955,
+        "station": "King's Mountain View",
+        "demand": 1812,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
+      },
+      {
+        "price": 93955,
         "station": "Newton Landing",
         "demand": 1118,
         "marketId": 4398746627,
@@ -7855,18 +7855,18 @@
         "marketUpdated": "2026-11-30T20:30:08Z"
       },
       {
-        "price": 1584,
-        "station": "King's Mountain View",
-        "demand": 205978,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
         "price": 1424,
         "station": "Extra Pens And Clean Sheets",
         "demand": 4393132,
         "marketId": 4376376323,
         "marketUpdated": "2026-11-30T09:15:22Z"
+      },
+      {
+        "price": 1406,
+        "station": "King's Mountain View",
+        "demand": 57456,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 1399,
@@ -7901,9 +7901,9 @@
       {
         "price": 166524,
         "station": "Eon Blue Apocalypse",
-        "demand": 25220,
+        "demand": 25323,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 166524,
@@ -7922,9 +7922,9 @@
       {
         "price": 166524,
         "station": "King's Mountain View",
-        "demand": 2857,
+        "demand": 2995,
         "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 166524,
@@ -7950,13 +7950,6 @@
     ],
     "Steel": [
       {
-        "price": 4926,
-        "station": "King's Mountain View",
-        "demand": 29572,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
         "price": 4836,
         "station": "Saturn Ascending",
         "demand": 136242,
@@ -7978,6 +7971,13 @@
         "marketUpdated": "2026-11-02T23:11:24Z"
       },
       {
+        "price": 4639,
+        "station": "King's Mountain View",
+        "demand": 10570,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
+      },
+      {
         "price": 4461,
         "station": "Newton Landing",
         "demand": 1562,
@@ -7995,13 +7995,6 @@
       },
       {
         "price": 7520,
-        "station": "King's Mountain View",
-        "demand": 441751,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
-        "price": 7520,
         "station": "X Gateway",
         "demand": 430887,
         "marketId": 4394287619,
@@ -8013,6 +8006,13 @@
         "demand": 177136,
         "marketId": 4392466179,
         "marketUpdated": "2026-11-02T23:11:24Z"
+      },
+      {
+        "price": 7404,
+        "station": "King's Mountain View",
+        "demand": 84095,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 7400,
@@ -8066,13 +8066,6 @@
         "marketUpdated": "2026-11-30T20:30:08Z"
       },
       {
-        "price": 1265,
-        "station": "King's Mountain View",
-        "demand": 248569,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
         "price": 642,
         "station": "Extra Pens And Clean Sheets",
         "demand": 4536351,
@@ -8085,6 +8078,13 @@
         "demand": 925834,
         "marketId": 4374632451,
         "marketUpdated": "2026-12-03T04:13:29Z"
+      },
+      {
+        "price": 570,
+        "station": "King's Mountain View",
+        "demand": 57930,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 343,
@@ -8103,11 +8103,11 @@
     ],
     "Synthetic Meat": [
       {
-        "price": 724,
+        "price": 719,
         "station": "King's Mountain View",
-        "demand": 2470465,
+        "demand": 1104732,
         "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 618,
@@ -8148,13 +8148,6 @@
     "Synthetic Reagents": [
       {
         "price": 7446,
-        "station": "King's Mountain View",
-        "demand": 17294,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
-        "price": 7446,
         "station": "X Gateway",
         "demand": 13943,
         "marketId": 4394287619,
@@ -8170,9 +8163,16 @@
       {
         "price": 7445,
         "station": "Eon Blue Apocalypse",
-        "demand": 188673,
+        "demand": 189448,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
+      },
+      {
+        "price": 7440,
+        "station": "King's Mountain View",
+        "demand": 7411,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 7428,
@@ -8227,17 +8227,10 @@
       },
       {
         "price": 51207,
-        "station": "King's Mountain View",
-        "demand": 122432,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
-        "price": 51207,
         "station": "Eon Blue Apocalypse",
-        "demand": 98646,
+        "demand": 99051,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 51207,
@@ -8259,6 +8252,13 @@
         "demand": 58557,
         "marketId": 4391607555,
         "marketUpdated": "2026-10-24T04:48:59Z"
+      },
+      {
+        "price": 51207,
+        "station": "King's Mountain View",
+        "demand": 52946,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 51207,
@@ -8319,18 +8319,18 @@
         "marketUpdated": "2026-11-02T23:11:24Z"
       },
       {
-        "price": 14867,
-        "station": "King's Mountain View",
-        "demand": 111397,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
         "price": 14862,
         "station": "Extra Pens And Clean Sheets",
         "demand": 1019116,
         "marketId": 4376376323,
         "marketUpdated": "2026-11-30T09:15:22Z"
+      },
+      {
+        "price": 14820,
+        "station": "King's Mountain View",
+        "demand": 48009,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 14813,
@@ -8393,9 +8393,9 @@
       {
         "price": 1890,
         "station": "Eon Blue Apocalypse",
-        "demand": 382476,
+        "demand": 384104,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 1844,
@@ -8416,9 +8416,9 @@
       {
         "price": 3099,
         "station": "Eon Blue Apocalypse",
-        "demand": 202724,
+        "demand": 203555,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 3099,
@@ -8426,13 +8426,6 @@
         "demand": 107630,
         "marketId": 4376376323,
         "marketUpdated": "2026-11-30T09:15:22Z"
-      },
-      {
-        "price": 3099,
-        "station": "King's Mountain View",
-        "demand": 62687,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
       },
       {
         "price": 3099,
@@ -8454,6 +8447,13 @@
         "demand": 39717,
         "marketId": 4394287619,
         "marketUpdated": "2026-11-30T20:30:08Z"
+      },
+      {
+        "price": 3099,
+        "station": "King's Mountain View",
+        "demand": 27109,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 3099,
@@ -8500,13 +8500,6 @@
         "marketUpdated": "2026-11-30T20:30:08Z"
       },
       {
-        "price": 4390,
-        "station": "King's Mountain View",
-        "demand": 288432,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
         "price": 4347,
         "station": "Rival Monkeys Foundry",
         "demand": 46224,
@@ -8516,9 +8509,16 @@
       {
         "price": 4346,
         "station": "Eon Blue Apocalypse",
-        "demand": 1391674,
+        "demand": 1397384,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
+      },
+      {
+        "price": 4342,
+        "station": "King's Mountain View",
+        "demand": 123636,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 4336,
@@ -8581,9 +8581,9 @@
       {
         "price": 12278,
         "station": "Eon Blue Apocalypse",
-        "demand": 1171982,
+        "demand": 1176788,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 12278,
@@ -8595,9 +8595,9 @@
       {
         "price": 12278,
         "station": "King's Mountain View",
-        "demand": 127532,
+        "demand": 55106,
         "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 12278,
@@ -8666,13 +8666,6 @@
       },
       {
         "price": 238931,
-        "station": "King's Mountain View",
-        "demand": 1347,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
-        "price": 238931,
         "station": "Boltzmann Vision",
         "demand": 834,
         "marketId": 4392466179,
@@ -8681,9 +8674,9 @@
       {
         "price": 149332,
         "station": "Eon Blue Apocalypse",
-        "demand": 384438,
+        "demand": 386015,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 149332,
@@ -8722,6 +8715,13 @@
       },
       {
         "price": 149332,
+        "station": "King's Mountain View",
+        "demand": 1812,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
+      },
+      {
+        "price": 149332,
         "station": "Newton Landing",
         "demand": 1118,
         "marketId": 4398746627,
@@ -8729,13 +8729,6 @@
       }
     ],
     "Titanium": [
-      {
-        "price": 5226,
-        "station": "King's Mountain View",
-        "demand": 28064,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
       {
         "price": 5132,
         "station": "Saturn Ascending",
@@ -8756,6 +8749,13 @@
         "demand": 28826,
         "marketId": 4392466179,
         "marketUpdated": "2026-11-02T23:11:24Z"
+      },
+      {
+        "price": 4933,
+        "station": "King's Mountain View",
+        "demand": 10026,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 4752,
@@ -8804,9 +8804,9 @@
       {
         "price": 5392,
         "station": "Eon Blue Apocalypse",
-        "demand": 164237,
+        "demand": 164924,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 5341,
@@ -8825,13 +8825,6 @@
     ],
     "Tritium": [
       {
-        "price": 57488,
-        "station": "King's Mountain View",
-        "demand": 12076,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
         "price": 57456,
         "station": "X Gateway",
         "demand": 19933,
@@ -8844,6 +8837,13 @@
         "demand": 3974,
         "marketId": 4392466179,
         "marketUpdated": "2026-11-02T23:11:24Z"
+      },
+      {
+        "price": 53666,
+        "station": "King's Mountain View",
+        "demand": 5480,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 53495,
@@ -8864,16 +8864,16 @@
       {
         "price": 4103,
         "station": "King's Mountain View",
-        "demand": 277917,
+        "demand": 282622,
         "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 4103,
         "station": "Eon Blue Apocalypse",
-        "demand": 22222,
+        "demand": 22316,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 4103,
@@ -8955,13 +8955,6 @@
         "marketUpdated": "2026-11-02T23:11:24Z"
       },
       {
-        "price": 7919,
-        "station": "King's Mountain View",
-        "demand": 186390,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
         "price": 7914,
         "station": "Saturn Ascending",
         "demand": 275913,
@@ -8981,6 +8974,13 @@
         "demand": 1705186,
         "marketId": 4376376323,
         "marketUpdated": "2026-11-30T09:15:22Z"
+      },
+      {
+        "price": 7876,
+        "station": "King's Mountain View",
+        "demand": 79734,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       }
     ],
     "Void Opal": [
@@ -8994,9 +8994,9 @@
       {
         "price": 132375,
         "station": "Eon Blue Apocalypse",
-        "demand": 30929,
+        "demand": 31056,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 132375,
@@ -9015,9 +9015,9 @@
       {
         "price": 132375,
         "station": "King's Mountain View",
-        "demand": 6270,
+        "demand": 6370,
         "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 132375,
@@ -9116,13 +9116,6 @@
       },
       {
         "price": 1157,
-        "station": "King's Mountain View",
-        "demand": 505243,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
-        "price": 1157,
         "station": "Hara Astrophysics Expedition",
         "demand": 7219,
         "marketId": 4376370179,
@@ -9166,9 +9159,16 @@
       {
         "price": 773,
         "station": "Eon Blue Apocalypse",
-        "demand": 1584912,
+        "demand": 1591413,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
+      },
+      {
+        "price": 773,
+        "station": "King's Mountain View",
+        "demand": 98898,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 770,
@@ -9252,9 +9252,9 @@
       {
         "price": 702,
         "station": "Eon Blue Apocalypse",
-        "demand": 1620087,
+        "demand": 1626986,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 683,
@@ -9287,18 +9287,18 @@
     ],
     "Advanced Catalysers": [
       {
-        "price": 3462,
-        "station": "King's Mountain View",
-        "demand": 58363,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
         "price": 3459,
         "station": "Rival Monkeys Foundry",
         "demand": 663333,
         "marketId": 4388359171,
         "marketUpdated": "2026-12-03T03:34:41Z"
+      },
+      {
+        "price": 3401,
+        "station": "King's Mountain View",
+        "demand": 30614,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 3391,
@@ -9326,9 +9326,9 @@
       {
         "price": 890,
         "station": "King's Mountain View",
-        "demand": 10529062,
+        "demand": 4551822,
         "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 890,
@@ -9354,9 +9354,9 @@
       {
         "price": 877,
         "station": "Eon Blue Apocalypse",
-        "demand": 668386,
+        "demand": 671232,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 646,
@@ -9382,11 +9382,11 @@
     ],
     "Basic Medicines": [
       {
-        "price": 793,
+        "price": 783,
         "station": "King's Mountain View",
-        "demand": 2367886,
+        "demand": 1023089,
         "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 315,
@@ -9397,13 +9397,6 @@
       }
     ],
     "Bauxite": [
-      {
-        "price": 4463,
-        "station": "King's Mountain View",
-        "demand": 32663,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
       {
         "price": 4259,
         "station": "Boltzmann Vision",
@@ -9421,9 +9414,16 @@
       {
         "price": 1475,
         "station": "Eon Blue Apocalypse",
-        "demand": 3887779,
+        "demand": 3903723,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
+      },
+      {
+        "price": 1472,
+        "station": "King's Mountain View",
+        "demand": 18316,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 1392,
@@ -9451,16 +9451,9 @@
       {
         "price": 21277,
         "station": "Eon Blue Apocalypse",
-        "demand": 3602552,
+        "demand": 3617325,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
-      },
-      {
-        "price": 21236,
-        "station": "King's Mountain View",
-        "demand": 45442,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 21139,
@@ -9484,6 +9477,13 @@
         "marketUpdated": "2026-11-03T20:51:10Z"
       },
       {
+        "price": 21012,
+        "station": "King's Mountain View",
+        "demand": 16972,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
+      },
+      {
         "price": 20836,
         "station": "Arkwright Vista",
         "demand": 103499,
@@ -9496,6 +9496,57 @@
         "demand": 26859,
         "marketId": 4391607555,
         "marketUpdated": "2026-10-24T04:48:59Z"
+      }
+    ],
+    "Black Box": [
+      {
+        "price": 31039,
+        "station": "Eon Blue Apocalypse",
+        "demand": 30829,
+        "marketId": 4386105091,
+        "marketUpdated": "2026-12-05T07:39:14Z"
+      },
+      {
+        "price": 31039,
+        "station": "Gao Base",
+        "demand": 11959,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-03T20:32:44Z"
+      },
+      {
+        "price": 31039,
+        "station": "King's Mountain View",
+        "demand": 6973,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
+      },
+      {
+        "price": 31039,
+        "station": "Rivers Hub",
+        "demand": 1933,
+        "marketId": 4391607555,
+        "marketUpdated": "2026-10-24T04:48:59Z"
+      },
+      {
+        "price": 31039,
+        "station": "Arkwright Vista",
+        "demand": 959,
+        "marketId": 4388504067,
+        "marketUpdated": "2026-10-28T20:16:17Z"
+      },
+      {
+        "price": 31039,
+        "station": "Boltzmann Vision",
+        "demand": 956,
+        "marketId": 4392466179,
+        "marketUpdated": "2026-11-02T23:11:24Z"
+      },
+      {
+        "price": 31039,
+        "station": "Newton Landing",
+        "demand": 702,
+        "marketId": 4398746627,
+        "marketUpdated": "2026-12-03T04:45:37Z"
       }
     ],
     "Cobalt": [
@@ -9514,18 +9565,18 @@
         "marketUpdated": "2026-11-03T20:51:10Z"
       },
       {
-        "price": 7349,
-        "station": "King's Mountain View",
-        "demand": 1113979,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
         "price": 6972,
         "station": "Boltzmann Vision",
         "demand": 202278,
         "marketId": 4392466179,
         "marketUpdated": "2026-11-02T23:11:24Z"
+      },
+      {
+        "price": 4875,
+        "station": "King's Mountain View",
+        "demand": 476354,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 4856,
@@ -9544,18 +9595,11 @@
     ],
     "Coltan": [
       {
-        "price": 7420,
-        "station": "King's Mountain View",
-        "demand": 29704,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
         "price": 7395,
         "station": "Eon Blue Apocalypse",
-        "demand": 2858479,
+        "demand": 2870202,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 7267,
@@ -9570,6 +9614,13 @@
         "demand": 262915,
         "marketId": 4376376323,
         "marketUpdated": "2026-11-30T09:15:22Z"
+      },
+      {
+        "price": 7198,
+        "station": "King's Mountain View",
+        "demand": 13467,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 7187,
@@ -9600,13 +9651,64 @@
         "marketUpdated": "2026-12-03T04:45:37Z"
       }
     ],
+    "Damaged Escape Pod": [
+      {
+        "price": 16903,
+        "station": "Eon Blue Apocalypse",
+        "demand": 21914,
+        "marketId": 4386105091,
+        "marketUpdated": "2026-12-05T07:39:14Z"
+      },
+      {
+        "price": 16903,
+        "station": "Gao Base",
+        "demand": 11669,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-03T20:32:44Z"
+      },
+      {
+        "price": 16903,
+        "station": "King's Mountain View",
+        "demand": 3679,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
+      },
+      {
+        "price": 16903,
+        "station": "Boltzmann Vision",
+        "demand": 1084,
+        "marketId": 4392466179,
+        "marketUpdated": "2026-11-02T23:11:24Z"
+      },
+      {
+        "price": 16903,
+        "station": "Arkwright Vista",
+        "demand": 728,
+        "marketId": 4388504067,
+        "marketUpdated": "2026-10-28T20:16:17Z"
+      },
+      {
+        "price": 16903,
+        "station": "Newton Landing",
+        "demand": 564,
+        "marketId": 4398746627,
+        "marketUpdated": "2026-12-03T04:45:37Z"
+      },
+      {
+        "price": 16903,
+        "station": "Rivers Hub",
+        "demand": 510,
+        "marketId": 4391607555,
+        "marketUpdated": "2026-10-24T04:48:59Z"
+      }
+    ],
     "Food Cartridges": [
       {
-        "price": 617,
+        "price": 609,
         "station": "King's Mountain View",
-        "demand": 1241469,
+        "demand": 541024,
         "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 141,
@@ -9618,18 +9720,11 @@
     ],
     "Gallite": [
       {
-        "price": 13461,
-        "station": "King's Mountain View",
-        "demand": 493535,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
         "price": 13440,
         "station": "Eon Blue Apocalypse",
-        "demand": 5541087,
+        "demand": 5563810,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 13421,
@@ -9637,6 +9732,13 @@
         "demand": 2416187,
         "marketId": 4376376323,
         "marketUpdated": "2026-11-30T09:15:22Z"
+      },
+      {
+        "price": 13418,
+        "station": "King's Mountain View",
+        "demand": 206408,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 13359,
@@ -9684,13 +9786,6 @@
       },
       {
         "price": 50879,
-        "station": "King's Mountain View",
-        "demand": 171577,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
-        "price": 50879,
         "station": "Boltzmann Vision",
         "demand": 119638,
         "marketId": 4392466179,
@@ -9702,6 +9797,13 @@
         "demand": 1338837,
         "marketId": 4376376323,
         "marketUpdated": "2026-11-30T09:15:22Z"
+      },
+      {
+        "price": 50850,
+        "station": "King's Mountain View",
+        "demand": 74851,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 50836,
@@ -9734,13 +9836,6 @@
         "marketUpdated": "2026-11-02T23:11:24Z"
       },
       {
-        "price": 4522,
-        "station": "King's Mountain View",
-        "demand": 26798,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
         "price": 3314,
         "station": "Arkwright Vista",
         "demand": 31878,
@@ -9757,9 +9852,9 @@
       {
         "price": 2229,
         "station": "Eon Blue Apocalypse",
-        "demand": 1033135,
+        "demand": 1037372,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 2174,
@@ -9769,6 +9864,13 @@
         "marketUpdated": "2026-11-30T09:15:22Z"
       },
       {
+        "price": 2147,
+        "station": "King's Mountain View",
+        "demand": 13271,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
+      },
+      {
         "price": 1908,
         "station": "Newton Landing",
         "demand": 3737,
@@ -9776,20 +9878,64 @@
         "marketUpdated": "2026-12-03T04:45:37Z"
       }
     ],
-    "Indite": [
+    "Hostages": [
       {
-        "price": 13076,
-        "station": "King's Mountain View",
-        "demand": 36993,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
+        "price": 34584,
+        "station": "Eon Blue Apocalypse",
+        "demand": 14158,
+        "marketId": 4386105091,
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
+      {
+        "price": 34584,
+        "station": "Gao Base",
+        "demand": 7552,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-03T20:32:44Z"
+      },
+      {
+        "price": 34584,
+        "station": "King's Mountain View",
+        "demand": 3774,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
+      },
+      {
+        "price": 34584,
+        "station": "Rivers Hub",
+        "demand": 889,
+        "marketId": 4391607555,
+        "marketUpdated": "2026-10-24T04:48:59Z"
+      },
+      {
+        "price": 34584,
+        "station": "Boltzmann Vision",
+        "demand": 545,
+        "marketId": 4392466179,
+        "marketUpdated": "2026-11-02T23:11:24Z"
+      },
+      {
+        "price": 34584,
+        "station": "Arkwright Vista",
+        "demand": 515,
+        "marketId": 4388504067,
+        "marketUpdated": "2026-10-28T20:16:17Z"
+      }
+    ],
+    "Indite": [
       {
         "price": 13065,
         "station": "Eon Blue Apocalypse",
-        "demand": 3986989,
+        "demand": 4003339,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
+      },
+      {
+        "price": 12965,
+        "station": "King's Mountain View",
+        "demand": 18783,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 12816,
@@ -9822,13 +9968,6 @@
     ],
     "Lepidolite": [
       {
-        "price": 5319,
-        "station": "King's Mountain View",
-        "demand": 73956,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
         "price": 4720,
         "station": "Clarke Complex",
         "demand": 27846,
@@ -9838,9 +9977,9 @@
       {
         "price": 1085,
         "station": "Eon Blue Apocalypse",
-        "demand": 5859571,
+        "demand": 5883601,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 973,
@@ -9864,6 +10003,13 @@
         "marketUpdated": "2026-11-30T09:15:22Z"
       },
       {
+        "price": 918,
+        "station": "King's Mountain View",
+        "demand": 27605,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
+      },
+      {
         "price": 783,
         "station": "Newton Landing",
         "demand": 4257,
@@ -9872,13 +10018,6 @@
       }
     ],
     "Marine Equipment": [
-      {
-        "price": 4885,
-        "station": "King's Mountain View",
-        "demand": 61082,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
       {
         "price": 4885,
         "station": "X Gateway",
@@ -9894,11 +10033,18 @@
         "marketUpdated": "2026-10-25T06:46:19Z"
       },
       {
+        "price": 4873,
+        "station": "King's Mountain View",
+        "demand": 26203,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
+      },
+      {
         "price": 4850,
         "station": "Eon Blue Apocalypse",
-        "demand": 151713,
+        "demand": 152336,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 4669,
@@ -9931,11 +10077,11 @@
     ],
     "Non-Lethal Weapons": [
       {
-        "price": 2379,
+        "price": 2363,
         "station": "King's Mountain View",
-        "demand": 277037,
+        "demand": 120369,
         "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 2227,
@@ -9943,6 +10089,57 @@
         "demand": 2582,
         "marketId": 4388359171,
         "marketUpdated": "2026-12-03T03:34:41Z"
+      }
+    ],
+    "Occupied Escape Pod": [
+      {
+        "price": 30333,
+        "station": "Eon Blue Apocalypse",
+        "demand": 30829,
+        "marketId": 4386105091,
+        "marketUpdated": "2026-12-05T07:39:14Z"
+      },
+      {
+        "price": 30333,
+        "station": "Gao Base",
+        "demand": 11959,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-03T20:32:44Z"
+      },
+      {
+        "price": 30333,
+        "station": "King's Mountain View",
+        "demand": 6973,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
+      },
+      {
+        "price": 30333,
+        "station": "Rivers Hub",
+        "demand": 1933,
+        "marketId": 4391607555,
+        "marketUpdated": "2026-10-24T04:48:59Z"
+      },
+      {
+        "price": 30333,
+        "station": "Arkwright Vista",
+        "demand": 959,
+        "marketId": 4388504067,
+        "marketUpdated": "2026-10-28T20:16:17Z"
+      },
+      {
+        "price": 30333,
+        "station": "Boltzmann Vision",
+        "demand": 956,
+        "marketId": 4392466179,
+        "marketUpdated": "2026-11-02T23:11:24Z"
+      },
+      {
+        "price": 30333,
+        "station": "Newton Landing",
+        "demand": 702,
+        "marketId": 4398746627,
+        "marketUpdated": "2026-12-03T04:45:37Z"
       }
     ],
     "Palladium": [
@@ -9983,13 +10180,6 @@
       },
       {
         "price": 53719,
-        "station": "King's Mountain View",
-        "demand": 272436,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
-        "price": 53719,
         "station": "Boltzmann Vision",
         "demand": 106191,
         "marketId": 4392466179,
@@ -9998,9 +10188,16 @@
       {
         "price": 53715,
         "station": "Eon Blue Apocalypse",
-        "demand": 1194691,
+        "demand": 1199590,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
+      },
+      {
+        "price": 53714,
+        "station": "King's Mountain View",
+        "demand": 118753,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 53714,
@@ -10024,13 +10221,64 @@
         "marketUpdated": "2026-11-30T09:15:22Z"
       }
     ],
+    "Personal Effects": [
+      {
+        "price": 9542,
+        "station": "Eon Blue Apocalypse",
+        "demand": 30829,
+        "marketId": 4386105091,
+        "marketUpdated": "2026-12-05T07:39:14Z"
+      },
+      {
+        "price": 9542,
+        "station": "Gao Base",
+        "demand": 11959,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-03T20:32:44Z"
+      },
+      {
+        "price": 9542,
+        "station": "King's Mountain View",
+        "demand": 6973,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
+      },
+      {
+        "price": 9542,
+        "station": "Rivers Hub",
+        "demand": 1933,
+        "marketId": 4391607555,
+        "marketUpdated": "2026-10-24T04:48:59Z"
+      },
+      {
+        "price": 9542,
+        "station": "Arkwright Vista",
+        "demand": 959,
+        "marketId": 4388504067,
+        "marketUpdated": "2026-10-28T20:16:17Z"
+      },
+      {
+        "price": 9542,
+        "station": "Boltzmann Vision",
+        "demand": 956,
+        "marketId": 4392466179,
+        "marketUpdated": "2026-11-02T23:11:24Z"
+      },
+      {
+        "price": 9542,
+        "station": "Newton Landing",
+        "demand": 702,
+        "marketId": 4398746627,
+        "marketUpdated": "2026-12-03T04:45:37Z"
+      }
+    ],
     "Personal Weapons": [
       {
-        "price": 4885,
+        "price": 4884,
         "station": "King's Mountain View",
-        "demand": 1135674,
+        "demand": 495034,
         "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 4429,
@@ -10057,13 +10305,6 @@
       },
       {
         "price": 3054,
-        "station": "King's Mountain View",
-        "demand": 188013,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
-        "price": 3054,
         "station": "Schunmann Hydroponics Biosphere",
         "demand": 995,
         "marketId": 4396079363,
@@ -10072,9 +10313,9 @@
       {
         "price": 2922,
         "station": "Eon Blue Apocalypse",
-        "demand": 948446,
+        "demand": 952336,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 2904,
@@ -10082,6 +10323,13 @@
         "demand": 101529,
         "marketId": 4388359171,
         "marketUpdated": "2026-12-03T03:34:41Z"
+      },
+      {
+        "price": 2887,
+        "station": "King's Mountain View",
+        "demand": 36752,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 2540,
@@ -10114,27 +10362,27 @@
     ],
     "Reactive Armour": [
       {
-        "price": 2639,
+        "price": 2604,
         "station": "King's Mountain View",
-        "demand": 755040,
+        "demand": 323995,
         "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
+        "marketUpdated": "2026-12-05T06:27:19Z"
       }
     ],
     "Resonating Separators": [
-      {
-        "price": 6589,
-        "station": "King's Mountain View",
-        "demand": 33206,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
       {
         "price": 6571,
         "station": "Gao Base",
         "demand": 1729860,
         "marketId": 4375494403,
         "marketUpdated": "2026-12-03T20:32:44Z"
+      },
+      {
+        "price": 6517,
+        "station": "King's Mountain View",
+        "demand": 17411,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 6488,
@@ -10168,13 +10416,6 @@
       },
       {
         "price": 5008,
-        "station": "King's Mountain View",
-        "demand": 156698,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
-        "price": 5008,
         "station": "Boltzmann Vision",
         "demand": 81465,
         "marketId": 4392466179,
@@ -10190,9 +10431,9 @@
       {
         "price": 2496,
         "station": "Eon Blue Apocalypse",
-        "demand": 6483916,
+        "demand": 6510506,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 2493,
@@ -10207,6 +10448,13 @@
         "demand": 164822,
         "marketId": 4391607555,
         "marketUpdated": "2026-10-24T04:48:59Z"
+      },
+      {
+        "price": 2478,
+        "station": "King's Mountain View",
+        "demand": 66691,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 2474,
@@ -10247,17 +10495,17 @@
       },
       {
         "price": 40729,
-        "station": "King's Mountain View",
-        "demand": 580746,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
-        "price": 40729,
         "station": "Boltzmann Vision",
         "demand": 91966,
         "marketId": 4392466179,
         "marketUpdated": "2026-11-02T23:11:24Z"
+      },
+      {
+        "price": 40715,
+        "station": "King's Mountain View",
+        "demand": 250105,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 40697,
@@ -10283,18 +10531,11 @@
     ],
     "Uraninite": [
       {
-        "price": 3831,
-        "station": "King's Mountain View",
-        "demand": 42546,
-        "marketId": 4374964995,
-        "marketUpdated": "2026-11-30T00:12:19Z"
-      },
-      {
         "price": 3819,
         "station": "Eon Blue Apocalypse",
-        "demand": 8178597,
+        "demand": 8212137,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       },
       {
         "price": 3663,
@@ -10302,6 +10543,13 @@
         "demand": 376530,
         "marketId": 4376376323,
         "marketUpdated": "2026-11-30T09:15:22Z"
+      },
+      {
+        "price": 3626,
+        "station": "King's Mountain View",
+        "demand": 19280,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
       },
       {
         "price": 3546,
@@ -10316,6 +10564,57 @@
         "demand": 60976,
         "marketId": 4391607555,
         "marketUpdated": "2026-10-24T04:48:59Z"
+      }
+    ],
+    "Wreckage Components": [
+      {
+        "price": 8965,
+        "station": "Gao Base",
+        "demand": 38399,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-03T20:32:44Z"
+      },
+      {
+        "price": 8965,
+        "station": "Eon Blue Apocalypse",
+        "demand": 30943,
+        "marketId": 4386105091,
+        "marketUpdated": "2026-12-05T07:39:14Z"
+      },
+      {
+        "price": 8965,
+        "station": "King's Mountain View",
+        "demand": 3442,
+        "marketId": 4374964995,
+        "marketUpdated": "2026-12-05T06:27:19Z"
+      },
+      {
+        "price": 8965,
+        "station": "Boltzmann Vision",
+        "demand": 1835,
+        "marketId": 4392466179,
+        "marketUpdated": "2026-11-02T23:11:24Z"
+      },
+      {
+        "price": 8965,
+        "station": "Arkwright Vista",
+        "demand": 1193,
+        "marketId": 4388504067,
+        "marketUpdated": "2026-10-28T20:16:17Z"
+      },
+      {
+        "price": 8965,
+        "station": "Rivers Hub",
+        "demand": 976,
+        "marketId": 4391607555,
+        "marketUpdated": "2026-10-24T04:48:59Z"
+      },
+      {
+        "price": 8965,
+        "station": "Newton Landing",
+        "demand": 508,
+        "marketId": 4398746627,
+        "marketUpdated": "2026-12-03T04:45:37Z"
       }
     ],
     "Animal Meat": [
@@ -10357,266 +10656,9 @@
       {
         "price": 1702,
         "station": "Eon Blue Apocalypse",
-        "demand": 389623,
+        "demand": 391284,
         "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
-      }
-    ],
-    "Black Box": [
-      {
-        "price": 31039,
-        "station": "Eon Blue Apocalypse",
-        "demand": 30703,
-        "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
-      },
-      {
-        "price": 31039,
-        "station": "Gao Base",
-        "demand": 11959,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-03T20:32:44Z"
-      },
-      {
-        "price": 31039,
-        "station": "Rivers Hub",
-        "demand": 1933,
-        "marketId": 4391607555,
-        "marketUpdated": "2026-10-24T04:48:59Z"
-      },
-      {
-        "price": 31039,
-        "station": "Arkwright Vista",
-        "demand": 959,
-        "marketId": 4388504067,
-        "marketUpdated": "2026-10-28T20:16:17Z"
-      },
-      {
-        "price": 31039,
-        "station": "Boltzmann Vision",
-        "demand": 956,
-        "marketId": 4392466179,
-        "marketUpdated": "2026-11-02T23:11:24Z"
-      },
-      {
-        "price": 31039,
-        "station": "Newton Landing",
-        "demand": 702,
-        "marketId": 4398746627,
-        "marketUpdated": "2026-12-03T04:45:37Z"
-      }
-    ],
-    "Damaged Escape Pod": [
-      {
-        "price": 16903,
-        "station": "Eon Blue Apocalypse",
-        "demand": 21822,
-        "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
-      },
-      {
-        "price": 16903,
-        "station": "Gao Base",
-        "demand": 11669,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-03T20:32:44Z"
-      },
-      {
-        "price": 16903,
-        "station": "Boltzmann Vision",
-        "demand": 1084,
-        "marketId": 4392466179,
-        "marketUpdated": "2026-11-02T23:11:24Z"
-      },
-      {
-        "price": 16903,
-        "station": "Arkwright Vista",
-        "demand": 728,
-        "marketId": 4388504067,
-        "marketUpdated": "2026-10-28T20:16:17Z"
-      },
-      {
-        "price": 16903,
-        "station": "Newton Landing",
-        "demand": 564,
-        "marketId": 4398746627,
-        "marketUpdated": "2026-12-03T04:45:37Z"
-      },
-      {
-        "price": 16903,
-        "station": "Rivers Hub",
-        "demand": 510,
-        "marketId": 4391607555,
-        "marketUpdated": "2026-10-24T04:48:59Z"
-      }
-    ],
-    "Hostages": [
-      {
-        "price": 34584,
-        "station": "Eon Blue Apocalypse",
-        "demand": 14098,
-        "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
-      },
-      {
-        "price": 34584,
-        "station": "Gao Base",
-        "demand": 7552,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-03T20:32:44Z"
-      },
-      {
-        "price": 34584,
-        "station": "Rivers Hub",
-        "demand": 889,
-        "marketId": 4391607555,
-        "marketUpdated": "2026-10-24T04:48:59Z"
-      },
-      {
-        "price": 34584,
-        "station": "Boltzmann Vision",
-        "demand": 545,
-        "marketId": 4392466179,
-        "marketUpdated": "2026-11-02T23:11:24Z"
-      },
-      {
-        "price": 34584,
-        "station": "Arkwright Vista",
-        "demand": 515,
-        "marketId": 4388504067,
-        "marketUpdated": "2026-10-28T20:16:17Z"
-      }
-    ],
-    "Occupied Escape Pod": [
-      {
-        "price": 30333,
-        "station": "Eon Blue Apocalypse",
-        "demand": 30703,
-        "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
-      },
-      {
-        "price": 30333,
-        "station": "Gao Base",
-        "demand": 11959,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-03T20:32:44Z"
-      },
-      {
-        "price": 30333,
-        "station": "Rivers Hub",
-        "demand": 1933,
-        "marketId": 4391607555,
-        "marketUpdated": "2026-10-24T04:48:59Z"
-      },
-      {
-        "price": 30333,
-        "station": "Arkwright Vista",
-        "demand": 959,
-        "marketId": 4388504067,
-        "marketUpdated": "2026-10-28T20:16:17Z"
-      },
-      {
-        "price": 30333,
-        "station": "Boltzmann Vision",
-        "demand": 956,
-        "marketId": 4392466179,
-        "marketUpdated": "2026-11-02T23:11:24Z"
-      },
-      {
-        "price": 30333,
-        "station": "Newton Landing",
-        "demand": 702,
-        "marketId": 4398746627,
-        "marketUpdated": "2026-12-03T04:45:37Z"
-      }
-    ],
-    "Personal Effects": [
-      {
-        "price": 9542,
-        "station": "Eon Blue Apocalypse",
-        "demand": 30703,
-        "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
-      },
-      {
-        "price": 9542,
-        "station": "Gao Base",
-        "demand": 11959,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-03T20:32:44Z"
-      },
-      {
-        "price": 9542,
-        "station": "Rivers Hub",
-        "demand": 1933,
-        "marketId": 4391607555,
-        "marketUpdated": "2026-10-24T04:48:59Z"
-      },
-      {
-        "price": 9542,
-        "station": "Arkwright Vista",
-        "demand": 959,
-        "marketId": 4388504067,
-        "marketUpdated": "2026-10-28T20:16:17Z"
-      },
-      {
-        "price": 9542,
-        "station": "Boltzmann Vision",
-        "demand": 956,
-        "marketId": 4392466179,
-        "marketUpdated": "2026-11-02T23:11:24Z"
-      },
-      {
-        "price": 9542,
-        "station": "Newton Landing",
-        "demand": 702,
-        "marketId": 4398746627,
-        "marketUpdated": "2026-12-03T04:45:37Z"
-      }
-    ],
-    "Wreckage Components": [
-      {
-        "price": 8965,
-        "station": "Gao Base",
-        "demand": 38399,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-03T20:32:44Z"
-      },
-      {
-        "price": 8965,
-        "station": "Eon Blue Apocalypse",
-        "demand": 30814,
-        "marketId": 4386105091,
-        "marketUpdated": "2026-12-04T11:15:38Z"
-      },
-      {
-        "price": 8965,
-        "station": "Boltzmann Vision",
-        "demand": 1835,
-        "marketId": 4392466179,
-        "marketUpdated": "2026-11-02T23:11:24Z"
-      },
-      {
-        "price": 8965,
-        "station": "Arkwright Vista",
-        "demand": 1193,
-        "marketId": 4388504067,
-        "marketUpdated": "2026-10-28T20:16:17Z"
-      },
-      {
-        "price": 8965,
-        "station": "Rivers Hub",
-        "demand": 976,
-        "marketId": 4391607555,
-        "marketUpdated": "2026-10-24T04:48:59Z"
-      },
-      {
-        "price": 8965,
-        "station": "Newton Landing",
-        "demand": 508,
-        "marketId": 4398746627,
-        "marketUpdated": "2026-12-03T04:45:37Z"
+        "marketUpdated": "2026-12-05T07:39:14Z"
       }
     ],
     "Scrap": [

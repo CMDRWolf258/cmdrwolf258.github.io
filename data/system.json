@@ -1,10 +1,10 @@
 {
-  "population": 5968120369,
+  "population": 5989342280,
   "controllingFaction": "Regiment of Imperial Mongrels",
   "factions": [
     {
       "name": "Regiment of Imperial Mongrels",
-      "influence": 0.630631,
+      "influence": 0.611612,
       "state": "None",
       "allegiance": "Empire",
       "government": "Dictatorship",
@@ -13,7 +13,7 @@
     },
     {
       "name": "The Consortium",
-      "influence": 0.155155,
+      "influence": 0.157157,
       "state": "None",
       "allegiance": "Independent",
       "government": "Anarchy",
@@ -22,7 +22,7 @@
     },
     {
       "name": "Wolf 258 Dynasty",
-      "influence": 0.099099,
+      "influence": 0.103103,
       "state": "None",
       "allegiance": "Independent",
       "government": "Feudal",
@@ -31,7 +31,7 @@
     },
     {
       "name": "Perez Ring Brewery",
-      "influence": 0.063063,
+      "influence": 0.066066,
       "state": "None",
       "allegiance": "Alliance",
       "government": "Corporate",
@@ -40,7 +40,7 @@
     },
     {
       "name": "Daily Routine Incorporated",
-      "influence": 0.052052,
+      "influence": 0.062062,
       "state": "None",
       "allegiance": "Empire",
       "government": "Corporate",
@@ -48,5 +48,5 @@
       "controlling": false
     }
   ],
-  "lastUpdated": "2026-12-04T20:47:51.541750+00:00"
+  "lastUpdated": "2026-12-05T07:42:08.929766+00:00"
 }
