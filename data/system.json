@@ -1,10 +1,10 @@
 {
-  "population": 6071221629,
+  "population": 6090981828,
   "controllingFaction": "Regiment of Imperial Mongrels",
   "factions": [
     {
       "name": "Regiment of Imperial Mongrels",
-      "influence": 0.648947,
+      "influence": 0.647944,
       "state": "Expansion",
       "allegiance": "Empire",
       "government": "Dictatorship",
@@ -13,7 +13,7 @@
     },
     {
       "name": "The Consortium",
-      "influence": 0.140421,
+      "influence": 0.148445,
       "state": "None",
       "allegiance": "Independent",
       "government": "Anarchy",
@@ -22,7 +22,7 @@
     },
     {
       "name": "Wolf 258 Dynasty",
-      "influence": 0.091274,
+      "influence": 0.086259,
       "state": "None",
       "allegiance": "Independent",
       "government": "Feudal",
@@ -31,7 +31,7 @@
     },
     {
       "name": "Daily Routine Incorporated",
-      "influence": 0.061184,
+      "influence": 0.059178,
       "state": "Expansion",
       "allegiance": "Empire",
       "government": "Corporate",
@@ -48,5 +48,5 @@
       "controlling": false
     }
   ],
-  "lastUpdated": "2026-12-10T02:58:37.100061+00:00"
+  "lastUpdated": "2026-12-10T22:36:56.913530+00:00"
 }
