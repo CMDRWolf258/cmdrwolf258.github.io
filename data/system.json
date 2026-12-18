@@ -1,10 +1,10 @@
 {
-  "population": 6185466842,
+  "population": 6238854735,
   "controllingFaction": "Regiment of Imperial Mongrels",
   "factions": [
     {
       "name": "Regiment of Imperial Mongrels",
-      "influence": 0.664322,
+      "influence": 0.666332,
       "state": "None",
       "allegiance": "Empire",
       "government": "Dictatorship",
@@ -13,7 +13,7 @@
     },
     {
       "name": "The Consortium",
-      "influence": 0.138693,
+      "influence": 0.137688,
       "state": "None",
       "allegiance": "Independent",
       "government": "Anarchy",
@@ -22,7 +22,7 @@
     },
     {
       "name": "Wolf 258 Dynasty",
-      "influence": 0.089447,
+      "influence": 0.088442,
       "state": "None",
       "allegiance": "Independent",
       "government": "Feudal",
@@ -41,12 +41,12 @@
     {
       "name": "Perez Ring Brewery",
       "influence": 0.053266,
-      "state": "Expansion",
+      "state": "None",
       "allegiance": "Alliance",
       "government": "Corporate",
       "isPlayer": true,
       "controlling": false
     }
   ],
-  "lastUpdated": "2026-12-18T05:17:47.065930+00:00"
+  "lastUpdated": "2026-12-18T12:40:53.220226+00:00"
 }
