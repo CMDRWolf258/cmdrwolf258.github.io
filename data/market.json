@@ -1,6 +1,6 @@
 {
   "system": "NGC 2546 Sector UZ-G d10-16",
-  "generatedAt": "2026-12-18T12:40:53.213501+00:00",
+  "generatedAt": "2026-12-18T21:57:27.534217+00:00",
   "minimumStoredDemand": 500,
   "commodities": {
     "Advanced Medicines": {
@@ -292,10 +292,10 @@
     },
     "Fruit and Vegetables": {
       "price": 793,
-      "station": "Gao Base",
-      "demand": 906808,
-      "marketId": 4375494403,
-      "marketUpdated": "2026-12-12T09:36:14Z"
+      "station": "Extra Pens And Clean Sheets",
+      "demand": 198268,
+      "marketId": 4376376323,
+      "marketUpdated": "2026-12-18T18:44:41Z"
     },
     "Gallium": {
       "price": 26615,
@@ -1054,11 +1054,11 @@
       "marketUpdated": "2026-12-05T10:44:38Z"
     },
     "Resonating Separators": {
-      "price": 6589,
+      "price": 6571,
       "station": "Gao Base",
-      "demand": 4156918,
+      "demand": 1790118,
       "marketId": 4375494403,
-      "marketUpdated": "2026-12-12T09:36:14Z"
+      "marketUpdated": "2026-12-18T21:50:51Z"
     },
     "Rutile": {
       "price": 5008,
@@ -1133,48 +1133,41 @@
     "Ion Distributor": {
       "price": 2783,
       "station": "Gao Base",
-      "demand": 128647,
+      "demand": 55922,
       "marketId": 4375494403,
-      "marketUpdated": "2026-12-12T09:36:14Z"
+      "marketUpdated": "2026-12-18T21:50:51Z"
     },
     "Muon Imager": {
-      "price": 7003,
+      "price": 6916,
       "station": "Gao Base",
-      "demand": 206415,
+      "demand": 82331,
       "marketId": 4375494403,
-      "marketUpdated": "2026-12-12T09:36:14Z"
+      "marketUpdated": "2026-12-18T21:50:51Z"
     },
     "Power Transfer Bus": {
       "price": 2639,
       "station": "Gao Base",
-      "demand": 76892,
+      "demand": 33424,
       "marketId": 4375494403,
-      "marketUpdated": "2026-12-12T09:36:14Z"
+      "marketUpdated": "2026-12-18T21:50:51Z"
     },
     "Reinforced Mounting Plate": {
       "price": 2936,
       "station": "Gao Base",
-      "demand": 181108,
+      "demand": 78726,
       "marketId": 4375494403,
-      "marketUpdated": "2026-12-12T09:36:14Z"
+      "marketUpdated": "2026-12-18T21:50:51Z"
     },
     "Structural Regulators": {
-      "price": 2498,
+      "price": 2299,
       "station": "Gao Base",
-      "demand": 155042,
+      "demand": 27774,
       "marketId": 4375494403,
-      "marketUpdated": "2026-12-12T09:36:14Z"
+      "marketUpdated": "2026-12-18T21:50:51Z"
     }
   },
   "markets": {
     "Advanced Medicines": [
-      {
-        "price": 1697,
-        "station": "Gao Base",
-        "demand": 1092108,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
       {
         "price": 1697,
         "station": "Rival Monkeys Foundry",
@@ -1209,6 +1202,13 @@
         "demand": 99203,
         "marketId": 4374632451,
         "marketUpdated": "2026-12-18T05:41:01Z"
+      },
+      {
+        "price": 1642,
+        "station": "Gao Base",
+        "demand": 454917,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
       }
     ],
     "Agri-Medicines": [
@@ -1218,13 +1218,6 @@
         "demand": 112233,
         "marketId": 4388359171,
         "marketUpdated": "2026-12-13T04:33:23Z"
-      },
-      {
-        "price": 1529,
-        "station": "Gao Base",
-        "demand": 393676,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
       },
       {
         "price": 1525,
@@ -1253,6 +1246,13 @@
         "demand": 1640,
         "marketId": 4396079363,
         "marketUpdated": "2026-10-22T19:22:07Z"
+      },
+      {
+        "price": 1355,
+        "station": "Gao Base",
+        "demand": 117958,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 1223,
@@ -1303,9 +1303,9 @@
       {
         "price": 209603,
         "station": "Gao Base",
-        "demand": 24086,
+        "demand": 24431,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 209603,
@@ -1324,9 +1324,9 @@
       {
         "price": 209603,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 2570,
+        "demand": 2615,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 209603,
@@ -1353,17 +1353,10 @@
     "Algae": [
       {
         "price": 613,
-        "station": "Gao Base",
-        "demand": 5348419,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
-      {
-        "price": 613,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 2284553,
+        "demand": 2325996,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 613,
@@ -1371,6 +1364,13 @@
         "demand": 1365109,
         "marketId": 4388359171,
         "marketUpdated": "2026-12-13T04:33:23Z"
+      },
+      {
+        "price": 568,
+        "station": "Gao Base",
+        "demand": 2184448,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 550,
@@ -1398,9 +1398,9 @@
       {
         "price": 3003,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 434871,
+        "demand": 442539,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 2990,
@@ -1434,13 +1434,6 @@
     "Animal Monitors": [
       {
         "price": 777,
-        "station": "Gao Base",
-        "demand": 879981,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
-      {
-        "price": 777,
         "station": "Rival Monkeys Foundry",
         "demand": 299512,
         "marketId": 4388359171,
@@ -1452,6 +1445,13 @@
         "demand": 4788,
         "marketId": 4376365059,
         "marketUpdated": "2026-10-25T06:46:19Z"
+      },
+      {
+        "price": 738,
+        "station": "Gao Base",
+        "demand": 361737,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 719,
@@ -1572,16 +1572,16 @@
       {
         "price": 7446,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 33705,
+        "demand": 34299,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 7446,
         "station": "Gao Base",
-        "demand": 29400,
+        "demand": 12780,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 7446,
@@ -1649,18 +1649,18 @@
         "marketUpdated": "2026-12-13T04:33:23Z"
       },
       {
-        "price": 4323,
-        "station": "Gao Base",
-        "demand": 475194,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
-      {
         "price": 4144,
         "station": "Boltzmann Vision",
         "demand": 20134,
         "marketId": 4392466179,
         "marketUpdated": "2026-11-02T23:11:24Z"
+      },
+      {
+        "price": 4112,
+        "station": "Gao Base",
+        "demand": 146466,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 4111,
@@ -1687,13 +1687,6 @@
       },
       {
         "price": 107105,
-        "station": "Gao Base",
-        "demand": 367169,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
-      {
-        "price": 107105,
         "station": "Rival Monkeys Foundry",
         "demand": 82921,
         "marketId": 4388359171,
@@ -1715,10 +1708,17 @@
       },
       {
         "price": 66941,
+        "station": "Gao Base",
+        "demand": 372409,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
+      },
+      {
+        "price": 66941,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 49380,
+        "demand": 50250,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 66941,
@@ -1782,13 +1782,6 @@
     "Beer": [
       {
         "price": 645,
-        "station": "Gao Base",
-        "demand": 4044820,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
-      {
-        "price": 645,
         "station": "Eon Blue Apocalypse",
         "demand": 3855825,
         "marketId": 4386105091,
@@ -1811,9 +1804,9 @@
       {
         "price": 632,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 906652,
+        "demand": 923099,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 631,
@@ -1821,6 +1814,13 @@
         "demand": 357991,
         "marketId": 4374632451,
         "marketUpdated": "2026-12-18T05:41:01Z"
+      },
+      {
+        "price": 630,
+        "station": "Gao Base",
+        "demand": 1736631,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 572,
@@ -1869,9 +1869,9 @@
       {
         "price": 144176,
         "station": "Gao Base",
-        "demand": 24086,
+        "demand": 24431,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 144176,
@@ -1890,9 +1890,9 @@
       {
         "price": 144176,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 2570,
+        "demand": 2615,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 144176,
@@ -1962,9 +1962,9 @@
       {
         "price": 42026,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 434570,
+        "demand": 442230,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 41567,
@@ -1975,13 +1975,6 @@
       }
     ],
     "Bioreducing Lichen": [
-      {
-        "price": 1488,
-        "station": "Gao Base",
-        "demand": 7647295,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
       {
         "price": 1488,
         "station": "Rival Monkeys Foundry",
@@ -2002,6 +1995,13 @@
         "demand": 669969,
         "marketId": 4374632451,
         "marketUpdated": "2026-12-18T05:41:01Z"
+      },
+      {
+        "price": 1464,
+        "station": "Gao Base",
+        "demand": 3218607,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 1403,
@@ -2071,9 +2071,9 @@
       {
         "price": 2896,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 2121006,
+        "demand": 2158394,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 2893,
@@ -2158,13 +2158,6 @@
       },
       {
         "price": 625,
-        "station": "Gao Base",
-        "demand": 14292,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
-      {
-        "price": 625,
         "station": "Rival Monkeys Foundry",
         "demand": 9887,
         "marketId": 4388359171,
@@ -2192,11 +2185,18 @@
         "marketUpdated": "2026-11-02T23:11:24Z"
       },
       {
+        "price": 624,
+        "station": "Gao Base",
+        "demand": 6208,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
+      },
+      {
         "price": 623,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 1310,
+        "demand": 1334,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       }
     ],
     "Bromellite": [
@@ -2224,16 +2224,16 @@
       {
         "price": 29983,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 418238,
+        "demand": 425608,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 29983,
         "station": "Gao Base",
-        "demand": 364800,
+        "demand": 158574,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 29983,
@@ -2308,13 +2308,6 @@
         "marketUpdated": "2026-12-13T04:33:23Z"
       },
       {
-        "price": 6588,
-        "station": "Extra Pens And Clean Sheets",
-        "demand": 743097,
-        "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
-      },
-      {
         "price": 6584,
         "station": "King's Mountain View",
         "demand": 41900,
@@ -2334,6 +2327,13 @@
         "demand": 35125,
         "marketId": 4394287619,
         "marketUpdated": "2026-12-06T21:13:18Z"
+      },
+      {
+        "price": 6524,
+        "station": "Extra Pens And Clean Sheets",
+        "demand": 755808,
+        "marketId": 4376376323,
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 6425,
@@ -2431,9 +2431,9 @@
       {
         "price": 649,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 3676420,
+        "demand": 3741220,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 634,
@@ -2539,13 +2539,6 @@
       },
       {
         "price": 793,
-        "station": "Gao Base",
-        "demand": 2913245,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
-      {
-        "price": 793,
         "station": "Clarke Complex",
         "demand": 959680,
         "marketId": 4401113859,
@@ -2601,6 +2594,13 @@
         "marketUpdated": "2026-12-03T04:45:37Z"
       },
       {
+        "price": 777,
+        "station": "Gao Base",
+        "demand": 1250045,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
+      },
+      {
         "price": 677,
         "station": "Saturn Ascending",
         "demand": 286662,
@@ -2611,13 +2611,6 @@
     "Coffee": [
       {
         "price": 1860,
-        "station": "Gao Base",
-        "demand": 252147,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
-      {
-        "price": 1860,
         "station": "Rival Monkeys Foundry",
         "demand": 66424,
         "marketId": 4388359171,
@@ -2626,9 +2619,9 @@
       {
         "price": 1860,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 54028,
+        "demand": 55007,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 1803,
@@ -2636,6 +2629,13 @@
         "demand": 393526,
         "marketId": 4386105091,
         "marketUpdated": "2026-12-13T06:50:11Z"
+      },
+      {
+        "price": 1730,
+        "station": "Gao Base",
+        "demand": 98423,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 1692,
@@ -2699,13 +2699,6 @@
       },
       {
         "price": 1028,
-        "station": "Gao Base",
-        "demand": 1141925,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
-      {
-        "price": 1028,
         "station": "Rival Monkeys Foundry",
         "demand": 153513,
         "marketId": 4388359171,
@@ -2745,6 +2738,13 @@
         "demand": 65517,
         "marketId": 4388504067,
         "marketUpdated": "2026-10-28T20:16:17Z"
+      },
+      {
+        "price": 896,
+        "station": "Gao Base",
+        "demand": 395483,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
       }
     ],
     "Conductive Fabrics": [
@@ -2793,9 +2793,9 @@
       {
         "price": 940,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 1626243,
+        "demand": 1654911,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 763,
@@ -2806,13 +2806,6 @@
       }
     ],
     "Consumer Technology": [
-      {
-        "price": 7446,
-        "station": "Gao Base",
-        "demand": 531967,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
       {
         "price": 7446,
         "station": "Rival Monkeys Foundry",
@@ -2826,6 +2819,13 @@
         "demand": 2590882,
         "marketId": 4374964995,
         "marketUpdated": "2026-12-05T10:44:38Z"
+      },
+      {
+        "price": 7233,
+        "station": "Gao Base",
+        "demand": 206066,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 7179,
@@ -2874,9 +2874,9 @@
       {
         "price": 954,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 8246707,
+        "demand": 8392040,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 920,
@@ -3039,9 +3039,9 @@
       {
         "price": 14063,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 2349735,
+        "demand": 2391141,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       }
     ],
     "Damaged Escape Pod": [
@@ -3098,13 +3098,6 @@
       },
       {
         "price": 55334,
-        "station": "Gao Base",
-        "demand": 367169,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
-      {
-        "price": 55334,
         "station": "Rival Monkeys Foundry",
         "demand": 82921,
         "marketId": 4388359171,
@@ -3126,10 +3119,17 @@
       },
       {
         "price": 34584,
+        "station": "Gao Base",
+        "demand": 372409,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
+      },
+      {
+        "price": 34584,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 49380,
+        "demand": 50250,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 34584,
@@ -3184,13 +3184,6 @@
       },
       {
         "price": 161815,
-        "station": "Gao Base",
-        "demand": 367169,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
-      {
-        "price": 161815,
         "station": "Rival Monkeys Foundry",
         "demand": 82921,
         "marketId": 4388359171,
@@ -3212,10 +3205,17 @@
       },
       {
         "price": 101134,
+        "station": "Gao Base",
+        "demand": 372409,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
+      },
+      {
+        "price": 101134,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 49380,
+        "demand": 50250,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 101134,
@@ -3270,13 +3270,6 @@
       },
       {
         "price": 1028,
-        "station": "Gao Base",
-        "demand": 869603,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
-      {
-        "price": 1028,
         "station": "Clarke Complex",
         "demand": 270432,
         "marketId": 4401113859,
@@ -3309,6 +3302,13 @@
         "demand": 85592,
         "marketId": 4374632451,
         "marketUpdated": "2026-12-18T05:41:01Z"
+      },
+      {
+        "price": 996,
+        "station": "Gao Base",
+        "demand": 368032,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 527,
@@ -3393,17 +3393,17 @@
       },
       {
         "price": 3099,
-        "station": "Gao Base",
-        "demand": 87444,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
+        "station": "Extra Pens And Clean Sheets",
+        "demand": 85259,
+        "marketId": 4376376323,
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 3099,
-        "station": "Extra Pens And Clean Sheets",
-        "demand": 83783,
-        "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "station": "Gao Base",
+        "demand": 38013,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 3099,
@@ -3480,16 +3480,16 @@
       {
         "price": 2261,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 101115,
+        "demand": 102897,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 2261,
         "station": "Gao Base",
-        "demand": 88199,
+        "demand": 38339,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 2261,
@@ -3603,9 +3603,9 @@
       {
         "price": 890,
         "station": "Gao Base",
-        "demand": 2528310,
+        "demand": 1099574,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 890,
@@ -3624,9 +3624,9 @@
       {
         "price": 890,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 603035,
+        "demand": 613976,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 890,
@@ -3660,17 +3660,10 @@
     "Fruit and Vegetables": [
       {
         "price": 793,
-        "station": "Gao Base",
-        "demand": 906808,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
-      {
-        "price": 793,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 194735,
+        "demand": 198268,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 694,
@@ -3678,6 +3671,13 @@
         "demand": 79872,
         "marketId": 4374632451,
         "marketUpdated": "2026-12-18T05:41:01Z"
+      },
+      {
+        "price": 687,
+        "station": "Gao Base",
+        "demand": 355041,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
       }
     ],
     "Gallium": [
@@ -3698,9 +3698,9 @@
       {
         "price": 26505,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 658388,
+        "demand": 669994,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 26490,
@@ -3812,19 +3812,12 @@
       {
         "price": 7028,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 274151,
+        "demand": 278982,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       }
     ],
     "Grain": [
-      {
-        "price": 676,
-        "station": "Gao Base",
-        "demand": 5598198,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
       {
         "price": 676,
         "station": "Rival Monkeys Foundry",
@@ -3835,9 +3828,9 @@
       {
         "price": 676,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 1299390,
+        "demand": 1322964,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 676,
@@ -3852,6 +3845,13 @@
         "demand": 1133,
         "marketId": 4374917123,
         "marketUpdated": "2026-11-03T15:31:33Z"
+      },
+      {
+        "price": 647,
+        "station": "Gao Base",
+        "demand": 2369500,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 472,
@@ -3893,9 +3893,9 @@
       {
         "price": 189989,
         "station": "Gao Base",
-        "demand": 24086,
+        "demand": 24431,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 189989,
@@ -3914,9 +3914,9 @@
       {
         "price": 189989,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 2570,
+        "demand": 2615,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 189989,
@@ -3941,13 +3941,6 @@
       }
     ],
     "H.E. Suits": [
-      {
-        "price": 748,
-        "station": "Gao Base",
-        "demand": 14540847,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
       {
         "price": 748,
         "station": "Rival Monkeys Foundry",
@@ -4010,6 +4003,13 @@
         "demand": 1442379,
         "marketId": 4374632451,
         "marketUpdated": "2026-12-18T05:41:01Z"
+      },
+      {
+        "price": 740,
+        "station": "Gao Base",
+        "demand": 6274697,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 729,
@@ -4080,17 +4080,17 @@
       },
       {
         "price": 7446,
-        "station": "Gao Base",
-        "demand": 52267,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
+        "station": "Extra Pens And Clean Sheets",
+        "demand": 50957,
+        "marketId": 4376376323,
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 7446,
-        "station": "Extra Pens And Clean Sheets",
-        "demand": 50074,
-        "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "station": "Gao Base",
+        "demand": 22719,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 7446,
@@ -4167,16 +4167,16 @@
       {
         "price": 2504,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 93337,
+        "demand": 94983,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 2504,
         "station": "Gao Base",
-        "demand": 81414,
+        "demand": 35390,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 2504,
@@ -4238,13 +4238,6 @@
     "Helium": [
       {
         "price": 130071,
-        "station": "Gao Base",
-        "demand": 43503,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
-      {
-        "price": 130071,
         "station": "Eon Blue Apocalypse",
         "demand": 6774,
         "marketId": 4386105091,
@@ -4266,10 +4259,17 @@
       },
       {
         "price": 81295,
+        "station": "Gao Base",
+        "demand": 44123,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
+      },
+      {
+        "price": 81295,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 7902,
+        "demand": 8040,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 81295,
@@ -4280,13 +4280,6 @@
       }
     ],
     "Helium-3": [
-      {
-        "price": 121725,
-        "station": "Gao Base",
-        "demand": 43503,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
       {
         "price": 121725,
         "station": "Eon Blue Apocalypse",
@@ -4310,10 +4303,17 @@
       },
       {
         "price": 76079,
+        "station": "Gao Base",
+        "demand": 44123,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
+      },
+      {
+        "price": 76079,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 7902,
+        "demand": 8040,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 76079,
@@ -4357,9 +4357,9 @@
       {
         "price": 2967,
         "station": "Gao Base",
-        "demand": 20418198,
+        "demand": 8875549,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 2967,
@@ -4378,9 +4378,9 @@
       {
         "price": 2967,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 2051390,
+        "demand": 2087537,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 2967,
@@ -4471,9 +4471,9 @@
       {
         "price": 24827,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 652166,
+        "demand": 663662,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 24750,
@@ -4500,17 +4500,10 @@
     "Insulating Membrane": [
       {
         "price": 11525,
-        "station": "Gao Base",
-        "demand": 855794,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
-      {
-        "price": 11525,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 469132,
+        "demand": 477401,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 11525,
@@ -4518,6 +4511,13 @@
         "demand": 468947,
         "marketId": 4401113859,
         "marketUpdated": "2026-12-12T19:07:59Z"
+      },
+      {
+        "price": 11525,
+        "station": "Gao Base",
+        "demand": 372006,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 11525,
@@ -4579,13 +4579,6 @@
       },
       {
         "price": 238931,
-        "station": "Gao Base",
-        "demand": 287060,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
-      {
-        "price": 238931,
         "station": "Clarke Complex",
         "demand": 208538,
         "marketId": 4401113859,
@@ -4608,9 +4601,16 @@
       {
         "price": 149332,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 434731,
+        "demand": 442392,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
+      },
+      {
+        "price": 149332,
+        "station": "Gao Base",
+        "demand": 291157,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 149332,
@@ -4672,13 +4672,6 @@
       },
       {
         "price": 41559,
-        "station": "Gao Base",
-        "demand": 219835,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
-      {
-        "price": 41559,
         "station": "Clarke Complex",
         "demand": 143066,
         "marketId": 4401113859,
@@ -4686,10 +4679,17 @@
       },
       {
         "price": 41559,
+        "station": "Gao Base",
+        "demand": 95560,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
+      },
+      {
+        "price": 41559,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 86413,
+        "demand": 87936,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 41559,
@@ -4744,13 +4744,6 @@
     "Land Enrichment Systems": [
       {
         "price": 5500,
-        "station": "Gao Base",
-        "demand": 411564,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
-      {
-        "price": 5500,
         "station": "Rival Monkeys Foundry",
         "demand": 30857,
         "marketId": 4388359171,
@@ -4762,6 +4755,13 @@
         "demand": 2265,
         "marketId": 4376365059,
         "marketUpdated": "2026-10-25T06:46:19Z"
+      },
+      {
+        "price": 5455,
+        "station": "Gao Base",
+        "demand": 171039,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 5368,
@@ -4859,9 +4859,9 @@
       {
         "price": 9536,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 756919,
+        "demand": 770257,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 9495,
@@ -4874,17 +4874,10 @@
     "Leather": [
       {
         "price": 645,
-        "station": "Gao Base",
-        "demand": 11802157,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
-      {
-        "price": 645,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 5365270,
+        "demand": 5459829,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 645,
@@ -4899,6 +4892,13 @@
         "demand": 1368002,
         "marketId": 4386105091,
         "marketUpdated": "2026-12-13T06:50:11Z"
+      },
+      {
+        "price": 641,
+        "station": "Gao Base",
+        "demand": 5109207,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 616,
@@ -4961,9 +4961,9 @@
       {
         "price": 2082,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 1872939,
+        "demand": 1905949,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 2037,
@@ -5004,13 +5004,6 @@
       },
       {
         "price": 1136,
-        "station": "Gao Base",
-        "demand": 201009,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
-      {
-        "price": 1136,
         "station": "Rival Monkeys Foundry",
         "demand": 45236,
         "marketId": 4388359171,
@@ -5029,6 +5022,13 @@
         "demand": 17915,
         "marketId": 4374632451,
         "marketUpdated": "2026-12-18T05:41:01Z"
+      },
+      {
+        "price": 1127,
+        "station": "Gao Base",
+        "demand": 86788,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 1088,
@@ -5056,9 +5056,9 @@
       {
         "price": 2258,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 5539096,
+        "demand": 5636705,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 2258,
@@ -5107,9 +5107,9 @@
       {
         "price": 5500,
         "station": "Gao Base",
-        "demand": 2928948,
+        "demand": 1273179,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 5500,
@@ -5121,9 +5121,9 @@
       {
         "price": 5500,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 670169,
+        "demand": 681978,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 5500,
@@ -5192,13 +5192,6 @@
       },
       {
         "price": 156979,
-        "station": "Gao Base",
-        "demand": 26485,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
-      {
-        "price": 156979,
         "station": "Eon Blue Apocalypse",
         "demand": 24578,
         "marketId": 4386105091,
@@ -5227,10 +5220,17 @@
       },
       {
         "price": 98112,
+        "station": "Gao Base",
+        "demand": 26863,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
+      },
+      {
+        "price": 98112,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 14859,
+        "demand": 15120,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 98112,
@@ -5278,13 +5278,6 @@
       },
       {
         "price": 51819,
-        "station": "Gao Base",
-        "demand": 367169,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
-      {
-        "price": 51819,
         "station": "Rival Monkeys Foundry",
         "demand": 82921,
         "marketId": 4388359171,
@@ -5306,10 +5299,17 @@
       },
       {
         "price": 32387,
+        "station": "Gao Base",
+        "demand": 372409,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
+      },
+      {
+        "price": 32387,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 49380,
+        "demand": 50250,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 32387,
@@ -5365,16 +5365,16 @@
       {
         "price": 1697,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 140006,
+        "demand": 142473,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 1697,
         "station": "Gao Base",
-        "demand": 122121,
+        "demand": 53085,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 1697,
@@ -5442,13 +5442,6 @@
         "marketUpdated": "2026-12-13T04:33:23Z"
       },
       {
-        "price": 3437,
-        "station": "Gao Base",
-        "demand": 112994,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
-      {
         "price": 3393,
         "station": "Saturn Ascending",
         "demand": 66204,
@@ -5461,6 +5454,13 @@
         "demand": 27693,
         "marketId": 4374964995,
         "marketUpdated": "2026-12-05T10:44:38Z"
+      },
+      {
+        "price": 3236,
+        "station": "Gao Base",
+        "demand": 34515,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
       }
     ],
     "Meta-Alloys": [
@@ -5481,9 +5481,9 @@
       {
         "price": 194599,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 70420,
+        "demand": 71662,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 194599,
@@ -5495,9 +5495,9 @@
       {
         "price": 194599,
         "station": "Gao Base",
-        "demand": 29721,
+        "demand": 30147,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 194599,
@@ -5566,13 +5566,6 @@
       },
       {
         "price": 1507,
-        "station": "Gao Base",
-        "demand": 4145446,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
-      {
-        "price": 1507,
         "station": "Rival Monkeys Foundry",
         "demand": 2337383,
         "marketId": 4388359171,
@@ -5580,10 +5573,17 @@
       },
       {
         "price": 1507,
+        "station": "Gao Base",
+        "demand": 1801976,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
+      },
+      {
+        "price": 1507,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 592150,
+        "demand": 602584,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 1507,
@@ -5667,16 +5667,16 @@
       {
         "price": 2379,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 1296191,
+        "demand": 1319032,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 2379,
         "station": "Gao Base",
-        "demand": 1130577,
+        "demand": 491448,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 2379,
@@ -5731,13 +5731,6 @@
     "Micro Controllers": [
       {
         "price": 6202,
-        "station": "Gao Base",
-        "demand": 169134,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
-      {
-        "price": 6202,
         "station": "Rival Monkeys Foundry",
         "demand": 37225,
         "marketId": 4388359171,
@@ -5749,6 +5742,13 @@
         "demand": 31648,
         "marketId": 4374632451,
         "marketUpdated": "2026-12-18T05:41:01Z"
+      },
+      {
+        "price": 6040,
+        "station": "Gao Base",
+        "demand": 61165,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 6028,
@@ -5768,17 +5768,17 @@
     "Micro-weave Cooling Hoses": [
       {
         "price": 1776,
-        "station": "Gao Base",
-        "demand": 4023681,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
+        "station": "Extra Pens And Clean Sheets",
+        "demand": 1865774,
+        "marketId": 4376376323,
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 1776,
-        "station": "Extra Pens And Clean Sheets",
-        "demand": 1833461,
-        "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "station": "Gao Base",
+        "demand": 1749051,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 1776,
@@ -5854,13 +5854,6 @@
     "Microbial Furnaces": [
       {
         "price": 669,
-        "station": "Gao Base",
-        "demand": 4639196,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
-      {
-        "price": 669,
         "station": "Rival Monkeys Foundry",
         "demand": 985854,
         "marketId": 4388359171,
@@ -5872,6 +5865,13 @@
         "demand": 10081,
         "marketId": 4392466179,
         "marketUpdated": "2026-11-02T23:11:24Z"
+      },
+      {
+        "price": 579,
+        "station": "Gao Base",
+        "demand": 1844182,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 516,
@@ -5920,9 +5920,9 @@
       {
         "price": 1127,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 57300,
+        "demand": 58313,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 1118,
@@ -5947,13 +5947,6 @@
       }
     ],
     "Mineral Extractors": [
-      {
-        "price": 1097,
-        "station": "Gao Base",
-        "demand": 11790574,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
       {
         "price": 1097,
         "station": "Rival Monkeys Foundry",
@@ -5988,6 +5981,13 @@
         "demand": 46818,
         "marketId": 4398746627,
         "marketUpdated": "2026-12-03T04:45:37Z"
+      },
+      {
+        "price": 1059,
+        "station": "Gao Base",
+        "demand": 4851011,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 955,
@@ -6059,16 +6059,16 @@
       {
         "price": 2379,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 98523,
+        "demand": 100259,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 2379,
         "station": "Gao Base",
-        "demand": 85938,
+        "demand": 37356,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 2379,
@@ -6158,13 +6158,6 @@
       },
       {
         "price": 24122,
-        "station": "Gao Base",
-        "demand": 450221,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
-      {
-        "price": 24122,
         "station": "Clarke Complex",
         "demand": 292999,
         "marketId": 4401113859,
@@ -6172,10 +6165,17 @@
       },
       {
         "price": 24122,
+        "station": "Gao Base",
+        "demand": 195706,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
+      },
+      {
+        "price": 24122,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 176974,
+        "demand": 180093,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 24122,
@@ -6237,13 +6237,6 @@
       },
       {
         "price": 393863,
-        "station": "Gao Base",
-        "demand": 13411,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
-      {
-        "price": 393863,
         "station": "Clarke Complex",
         "demand": 6363,
         "marketId": 4401113859,
@@ -6265,10 +6258,17 @@
       },
       {
         "price": 196932,
+        "station": "Gao Base",
+        "demand": 13603,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
+      },
+      {
+        "price": 196932,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 10140,
+        "demand": 10319,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 196932,
@@ -6324,9 +6324,9 @@
       {
         "price": 191307,
         "station": "Gao Base",
-        "demand": 24086,
+        "demand": 24431,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 191307,
@@ -6345,9 +6345,9 @@
       {
         "price": 191307,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 2570,
+        "demand": 2615,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 191307,
@@ -6388,17 +6388,17 @@
       },
       {
         "price": 2261,
-        "station": "Gao Base",
-        "demand": 156791,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
+        "station": "Extra Pens And Clean Sheets",
+        "demand": 152870,
+        "marketId": 4376376323,
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 2261,
-        "station": "Extra Pens And Clean Sheets",
-        "demand": 150222,
-        "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "station": "Gao Base",
+        "demand": 68155,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 2261,
@@ -6460,13 +6460,6 @@
     "Natural Fabrics": [
       {
         "price": 1148,
-        "station": "Gao Base",
-        "demand": 46732018,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
-      {
-        "price": 1148,
         "station": "Eon Blue Apocalypse",
         "demand": 6597336,
         "marketId": 4386105091,
@@ -6482,9 +6475,16 @@
       {
         "price": 890,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 9669219,
+        "demand": 9839632,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
+      },
+      {
+        "price": 890,
+        "station": "Gao Base",
+        "demand": 9162036,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 890,
@@ -6526,16 +6526,16 @@
       {
         "price": 5839,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 234863,
+        "demand": 239002,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 5839,
         "station": "Gao Base",
-        "demand": 216087,
+        "demand": 93931,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 5839,
@@ -6678,13 +6678,6 @@
       },
       {
         "price": 42584,
-        "station": "Gao Base",
-        "demand": 367169,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
-      {
-        "price": 42584,
         "station": "Rival Monkeys Foundry",
         "demand": 82921,
         "marketId": 4388359171,
@@ -6706,10 +6699,17 @@
       },
       {
         "price": 26615,
+        "station": "Gao Base",
+        "demand": 372409,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
+      },
+      {
+        "price": 26615,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 49380,
+        "demand": 50250,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 26615,
@@ -6764,13 +6764,6 @@
       },
       {
         "price": 40431,
-        "station": "Gao Base",
-        "demand": 1504923,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
-      {
-        "price": 40431,
         "station": "Clarke Complex",
         "demand": 1092206,
         "marketId": 4401113859,
@@ -6779,9 +6772,16 @@
       {
         "price": 40431,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 973157,
+        "demand": 990305,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
+      },
+      {
+        "price": 40431,
+        "station": "Gao Base",
+        "demand": 654175,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 40431,
@@ -6843,17 +6843,17 @@
       },
       {
         "price": 49679,
-        "station": "Gao Base",
-        "demand": 81522,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
-      {
-        "price": 49679,
         "station": "Eon Blue Apocalypse",
         "demand": 57619,
         "marketId": 4386105091,
         "marketUpdated": "2026-12-13T06:50:11Z"
+      },
+      {
+        "price": 49679,
+        "station": "Gao Base",
+        "demand": 35436,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 49679,
@@ -6865,9 +6865,9 @@
       {
         "price": 49679,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 18214,
+        "demand": 18535,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 49679,
@@ -6935,18 +6935,18 @@
         "marketUpdated": "2026-12-18T05:41:01Z"
       },
       {
-        "price": 7416,
-        "station": "Gao Base",
-        "demand": 443538,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
-      {
         "price": 7263,
         "station": "Boltzmann Vision",
         "demand": 4698,
         "marketId": 4392466179,
         "marketUpdated": "2026-11-02T23:11:24Z"
+      },
+      {
+        "price": 6985,
+        "station": "Gao Base",
+        "demand": 142504,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 6967,
@@ -6973,13 +6973,6 @@
       },
       {
         "price": 238931,
-        "station": "Gao Base",
-        "demand": 367169,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
-      {
-        "price": 238931,
         "station": "Rival Monkeys Foundry",
         "demand": 82921,
         "marketId": 4388359171,
@@ -7001,10 +6994,17 @@
       },
       {
         "price": 149332,
+        "station": "Gao Base",
+        "demand": 372409,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
+      },
+      {
+        "price": 149332,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 49380,
+        "demand": 50250,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 149332,
@@ -7147,13 +7147,6 @@
       },
       {
         "price": 55291,
-        "station": "Gao Base",
-        "demand": 349478,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
-      {
-        "price": 55291,
         "station": "Clarke Complex",
         "demand": 237245,
         "marketId": 4401113859,
@@ -7162,9 +7155,16 @@
       {
         "price": 55291,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 170556,
+        "demand": 173562,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
+      },
+      {
+        "price": 55291,
+        "station": "Gao Base",
+        "demand": 151914,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 55291,
@@ -7248,9 +7248,9 @@
       {
         "price": 600,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 7319456,
+        "demand": 7448477,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 504,
@@ -7292,16 +7292,16 @@
       {
         "price": 1776,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 132228,
+        "demand": 134558,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 1776,
         "station": "Gao Base",
-        "demand": 115336,
+        "demand": 50136,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 1776,
@@ -7370,13 +7370,6 @@
       },
       {
         "price": 8425,
-        "station": "Gao Base",
-        "demand": 1307198,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
-      {
-        "price": 8425,
         "station": "Clarke Complex",
         "demand": 949629,
         "marketId": 4401113859,
@@ -7385,9 +7378,16 @@
       {
         "price": 8425,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 848426,
+        "demand": 863377,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
+      },
+      {
+        "price": 8425,
+        "station": "Gao Base",
+        "demand": 568224,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 8425,
@@ -7564,9 +7564,9 @@
       {
         "price": 13611,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 4351744,
+        "demand": 4428428,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       }
     ],
     "Quartz Pyroxenite": [
@@ -7583,13 +7583,6 @@
         "demand": 398224,
         "marketId": 4386105091,
         "marketUpdated": "2026-12-13T06:50:11Z"
-      },
-      {
-        "price": 63109,
-        "station": "Gao Base",
-        "demand": 367169,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
       },
       {
         "price": 63109,
@@ -7614,10 +7607,17 @@
       },
       {
         "price": 39443,
+        "station": "Gao Base",
+        "demand": 372409,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
+      },
+      {
+        "price": 39443,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 49380,
+        "demand": 50250,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 39443,
@@ -7672,13 +7672,6 @@
       },
       {
         "price": 2151,
-        "station": "Gao Base",
-        "demand": 31661,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
-      {
-        "price": 2151,
         "station": "Clarke Complex",
         "demand": 20603,
         "marketId": 4401113859,
@@ -7693,10 +7686,17 @@
       },
       {
         "price": 2151,
+        "station": "Gao Base",
+        "demand": 13764,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
+      },
+      {
+        "price": 2151,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 12446,
+        "demand": 12665,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 2151,
@@ -7759,16 +7759,16 @@
       {
         "price": 172464,
         "station": "Gao Base",
-        "demand": 20613,
+        "demand": 20908,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 172464,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 4868,
+        "demand": 4953,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 172464,
@@ -7816,13 +7816,6 @@
     "Robotics": [
       {
         "price": 2498,
-        "station": "Gao Base",
-        "demand": 2292838,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
-      {
-        "price": 2498,
         "station": "Rival Monkeys Foundry",
         "demand": 562078,
         "marketId": 4388359171,
@@ -7841,6 +7834,13 @@
         "demand": 79288,
         "marketId": 4374632451,
         "marketUpdated": "2026-12-18T05:41:01Z"
+      },
+      {
+        "price": 2301,
+        "station": "Gao Base",
+        "demand": 383528,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 2201,
@@ -7867,13 +7867,6 @@
       },
       {
         "price": 132665,
-        "station": "Gao Base",
-        "demand": 367169,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
-      {
-        "price": 132665,
         "station": "Rival Monkeys Foundry",
         "demand": 82921,
         "marketId": 4388359171,
@@ -7895,10 +7888,17 @@
       },
       {
         "price": 82916,
+        "station": "Gao Base",
+        "demand": 372409,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
+      },
+      {
+        "price": 82916,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 49380,
+        "demand": 50250,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 82916,
@@ -7946,13 +7946,6 @@
       },
       {
         "price": 35655,
-        "station": "Gao Base",
-        "demand": 831857,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
-      {
-        "price": 35655,
         "station": "Clarke Complex",
         "demand": 604311,
         "marketId": 4401113859,
@@ -7975,9 +7968,16 @@
       {
         "price": 25468,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 543464,
+        "demand": 553040,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
+      },
+      {
+        "price": 25468,
+        "station": "Gao Base",
+        "demand": 361598,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 25468,
@@ -8039,13 +8039,6 @@
       },
       {
         "price": 150328,
-        "station": "Gao Base",
-        "demand": 367169,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
-      {
-        "price": 150328,
         "station": "Rival Monkeys Foundry",
         "demand": 82921,
         "marketId": 4388359171,
@@ -8067,10 +8060,17 @@
       },
       {
         "price": 93955,
+        "station": "Gao Base",
+        "demand": 372409,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
+      },
+      {
+        "price": 93955,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 49380,
+        "demand": 50250,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 93955,
@@ -8126,9 +8126,9 @@
       {
         "price": 1421,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 4689380,
+        "demand": 4772030,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 1406,
@@ -8184,9 +8184,9 @@
       {
         "price": 166524,
         "station": "Gao Base",
-        "demand": 24086,
+        "demand": 24431,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 166524,
@@ -8205,9 +8205,9 @@
       {
         "price": 166524,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 2570,
+        "demand": 2615,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 166524,
@@ -8256,9 +8256,9 @@
       {
         "price": 4712,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 288662,
+        "demand": 293752,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 4639,
@@ -8314,9 +8314,9 @@
       {
         "price": 7351,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 945958,
+        "demand": 962635,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 6967,
@@ -8358,9 +8358,9 @@
       {
         "price": 630,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 4840841,
+        "demand": 4926172,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 570,
@@ -8394,13 +8394,6 @@
     "Synthetic Meat": [
       {
         "price": 724,
-        "station": "Gao Base",
-        "demand": 584761,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
-      {
-        "price": 724,
         "station": "Rival Monkeys Foundry",
         "demand": 134315,
         "marketId": 4388359171,
@@ -8419,6 +8412,13 @@
         "demand": 9839,
         "marketId": 4392466179,
         "marketUpdated": "2026-11-02T23:11:24Z"
+      },
+      {
+        "price": 588,
+        "station": "Gao Base",
+        "demand": 220602,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 586,
@@ -8481,9 +8481,9 @@
       {
         "price": 7405,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 119931,
+        "demand": 122046,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 7353,
@@ -8517,13 +8517,6 @@
       },
       {
         "price": 51207,
-        "station": "Gao Base",
-        "demand": 219835,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
-      {
-        "price": 51207,
         "station": "Clarke Complex",
         "demand": 143066,
         "marketId": 4401113859,
@@ -8531,10 +8524,17 @@
       },
       {
         "price": 51207,
+        "station": "Gao Base",
+        "demand": 95560,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
+      },
+      {
+        "price": 51207,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 86413,
+        "demand": 87936,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 51207,
@@ -8604,9 +8604,9 @@
       {
         "price": 14861,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 1072763,
+        "demand": 1091668,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 14820,
@@ -8654,13 +8654,6 @@
       },
       {
         "price": 2048,
-        "station": "Gao Base",
-        "demand": 867682,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
-      {
-        "price": 2048,
         "station": "Rival Monkeys Foundry",
         "demand": 216552,
         "marketId": 4388359171,
@@ -8669,9 +8662,9 @@
       {
         "price": 2048,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 192838,
+        "demand": 196334,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 1994,
@@ -8679,6 +8672,13 @@
         "demand": 69267,
         "marketId": 4394287619,
         "marketUpdated": "2026-12-06T21:13:18Z"
+      },
+      {
+        "price": 1975,
+        "station": "Gao Base",
+        "demand": 357131,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 1953,
@@ -8712,17 +8712,17 @@
       },
       {
         "price": 3099,
-        "station": "Gao Base",
-        "demand": 116586,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
+        "station": "Extra Pens And Clean Sheets",
+        "demand": 113672,
+        "marketId": 4376376323,
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 3099,
-        "station": "Extra Pens And Clean Sheets",
-        "demand": 111703,
-        "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "station": "Gao Base",
+        "demand": 50680,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 3099,
@@ -8834,9 +8834,9 @@
       {
         "price": 4302,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 1481931,
+        "demand": 1508055,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 3935,
@@ -8927,9 +8927,9 @@
       {
         "price": 12275,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 1313132,
+        "demand": 1336272,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 12227,
@@ -8956,13 +8956,6 @@
       },
       {
         "price": 238931,
-        "station": "Gao Base",
-        "demand": 367169,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
-      {
-        "price": 238931,
         "station": "Rival Monkeys Foundry",
         "demand": 82921,
         "marketId": 4388359171,
@@ -8984,10 +8977,17 @@
       },
       {
         "price": 149332,
+        "station": "Gao Base",
+        "demand": 372409,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
+      },
+      {
+        "price": 149332,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 49380,
+        "demand": 50250,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 149332,
@@ -9050,9 +9050,9 @@
       {
         "price": 5006,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 273677,
+        "demand": 278502,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 4933,
@@ -9078,11 +9078,11 @@
         "marketUpdated": "2026-12-13T06:50:11Z"
       },
       {
-        "price": 5500,
+        "price": 5454,
         "station": "Gao Base",
-        "demand": 370488,
+        "demand": 157157,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 5454,
@@ -9101,9 +9101,9 @@
       {
         "price": 5405,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 92903,
+        "demand": 94564,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 5341,
@@ -9175,16 +9175,16 @@
       {
         "price": 4103,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 13823,
+        "demand": 14073,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 4103,
         "station": "Gao Base",
-        "demand": 12101,
+        "demand": 12280,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 4103,
@@ -9275,9 +9275,9 @@
       {
         "price": 7869,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 1794351,
+        "demand": 1825975,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 7868,
@@ -9305,16 +9305,16 @@
       {
         "price": 132375,
         "station": "Gao Base",
-        "demand": 14057,
+        "demand": 14258,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 132375,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 12437,
+        "demand": 12655,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 132375,
@@ -9513,13 +9513,6 @@
     "Wine": [
       {
         "price": 724,
-        "station": "Gao Base",
-        "demand": 4220286,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
-      {
-        "price": 724,
         "station": "Eon Blue Apocalypse",
         "demand": 4001837,
         "marketId": 4386105091,
@@ -9540,11 +9533,18 @@
         "marketUpdated": "2026-11-03T15:31:33Z"
       },
       {
+        "price": 720,
+        "station": "Gao Base",
+        "demand": 1829802,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
+      },
+      {
         "price": 719,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 955267,
+        "demand": 972597,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 716,
@@ -9622,13 +9622,6 @@
     "Advanced Catalysers": [
       {
         "price": 3462,
-        "station": "Gao Base",
-        "demand": 7579840,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
-      {
-        "price": 3462,
         "station": "Rival Monkeys Foundry",
         "demand": 1639984,
         "marketId": 4388359171,
@@ -9640,6 +9633,13 @@
         "demand": 30614,
         "marketId": 4374964995,
         "marketUpdated": "2026-12-05T10:44:38Z"
+      },
+      {
+        "price": 3391,
+        "station": "Gao Base",
+        "demand": 3147723,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 3376,
@@ -9755,9 +9755,9 @@
       {
         "price": 1412,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 494973,
+        "demand": 503694,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 1160,
@@ -9799,9 +9799,9 @@
       {
         "price": 21094,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 229513,
+        "demand": 233557,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 21012,
@@ -9857,9 +9857,9 @@
       {
         "price": 4853,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 6175075,
+        "demand": 6283893,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 3701,
@@ -9887,9 +9887,9 @@
       {
         "price": 7276,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 363823,
+        "demand": 370234,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 7267,
@@ -9961,9 +9961,9 @@
       {
         "price": 13439,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 2548534,
+        "demand": 2593443,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 13418,
@@ -10019,9 +10019,9 @@
       {
         "price": 50852,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 1409038,
+        "demand": 1433867,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 50850,
@@ -10091,9 +10091,9 @@
       {
         "price": 2123,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 795590,
+        "demand": 809610,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 1908,
@@ -10121,9 +10121,9 @@
       {
         "price": 12862,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 127200,
+        "demand": 129441,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 12537,
@@ -10172,9 +10172,9 @@
       {
         "price": 972,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 373304,
+        "demand": 379881,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 972,
@@ -10339,9 +10339,9 @@
       {
         "price": 53704,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 753125,
+        "demand": 766397,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       }
     ],
     "Personal Weapons": [
@@ -10353,11 +10353,11 @@
         "marketUpdated": "2026-12-05T10:44:38Z"
       },
       {
-        "price": 4831,
+        "price": 4429,
         "station": "Gao Base",
-        "demand": 114384,
+        "demand": 34396,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
+        "marketUpdated": "2026-12-18T21:50:51Z"
       }
     ],
     "Power Generators": [
@@ -10367,13 +10367,6 @@
         "demand": 5150855,
         "marketId": 4386105091,
         "marketUpdated": "2026-12-13T06:50:11Z"
-      },
-      {
-        "price": 3054,
-        "station": "Gao Base",
-        "demand": 4241545,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
       },
       {
         "price": 3054,
@@ -10402,6 +10395,13 @@
         "demand": 44873,
         "marketId": 4394287619,
         "marketUpdated": "2026-12-06T21:13:18Z"
+      },
+      {
+        "price": 2540,
+        "station": "Gao Base",
+        "demand": 481775,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 2285,
@@ -10436,11 +10436,11 @@
     ],
     "Resonating Separators": [
       {
-        "price": 6589,
+        "price": 6571,
         "station": "Gao Base",
-        "demand": 4156918,
+        "demand": 1790118,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 6518,
@@ -10510,9 +10510,9 @@
       {
         "price": 2487,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 3906348,
+        "demand": 3975185,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 2485,
@@ -10589,9 +10589,9 @@
       {
         "price": 40655,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 2698357,
+        "demand": 2745908,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       }
     ],
     "Uraninite": [
@@ -10612,9 +10612,9 @@
       {
         "price": 3698,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 521044,
+        "demand": 530226,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 3626,
@@ -10642,9 +10642,9 @@
       {
         "price": 1860,
         "station": "Gao Base",
-        "demand": 905207,
+        "demand": 393680,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 1860,
@@ -10663,9 +10663,9 @@
       {
         "price": 1860,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 216094,
+        "demand": 220015,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 1809,
@@ -10710,13 +10710,6 @@
     "Building Fabricators": [
       {
         "price": 2894,
-        "station": "Gao Base",
-        "demand": 8212664,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
-      },
-      {
-        "price": 2894,
         "station": "Hara Astrophysics Expedition",
         "demand": 1193,
         "marketId": 4376370179,
@@ -10728,6 +10721,13 @@
         "demand": 1038,
         "marketId": 4374917123,
         "marketUpdated": "2026-11-03T15:31:33Z"
+      },
+      {
+        "price": 2361,
+        "station": "Gao Base",
+        "demand": 873765,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
       }
     ],
     "Geological Equipment": [
@@ -10792,9 +10792,9 @@
       {
         "price": 1007,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 1956476,
+        "demand": 1990962,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       }
     ],
     "Thermal Cooling Units": [
@@ -10823,26 +10823,26 @@
       },
       {
         "price": 2783,
-        "station": "Gao Base",
-        "demand": 128647,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
+        "station": "Extra Pens And Clean Sheets",
+        "demand": 125431,
+        "marketId": 4376376323,
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 2783,
-        "station": "Extra Pens And Clean Sheets",
-        "demand": 123258,
-        "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "station": "Gao Base",
+        "demand": 55922,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
       }
     ],
     "Muon Imager": [
       {
-        "price": 7003,
+        "price": 6916,
         "station": "Gao Base",
-        "demand": 206415,
+        "demand": 82331,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
+        "marketUpdated": "2026-12-18T21:50:51Z"
       }
     ],
     "Power Transfer Bus": [
@@ -10856,32 +10856,32 @@
       {
         "price": 2639,
         "station": "Extra Pens And Clean Sheets",
-        "demand": 88152,
+        "demand": 89706,
         "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 2639,
         "station": "Gao Base",
-        "demand": 76892,
+        "demand": 33424,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
+        "marketUpdated": "2026-12-18T21:50:51Z"
       }
     ],
     "Reinforced Mounting Plate": [
       {
         "price": 2936,
-        "station": "Gao Base",
-        "demand": 181108,
-        "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
+        "station": "Extra Pens And Clean Sheets",
+        "demand": 84127,
+        "marketId": 4376376323,
+        "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
         "price": 2936,
-        "station": "Extra Pens And Clean Sheets",
-        "demand": 82671,
-        "marketId": 4376376323,
-        "marketUpdated": "2026-12-12T06:39:38Z"
+        "station": "Gao Base",
+        "demand": 78726,
+        "marketId": 4375494403,
+        "marketUpdated": "2026-12-18T21:50:51Z"
       },
       {
         "price": 2936,
@@ -10893,11 +10893,11 @@
     ],
     "Structural Regulators": [
       {
-        "price": 2498,
+        "price": 2299,
         "station": "Gao Base",
-        "demand": 155042,
+        "demand": 27774,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-12T09:36:14Z"
+        "marketUpdated": "2026-12-18T21:50:51Z"
       }
     ]
   }
