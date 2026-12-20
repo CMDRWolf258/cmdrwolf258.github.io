@@ -1,6 +1,6 @@
 {
   "system": "NGC 2546 Sector UZ-G d10-16",
-  "generatedAt": "2026-12-19T21:15:21.374487+00:00",
+  "generatedAt": "2026-12-20T04:56:19.818192+00:00",
   "minimumStoredDemand": 500,
   "commodities": {
     "Advanced Medicines": {
@@ -18,11 +18,11 @@
       "marketUpdated": "2026-12-13T04:33:23Z"
     },
     "Agronomic Treatment": {
-      "price": 3397,
+      "price": 3398,
       "station": "Saturn Ascending",
-      "demand": 4422,
+      "demand": 4432,
       "marketId": 4374632451,
-      "marketUpdated": "2026-12-19T10:18:28Z"
+      "marketUpdated": "2026-12-20T02:46:42Z"
     },
     "Alexandrite": {
       "price": 262004,
@@ -62,9 +62,9 @@
     "Articulation Motors": {
       "price": 7446,
       "station": "Saturn Ascending",
-      "demand": 2667,
+      "demand": 2672,
       "marketId": 4374632451,
-      "marketUpdated": "2026-12-19T10:18:28Z"
+      "marketUpdated": "2026-12-20T02:46:42Z"
     },
     "Auto-Fabricators": {
       "price": 4347,
@@ -125,16 +125,16 @@
     "Black Box": {
       "price": 31039,
       "station": "Saturn Ascending",
-      "demand": 5255,
+      "demand": 5267,
       "marketId": 4374632451,
-      "marketUpdated": "2026-12-19T10:18:28Z"
+      "marketUpdated": "2026-12-20T02:46:42Z"
     },
     "Bootleg Liquor": {
       "price": 625,
       "station": "Saturn Ascending",
-      "demand": 2225,
+      "demand": 2230,
       "marketId": 4374632451,
-      "marketUpdated": "2026-12-19T10:18:28Z"
+      "marketUpdated": "2026-12-20T02:46:42Z"
     },
     "Bromellite": {
       "price": 74655,
@@ -160,9 +160,9 @@
     "Chemical Waste": {
       "price": 610,
       "station": "Saturn Ascending",
-      "demand": 7433,
+      "demand": 7449,
       "marketId": 4374632451,
-      "marketUpdated": "2026-12-19T10:18:28Z"
+      "marketUpdated": "2026-12-20T02:46:42Z"
     },
     "Clothing": {
       "price": 1189,
@@ -230,9 +230,9 @@
     "Damaged Escape Pod": {
       "price": 16903,
       "station": "Saturn Ascending",
-      "demand": 5194,
+      "demand": 5205,
       "marketId": 4374632451,
-      "marketUpdated": "2026-12-19T10:18:28Z"
+      "marketUpdated": "2026-12-20T02:46:42Z"
     },
     "Deuterium": {
       "price": 62250,
@@ -258,23 +258,23 @@
     "Emergency Power Cells": {
       "price": 2783,
       "station": "Saturn Ascending",
-      "demand": 47572,
+      "demand": 47670,
       "marketId": 4374632451,
-      "marketUpdated": "2026-12-19T10:18:28Z"
+      "marketUpdated": "2026-12-20T02:46:42Z"
     },
     "Energy Grid Assembly": {
       "price": 3099,
       "station": "Saturn Ascending",
-      "demand": 33697,
+      "demand": 33766,
       "marketId": 4374632451,
-      "marketUpdated": "2026-12-19T10:18:28Z"
+      "marketUpdated": "2026-12-20T02:46:42Z"
     },
     "Exhaust Manifold": {
       "price": 2261,
       "station": "Saturn Ascending",
-      "demand": 7998,
+      "demand": 8014,
       "marketId": 4374632451,
-      "marketUpdated": "2026-12-19T10:18:28Z"
+      "marketUpdated": "2026-12-20T02:46:42Z"
     },
     "Explosives": {
       "price": 1157,
@@ -342,16 +342,16 @@
     "Hardware Diagnostic Sensor": {
       "price": 7446,
       "station": "Saturn Ascending",
-      "demand": 20142,
+      "demand": 20182,
       "marketId": 4374632451,
-      "marketUpdated": "2026-12-19T10:18:28Z"
+      "marketUpdated": "2026-12-20T02:46:42Z"
     },
     "Heatsink Interlink": {
       "price": 2504,
       "station": "Saturn Ascending",
-      "demand": 7383,
+      "demand": 7398,
       "marketId": 4374632451,
-      "marketUpdated": "2026-12-19T10:18:28Z"
+      "marketUpdated": "2026-12-20T02:46:42Z"
     },
     "Helium": {
       "price": 130071,
@@ -370,16 +370,16 @@
     "Hostages": {
       "price": 34584,
       "station": "Saturn Ascending",
-      "demand": 4304,
+      "demand": 4314,
       "marketId": 4374632451,
-      "marketUpdated": "2026-12-19T10:18:28Z"
+      "marketUpdated": "2026-12-20T02:46:42Z"
     },
     "Hydrogen Peroxide": {
       "price": 2967,
       "station": "Saturn Ascending",
-      "demand": 359143,
+      "demand": 359887,
       "marketId": 4374632451,
-      "marketUpdated": "2026-12-19T10:18:28Z"
+      "marketUpdated": "2026-12-20T02:46:42Z"
     },
     "Indium": {
       "price": 24935,
@@ -419,9 +419,9 @@
     "Lanthanum": {
       "price": 9542,
       "station": "Saturn Ascending",
-      "demand": 59815,
+      "demand": 59939,
       "marketId": 4374632451,
-      "marketUpdated": "2026-12-19T10:18:28Z"
+      "marketUpdated": "2026-12-20T02:46:42Z"
     },
     "Leather": {
       "price": 645,
@@ -454,9 +454,9 @@
     "Lithium Hydroxide": {
       "price": 5500,
       "station": "Saturn Ascending",
-      "demand": 63429,
+      "demand": 63559,
       "marketId": 4374632451,
-      "marketUpdated": "2026-12-19T10:18:28Z"
+      "marketUpdated": "2026-12-20T02:46:42Z"
     },
     "Low Temperature Diamonds": {
       "price": 176602,
@@ -475,9 +475,9 @@
     "Magnetic Emitter Coil": {
       "price": 1697,
       "station": "Saturn Ascending",
-      "demand": 11073,
+      "demand": 11096,
       "marketId": 4374632451,
-      "marketUpdated": "2026-12-19T10:18:28Z"
+      "marketUpdated": "2026-12-20T02:46:42Z"
     },
     "Medical Diagnostic Equipment": {
       "price": 3462,
@@ -517,9 +517,9 @@
     "Micro-weave Cooling Hoses": {
       "price": 1776,
       "station": "Saturn Ascending",
-      "demand": 173125,
+      "demand": 173484,
       "marketId": 4374632451,
-      "marketUpdated": "2026-12-19T10:18:28Z"
+      "marketUpdated": "2026-12-20T02:46:42Z"
     },
     "Microbial Furnaces": {
       "price": 669,
@@ -552,9 +552,9 @@
     "Modular Terminals": {
       "price": 2379,
       "station": "Saturn Ascending",
-      "demand": 7792,
+      "demand": 7809,
       "marketId": 4374632451,
-      "marketUpdated": "2026-12-19T10:18:28Z"
+      "marketUpdated": "2026-12-20T02:46:42Z"
     },
     "Moissanite": {
       "price": 72366,
@@ -580,9 +580,9 @@
     "Nanobreakers": {
       "price": 2261,
       "station": "Saturn Ascending",
-      "demand": 60421,
+      "demand": 60545,
       "marketId": 4374632451,
-      "marketUpdated": "2026-12-19T10:18:28Z"
+      "marketUpdated": "2026-12-20T02:46:42Z"
     },
     "Natural Fabrics": {
       "price": 1148,
@@ -594,9 +594,9 @@
     "Neofabric Insulation": {
       "price": 5839,
       "station": "Saturn Ascending",
-      "demand": 39735,
+      "demand": 39817,
       "marketId": 4374632451,
-      "marketUpdated": "2026-12-19T10:18:28Z"
+      "marketUpdated": "2026-12-20T02:46:42Z"
     },
     "Nerve Agents": {
       "price": 13946,
@@ -608,9 +608,9 @@
     "Occupied Escape Pod": {
       "price": 30333,
       "station": "Saturn Ascending",
-      "demand": 5255,
+      "demand": 5267,
       "marketId": 4374632451,
-      "marketUpdated": "2026-12-19T10:18:28Z"
+      "marketUpdated": "2026-12-20T02:46:42Z"
     },
     "Olivine": {
       "price": 47906,
@@ -650,9 +650,9 @@
     "Personal Effects": {
       "price": 9542,
       "station": "Saturn Ascending",
-      "demand": 5255,
+      "demand": 5267,
       "marketId": 4374632451,
-      "marketUpdated": "2026-12-19T10:18:28Z"
+      "marketUpdated": "2026-12-20T02:46:42Z"
     },
     "Pesticides": {
       "price": 748,
@@ -678,16 +678,16 @@
     "Power Converter": {
       "price": 1776,
       "station": "Saturn Ascending",
-      "demand": 10458,
+      "demand": 10479,
       "marketId": 4374632451,
-      "marketUpdated": "2026-12-19T10:18:28Z"
+      "marketUpdated": "2026-12-20T02:46:42Z"
     },
     "Praseodymium": {
       "price": 8425,
       "station": "Saturn Ascending",
-      "demand": 118539,
+      "demand": 118785,
       "marketId": 4374632451,
-      "marketUpdated": "2026-12-19T10:18:28Z"
+      "marketUpdated": "2026-12-20T02:46:42Z"
     },
     "Progenitor Cells": {
       "price": 7446,
@@ -713,9 +713,9 @@
     "Radiation Baffle": {
       "price": 2151,
       "station": "Saturn Ascending",
-      "demand": 40189,
+      "demand": 40272,
       "marketId": 4374632451,
-      "marketUpdated": "2026-12-19T10:18:28Z"
+      "marketUpdated": "2026-12-20T02:46:42Z"
     },
     "Rhodplumsite": {
       "price": 258695,
@@ -825,9 +825,9 @@
     "Telemetry Suite": {
       "price": 3099,
       "station": "Saturn Ascending",
-      "demand": 44928,
+      "demand": 45021,
       "marketId": 4374632451,
-      "marketUpdated": "2026-12-19T10:18:28Z"
+      "marketUpdated": "2026-12-20T02:46:42Z"
     },
     "Thallium": {
       "price": 4390,
@@ -874,9 +874,9 @@
     "Unoccupied Escape Pod": {
       "price": 4103,
       "station": "Saturn Ascending",
-      "demand": 5197,
+      "demand": 5209,
       "marketId": 4374632451,
-      "marketUpdated": "2026-12-19T10:18:28Z"
+      "marketUpdated": "2026-12-20T02:46:42Z"
     },
     "Uranium": {
       "price": 7919,
@@ -916,9 +916,9 @@
     "Wreckage Components": {
       "price": 8965,
       "station": "Saturn Ascending",
-      "demand": 8349,
+      "demand": 8366,
       "marketId": 4374632451,
-      "marketUpdated": "2026-12-19T10:18:28Z"
+      "marketUpdated": "2026-12-20T02:46:42Z"
     },
     "Advanced Catalysers": {
       "price": 3462,
@@ -1056,9 +1056,9 @@
     "Resonating Separators": {
       "price": 6571,
       "station": "Gao Base",
-      "demand": 1790118,
+      "demand": 1798297,
       "marketId": 4375494403,
-      "marketUpdated": "2026-12-18T22:14:32Z"
+      "marketUpdated": "2026-12-20T01:56:15Z"
     },
     "Rutile": {
       "price": 5008,
@@ -1133,37 +1133,37 @@
     "Ion Distributor": {
       "price": 2783,
       "station": "Gao Base",
-      "demand": 55922,
+      "demand": 56178,
       "marketId": 4375494403,
-      "marketUpdated": "2026-12-18T22:14:32Z"
+      "marketUpdated": "2026-12-20T01:56:15Z"
     },
     "Muon Imager": {
       "price": 6916,
       "station": "Gao Base",
-      "demand": 82331,
+      "demand": 82707,
       "marketId": 4375494403,
-      "marketUpdated": "2026-12-18T22:14:32Z"
+      "marketUpdated": "2026-12-20T01:56:15Z"
     },
     "Power Transfer Bus": {
       "price": 2639,
       "station": "Gao Base",
-      "demand": 33424,
+      "demand": 33577,
       "marketId": 4375494403,
-      "marketUpdated": "2026-12-18T22:14:32Z"
+      "marketUpdated": "2026-12-20T01:56:15Z"
     },
     "Reinforced Mounting Plate": {
       "price": 2936,
       "station": "Gao Base",
-      "demand": 78726,
+      "demand": 79086,
       "marketId": 4375494403,
-      "marketUpdated": "2026-12-18T22:14:32Z"
+      "marketUpdated": "2026-12-20T01:56:15Z"
     },
     "Structural Regulators": {
       "price": 2299,
       "station": "Gao Base",
-      "demand": 27774,
+      "demand": 27900,
       "marketId": 4375494403,
-      "marketUpdated": "2026-12-18T22:14:32Z"
+      "marketUpdated": "2026-12-20T01:56:15Z"
     }
   },
   "markets": {
@@ -1199,16 +1199,16 @@
       {
         "price": 1680,
         "station": "Saturn Ascending",
-        "demand": 99412,
+        "demand": 99617,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 1642,
         "station": "Gao Base",
-        "demand": 454917,
+        "demand": 457070,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       }
     ],
     "Agri-Medicines": [
@@ -1222,9 +1222,9 @@
       {
         "price": 1525,
         "station": "Saturn Ascending",
-        "demand": 48801,
+        "demand": 48902,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 1497,
@@ -1250,9 +1250,9 @@
       {
         "price": 1355,
         "station": "Gao Base",
-        "demand": 117958,
+        "demand": 118497,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 1223,
@@ -1264,11 +1264,11 @@
     ],
     "Agronomic Treatment": [
       {
-        "price": 3397,
+        "price": 3398,
         "station": "Saturn Ascending",
-        "demand": 4422,
+        "demand": 4432,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 3240,
@@ -1303,9 +1303,9 @@
       {
         "price": 209603,
         "station": "Gao Base",
-        "demand": 24431,
+        "demand": 24541,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 209603,
@@ -1347,7 +1347,7 @@
         "station": "Saturn Ascending",
         "demand": 594,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       }
     ],
     "Algae": [
@@ -1368,16 +1368,16 @@
       {
         "price": 568,
         "station": "Gao Base",
-        "demand": 2184448,
+        "demand": 2194785,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 550,
         "station": "Saturn Ascending",
-        "demand": 485652,
+        "demand": 486659,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       }
     ],
     "Aluminium": [
@@ -1391,9 +1391,9 @@
       {
         "price": 3077,
         "station": "Saturn Ascending",
-        "demand": 175949,
+        "demand": 176314,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 3003,
@@ -1449,16 +1449,16 @@
       {
         "price": 738,
         "station": "Gao Base",
-        "demand": 361737,
+        "demand": 363390,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 719,
         "station": "Saturn Ascending",
-        "demand": 377277,
+        "demand": 378060,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 700,
@@ -1542,9 +1542,9 @@
       {
         "price": 679,
         "station": "Saturn Ascending",
-        "demand": 167315,
+        "demand": 167662,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 442,
@@ -1579,9 +1579,9 @@
       {
         "price": 7446,
         "station": "Gao Base",
-        "demand": 12780,
+        "demand": 12839,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 7446,
@@ -1607,9 +1607,9 @@
       {
         "price": 7446,
         "station": "Saturn Ascending",
-        "demand": 2667,
+        "demand": 2672,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 7446,
@@ -1658,16 +1658,16 @@
       {
         "price": 4112,
         "station": "Gao Base",
-        "demand": 146466,
+        "demand": 147135,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 4111,
         "station": "Saturn Ascending",
-        "demand": 30369,
+        "demand": 30432,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       }
     ],
     "Bastnasite": [
@@ -1709,9 +1709,9 @@
       {
         "price": 66941,
         "station": "Gao Base",
-        "demand": 372409,
+        "demand": 374110,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 66941,
@@ -1730,9 +1730,9 @@
       {
         "price": 66941,
         "station": "Saturn Ascending",
-        "demand": 5651,
+        "demand": 5662,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 66941,
@@ -1774,9 +1774,9 @@
       {
         "price": 7400,
         "station": "Saturn Ascending",
-        "demand": 44938,
+        "demand": 45030,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       }
     ],
     "Beer": [
@@ -1811,16 +1811,16 @@
       {
         "price": 631,
         "station": "Saturn Ascending",
-        "demand": 358743,
+        "demand": 359489,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 630,
         "station": "Gao Base",
-        "demand": 1736631,
+        "demand": 1744850,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 572,
@@ -1869,9 +1869,9 @@
       {
         "price": 144176,
         "station": "Gao Base",
-        "demand": 24431,
+        "demand": 24541,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 144176,
@@ -1913,7 +1913,7 @@
         "station": "Saturn Ascending",
         "demand": 594,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       }
     ],
     "Beryllium": [
@@ -1934,9 +1934,9 @@
       {
         "price": 42118,
         "station": "Saturn Ascending",
-        "demand": 105071,
+        "demand": 105288,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 42098,
@@ -1992,16 +1992,16 @@
       {
         "price": 1486,
         "station": "Saturn Ascending",
-        "demand": 671376,
+        "demand": 672768,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 1464,
         "station": "Gao Base",
-        "demand": 3218607,
+        "demand": 3233313,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 1403,
@@ -2064,9 +2064,9 @@
       {
         "price": 2920,
         "station": "Saturn Ascending",
-        "demand": 48427,
+        "demand": 48529,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 2896,
@@ -2108,9 +2108,9 @@
       {
         "price": 31039,
         "station": "Saturn Ascending",
-        "demand": 5255,
+        "demand": 5267,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 31039,
@@ -2173,9 +2173,9 @@
       {
         "price": 625,
         "station": "Saturn Ascending",
-        "demand": 2225,
+        "demand": 2230,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 625,
@@ -2187,9 +2187,9 @@
       {
         "price": 624,
         "station": "Gao Base",
-        "demand": 6208,
+        "demand": 6237,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 623,
@@ -2231,9 +2231,9 @@
       {
         "price": 29983,
         "station": "Gao Base",
-        "demand": 158574,
+        "demand": 159299,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 29983,
@@ -2259,9 +2259,9 @@
       {
         "price": 29983,
         "station": "Saturn Ascending",
-        "demand": 33081,
+        "demand": 33150,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 29983,
@@ -2317,9 +2317,9 @@
       {
         "price": 6583,
         "station": "Saturn Ascending",
-        "demand": 66931,
+        "demand": 67070,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 6583,
@@ -2410,9 +2410,9 @@
       {
         "price": 661,
         "station": "Saturn Ascending",
-        "demand": 702865,
+        "demand": 704323,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 658,
@@ -2475,9 +2475,9 @@
       {
         "price": 610,
         "station": "Saturn Ascending",
-        "demand": 7433,
+        "demand": 7449,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 610,
@@ -2596,16 +2596,16 @@
       {
         "price": 777,
         "station": "Gao Base",
-        "demand": 1250045,
+        "demand": 1255962,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 677,
         "station": "Saturn Ascending",
-        "demand": 287268,
+        "demand": 287863,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       }
     ],
     "Coffee": [
@@ -2633,9 +2633,9 @@
       {
         "price": 1730,
         "station": "Gao Base",
-        "demand": 98423,
+        "demand": 98890,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 1692,
@@ -2647,9 +2647,9 @@
       {
         "price": 1658,
         "station": "Saturn Ascending",
-        "demand": 22383,
+        "demand": 22429,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 1457,
@@ -2670,9 +2670,9 @@
       {
         "price": 3218,
         "station": "Saturn Ascending",
-        "demand": 23368,
+        "demand": 23418,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       }
     ],
     "Computer Components": [
@@ -2728,9 +2728,9 @@
       {
         "price": 1000,
         "station": "Saturn Ascending",
-        "demand": 88186,
+        "demand": 88370,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 992,
@@ -2742,9 +2742,9 @@
       {
         "price": 896,
         "station": "Gao Base",
-        "demand": 395483,
+        "demand": 397354,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       }
     ],
     "Conductive Fabrics": [
@@ -2779,9 +2779,9 @@
       {
         "price": 953,
         "station": "Saturn Ascending",
-        "demand": 453947,
+        "demand": 454889,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 951,
@@ -2823,9 +2823,9 @@
       {
         "price": 7233,
         "station": "Gao Base",
-        "demand": 206066,
+        "demand": 207041,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 7179,
@@ -2837,9 +2837,9 @@
       {
         "price": 7098,
         "station": "Saturn Ascending",
-        "demand": 45281,
+        "demand": 45374,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 6561,
@@ -2867,9 +2867,9 @@
       {
         "price": 959,
         "station": "Saturn Ascending",
-        "demand": 817732,
+        "demand": 819428,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 954,
@@ -2939,9 +2939,9 @@
       {
         "price": 2654,
         "station": "Saturn Ascending",
-        "demand": 99036,
+        "demand": 99242,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 2601,
@@ -3004,9 +3004,9 @@
       {
         "price": 14130,
         "station": "Saturn Ascending",
-        "demand": 199393,
+        "demand": 199806,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 14130,
@@ -3048,9 +3048,9 @@
       {
         "price": 16903,
         "station": "Saturn Ascending",
-        "demand": 5194,
+        "demand": 5205,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 16903,
@@ -3120,9 +3120,9 @@
       {
         "price": 34584,
         "station": "Gao Base",
-        "demand": 372409,
+        "demand": 374110,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 34584,
@@ -3141,9 +3141,9 @@
       {
         "price": 34584,
         "station": "Saturn Ascending",
-        "demand": 5651,
+        "demand": 5662,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 34584,
@@ -3206,9 +3206,9 @@
       {
         "price": 101134,
         "station": "Gao Base",
-        "demand": 372409,
+        "demand": 374110,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 101134,
@@ -3227,9 +3227,9 @@
       {
         "price": 101134,
         "station": "Saturn Ascending",
-        "demand": 5651,
+        "demand": 5662,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 101134,
@@ -3299,16 +3299,16 @@
       {
         "price": 1000,
         "station": "Saturn Ascending",
-        "demand": 85773,
+        "demand": 85951,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 996,
         "station": "Gao Base",
-        "demand": 368032,
+        "demand": 369772,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 527,
@@ -3343,9 +3343,9 @@
       {
         "price": 2783,
         "station": "Saturn Ascending",
-        "demand": 47572,
+        "demand": 47670,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 2783,
@@ -3401,16 +3401,16 @@
       {
         "price": 3099,
         "station": "Gao Base",
-        "demand": 38013,
+        "demand": 38186,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 3099,
         "station": "Saturn Ascending",
-        "demand": 33697,
+        "demand": 33766,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 3099,
@@ -3487,9 +3487,9 @@
       {
         "price": 2261,
         "station": "Gao Base",
-        "demand": 38339,
+        "demand": 38514,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 2261,
@@ -3515,9 +3515,9 @@
       {
         "price": 2261,
         "station": "Saturn Ascending",
-        "demand": 7998,
+        "demand": 8014,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 2261,
@@ -3566,9 +3566,9 @@
       {
         "price": 770,
         "station": "Saturn Ascending",
-        "demand": 195735,
+        "demand": 196142,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 758,
@@ -3603,9 +3603,9 @@
       {
         "price": 890,
         "station": "Gao Base",
-        "demand": 1099574,
+        "demand": 1104777,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 890,
@@ -3652,9 +3652,9 @@
       {
         "price": 861,
         "station": "Saturn Ascending",
-        "demand": 242507,
+        "demand": 243011,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       }
     ],
     "Fruit and Vegetables": [
@@ -3668,16 +3668,16 @@
       {
         "price": 694,
         "station": "Saturn Ascending",
-        "demand": 80038,
+        "demand": 80205,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 687,
         "station": "Gao Base",
-        "demand": 355041,
+        "demand": 356723,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       }
     ],
     "Gallium": [
@@ -3691,9 +3691,9 @@
       {
         "price": 26600,
         "station": "Saturn Ascending",
-        "demand": 77634,
+        "demand": 77796,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 26505,
@@ -3798,9 +3798,9 @@
       {
         "price": 7407,
         "station": "Saturn Ascending",
-        "demand": 18956,
+        "demand": 18995,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 7407,
@@ -3849,16 +3849,16 @@
       {
         "price": 647,
         "station": "Gao Base",
-        "demand": 2369500,
+        "demand": 2380712,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 472,
         "station": "Saturn Ascending",
-        "demand": 511149,
+        "demand": 512211,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 450,
@@ -3893,9 +3893,9 @@
       {
         "price": 189989,
         "station": "Gao Base",
-        "demand": 24431,
+        "demand": 24541,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 189989,
@@ -3937,7 +3937,7 @@
         "station": "Saturn Ascending",
         "demand": 594,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       }
     ],
     "H.E. Suits": [
@@ -4000,16 +4000,16 @@
       {
         "price": 741,
         "station": "Saturn Ascending",
-        "demand": 1445410,
+        "demand": 1448408,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 740,
         "station": "Gao Base",
-        "demand": 6274697,
+        "demand": 6303367,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 729,
@@ -4051,9 +4051,9 @@
       {
         "price": 1984,
         "station": "Saturn Ascending",
-        "demand": 44154,
+        "demand": 44246,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 1766,
@@ -4088,16 +4088,16 @@
       {
         "price": 7446,
         "station": "Gao Base",
-        "demand": 22719,
+        "demand": 22823,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 7446,
         "station": "Saturn Ascending",
-        "demand": 20142,
+        "demand": 20182,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 7446,
@@ -4174,9 +4174,9 @@
       {
         "price": 2504,
         "station": "Gao Base",
-        "demand": 35390,
+        "demand": 35552,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 2504,
@@ -4202,9 +4202,9 @@
       {
         "price": 2504,
         "station": "Saturn Ascending",
-        "demand": 7383,
+        "demand": 7398,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 2504,
@@ -4260,9 +4260,9 @@
       {
         "price": 81295,
         "station": "Gao Base",
-        "demand": 44123,
+        "demand": 44325,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 81295,
@@ -4274,9 +4274,9 @@
       {
         "price": 81295,
         "station": "Saturn Ascending",
-        "demand": 799,
+        "demand": 800,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       }
     ],
     "Helium-3": [
@@ -4304,9 +4304,9 @@
       {
         "price": 76079,
         "station": "Gao Base",
-        "demand": 44123,
+        "demand": 44325,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 76079,
@@ -4318,18 +4318,18 @@
       {
         "price": 76079,
         "station": "Saturn Ascending",
-        "demand": 799,
+        "demand": 800,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       }
     ],
     "Hostages": [
       {
         "price": 34584,
         "station": "Saturn Ascending",
-        "demand": 4304,
+        "demand": 4314,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 34584,
@@ -4357,9 +4357,9 @@
       {
         "price": 2967,
         "station": "Gao Base",
-        "demand": 8875549,
+        "demand": 8916096,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 2967,
@@ -4399,9 +4399,9 @@
       {
         "price": 2967,
         "station": "Saturn Ascending",
-        "demand": 359143,
+        "demand": 359887,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 2967,
@@ -4476,11 +4476,11 @@
         "marketUpdated": "2026-12-18T18:44:41Z"
       },
       {
-        "price": 24749,
+        "price": 24750,
         "station": "Saturn Ascending",
-        "demand": 38517,
+        "demand": 38598,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 24617,
@@ -4515,9 +4515,9 @@
       {
         "price": 11525,
         "station": "Gao Base",
-        "demand": 372006,
+        "demand": 373706,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 11525,
@@ -4543,9 +4543,9 @@
       {
         "price": 11521,
         "station": "Saturn Ascending",
-        "demand": 41648,
+        "demand": 41735,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 11520,
@@ -4608,16 +4608,16 @@
       {
         "price": 149332,
         "station": "Gao Base",
-        "demand": 291157,
+        "demand": 292486,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 149332,
         "station": "Saturn Ascending",
-        "demand": 60739,
+        "demand": 60865,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 149332,
@@ -4680,9 +4680,9 @@
       {
         "price": 41559,
         "station": "Gao Base",
-        "demand": 95560,
+        "demand": 95997,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 41559,
@@ -4715,9 +4715,9 @@
       {
         "price": 41559,
         "station": "Saturn Ascending",
-        "demand": 19935,
+        "demand": 19977,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 41559,
@@ -4759,9 +4759,9 @@
       {
         "price": 5455,
         "station": "Gao Base",
-        "demand": 171039,
+        "demand": 171821,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 5368,
@@ -4773,9 +4773,9 @@
       {
         "price": 5300,
         "station": "Saturn Ascending",
-        "demand": 71355,
+        "demand": 71503,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 5274,
@@ -4831,9 +4831,9 @@
       {
         "price": 9542,
         "station": "Saturn Ascending",
-        "demand": 59815,
+        "demand": 59939,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 9542,
@@ -4896,16 +4896,16 @@
       {
         "price": 641,
         "station": "Gao Base",
-        "demand": 5109207,
+        "demand": 5132551,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 616,
         "station": "Saturn Ascending",
-        "demand": 533223,
+        "demand": 534329,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 589,
@@ -4940,9 +4940,9 @@
       {
         "price": 2122,
         "station": "Saturn Ascending",
-        "demand": 371503,
+        "demand": 372274,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 2120,
@@ -5019,16 +5019,16 @@
       {
         "price": 1131,
         "station": "Saturn Ascending",
-        "demand": 17954,
+        "demand": 17989,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 1127,
         "station": "Gao Base",
-        "demand": 86788,
+        "demand": 87199,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 1088,
@@ -5063,9 +5063,9 @@
       {
         "price": 2258,
         "station": "Saturn Ascending",
-        "demand": 773710,
+        "demand": 775315,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 2232,
@@ -5107,9 +5107,9 @@
       {
         "price": 5500,
         "station": "Gao Base",
-        "demand": 1273179,
+        "demand": 1278995,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 5500,
@@ -5142,9 +5142,9 @@
       {
         "price": 5500,
         "station": "Saturn Ascending",
-        "demand": 63429,
+        "demand": 63559,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 5500,
@@ -5221,9 +5221,9 @@
       {
         "price": 98112,
         "station": "Gao Base",
-        "demand": 26863,
+        "demand": 26984,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 98112,
@@ -5242,9 +5242,9 @@
       {
         "price": 98112,
         "station": "Saturn Ascending",
-        "demand": 2700,
+        "demand": 2705,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 98112,
@@ -5300,9 +5300,9 @@
       {
         "price": 32387,
         "station": "Gao Base",
-        "demand": 372409,
+        "demand": 374110,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 32387,
@@ -5321,9 +5321,9 @@
       {
         "price": 32387,
         "station": "Saturn Ascending",
-        "demand": 5651,
+        "demand": 5662,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 32387,
@@ -5372,9 +5372,9 @@
       {
         "price": 1697,
         "station": "Gao Base",
-        "demand": 53085,
+        "demand": 53328,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 1697,
@@ -5400,9 +5400,9 @@
       {
         "price": 1697,
         "station": "Saturn Ascending",
-        "demand": 11073,
+        "demand": 11096,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 1697,
@@ -5444,9 +5444,9 @@
       {
         "price": 3393,
         "station": "Saturn Ascending",
-        "demand": 66343,
+        "demand": 66480,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 3382,
@@ -5458,9 +5458,9 @@
       {
         "price": 3236,
         "station": "Gao Base",
-        "demand": 34515,
+        "demand": 34672,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       }
     ],
     "Meta-Alloys": [
@@ -5495,16 +5495,16 @@
       {
         "price": 194599,
         "station": "Gao Base",
-        "demand": 30147,
+        "demand": 30285,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 194599,
         "station": "Saturn Ascending",
-        "demand": 20506,
+        "demand": 20548,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 194599,
@@ -5574,9 +5574,9 @@
       {
         "price": 1507,
         "station": "Gao Base",
-        "demand": 1801976,
+        "demand": 1810208,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 1507,
@@ -5616,9 +5616,9 @@
       {
         "price": 1507,
         "station": "Saturn Ascending",
-        "demand": 41009,
+        "demand": 41094,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 1507,
@@ -5674,9 +5674,9 @@
       {
         "price": 2379,
         "station": "Gao Base",
-        "demand": 491448,
+        "demand": 493694,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 2379,
@@ -5702,9 +5702,9 @@
       {
         "price": 2379,
         "station": "Saturn Ascending",
-        "demand": 102522,
+        "demand": 102734,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 2379,
@@ -5739,16 +5739,16 @@
       {
         "price": 6096,
         "station": "Saturn Ascending",
-        "demand": 31715,
+        "demand": 31781,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 6040,
         "station": "Gao Base",
-        "demand": 61165,
+        "demand": 61444,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 6028,
@@ -5776,9 +5776,9 @@
       {
         "price": 1776,
         "station": "Gao Base",
-        "demand": 1749051,
+        "demand": 1757043,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 1776,
@@ -5804,9 +5804,9 @@
       {
         "price": 1776,
         "station": "Saturn Ascending",
-        "demand": 173125,
+        "demand": 173484,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 1776,
@@ -5869,9 +5869,9 @@
       {
         "price": 579,
         "station": "Gao Base",
-        "demand": 1844182,
+        "demand": 1852608,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 516,
@@ -5890,9 +5890,9 @@
       {
         "price": 468,
         "station": "Saturn Ascending",
-        "demand": 27978,
+        "demand": 28035,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       }
     ],
     "Military Grade Fabrics": [
@@ -5934,9 +5934,9 @@
       {
         "price": 1060,
         "station": "Saturn Ascending",
-        "demand": 18755,
+        "demand": 18794,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 995,
@@ -5985,16 +5985,16 @@
       {
         "price": 1059,
         "station": "Gao Base",
-        "demand": 4851011,
+        "demand": 4873176,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 955,
         "station": "Saturn Ascending",
-        "demand": 202377,
+        "demand": 202797,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 783,
@@ -6022,9 +6022,9 @@
       {
         "price": 632,
         "station": "Saturn Ascending",
-        "demand": 88488,
+        "demand": 88671,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 480,
@@ -6066,9 +6066,9 @@
       {
         "price": 2379,
         "station": "Gao Base",
-        "demand": 37356,
+        "demand": 37527,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 2379,
@@ -6094,9 +6094,9 @@
       {
         "price": 2379,
         "station": "Saturn Ascending",
-        "demand": 7792,
+        "demand": 7809,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 2379,
@@ -6166,9 +6166,9 @@
       {
         "price": 24122,
         "station": "Gao Base",
-        "demand": 195706,
+        "demand": 196600,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 24122,
@@ -6201,9 +6201,9 @@
       {
         "price": 24122,
         "station": "Saturn Ascending",
-        "demand": 40827,
+        "demand": 40911,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 24122,
@@ -6259,9 +6259,9 @@
       {
         "price": 196932,
         "station": "Gao Base",
-        "demand": 13603,
+        "demand": 13666,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 196932,
@@ -6294,9 +6294,9 @@
       {
         "price": 196932,
         "station": "Saturn Ascending",
-        "demand": 1028,
+        "demand": 1029,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 196932,
@@ -6324,9 +6324,9 @@
       {
         "price": 191307,
         "station": "Gao Base",
-        "demand": 24431,
+        "demand": 24541,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 191307,
@@ -6368,7 +6368,7 @@
         "station": "Saturn Ascending",
         "demand": 594,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       }
     ],
     "Nanobreakers": [
@@ -6396,16 +6396,16 @@
       {
         "price": 2261,
         "station": "Gao Base",
-        "demand": 68155,
+        "demand": 68466,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 2261,
         "station": "Saturn Ascending",
-        "demand": 60421,
+        "demand": 60545,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 2261,
@@ -6482,16 +6482,16 @@
       {
         "price": 890,
         "station": "Gao Base",
-        "demand": 9162036,
+        "demand": 9203899,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 890,
         "station": "Saturn Ascending",
-        "demand": 1911127,
+        "demand": 1915089,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 836,
@@ -6533,9 +6533,9 @@
       {
         "price": 5839,
         "station": "Gao Base",
-        "demand": 93931,
+        "demand": 94359,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 5839,
@@ -6547,9 +6547,9 @@
       {
         "price": 5839,
         "station": "Saturn Ascending",
-        "demand": 39735,
+        "demand": 39817,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 5839,
@@ -6617,20 +6617,20 @@
         "marketUpdated": "2026-12-05T10:44:38Z"
       },
       {
-        "price": 13912,
+        "price": 13916,
         "station": "Saturn Ascending",
-        "demand": 2496,
+        "demand": 2507,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       }
     ],
     "Occupied Escape Pod": [
       {
         "price": 30333,
         "station": "Saturn Ascending",
-        "demand": 5255,
+        "demand": 5267,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 30333,
@@ -6700,9 +6700,9 @@
       {
         "price": 26615,
         "station": "Gao Base",
-        "demand": 372409,
+        "demand": 374110,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 26615,
@@ -6721,9 +6721,9 @@
       {
         "price": 26615,
         "station": "Saturn Ascending",
-        "demand": 5651,
+        "demand": 5662,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 26615,
@@ -6779,9 +6779,9 @@
       {
         "price": 40431,
         "station": "Gao Base",
-        "demand": 654175,
+        "demand": 657162,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 40431,
@@ -6793,9 +6793,9 @@
       {
         "price": 40431,
         "station": "Saturn Ascending",
-        "demand": 153054,
+        "demand": 153370,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 40431,
@@ -6851,9 +6851,9 @@
       {
         "price": 49679,
         "station": "Gao Base",
-        "demand": 35436,
+        "demand": 35599,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 49679,
@@ -6893,9 +6893,9 @@
       {
         "price": 49679,
         "station": "Saturn Ascending",
-        "demand": 2701,
+        "demand": 2708,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 49679,
@@ -6930,9 +6930,9 @@
       {
         "price": 7428,
         "station": "Saturn Ascending",
-        "demand": 49739,
+        "demand": 49842,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 7263,
@@ -6944,9 +6944,9 @@
       {
         "price": 6985,
         "station": "Gao Base",
-        "demand": 142504,
+        "demand": 143178,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 6967,
@@ -6995,9 +6995,9 @@
       {
         "price": 149332,
         "station": "Gao Base",
-        "demand": 372409,
+        "demand": 374110,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 149332,
@@ -7016,9 +7016,9 @@
       {
         "price": 149332,
         "station": "Saturn Ascending",
-        "demand": 5651,
+        "demand": 5662,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 149332,
@@ -7046,9 +7046,9 @@
       {
         "price": 9542,
         "station": "Saturn Ascending",
-        "demand": 5255,
+        "demand": 5267,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 9542,
@@ -7097,9 +7097,9 @@
       {
         "price": 699,
         "station": "Saturn Ascending",
-        "demand": 20915,
+        "demand": 20958,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 614,
@@ -7162,9 +7162,9 @@
       {
         "price": 55291,
         "station": "Gao Base",
-        "demand": 151914,
+        "demand": 152608,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 55291,
@@ -7190,9 +7190,9 @@
       {
         "price": 55291,
         "station": "Saturn Ascending",
-        "demand": 31693,
+        "demand": 31758,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 55291,
@@ -7234,9 +7234,9 @@
       {
         "price": 620,
         "station": "Saturn Ascending",
-        "demand": 1155724,
+        "demand": 1158121,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 603,
@@ -7299,9 +7299,9 @@
       {
         "price": 1776,
         "station": "Gao Base",
-        "demand": 50136,
+        "demand": 50365,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 1776,
@@ -7327,9 +7327,9 @@
       {
         "price": 1776,
         "station": "Saturn Ascending",
-        "demand": 10458,
+        "demand": 10479,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 1776,
@@ -7385,9 +7385,9 @@
       {
         "price": 8425,
         "station": "Gao Base",
-        "demand": 568224,
+        "demand": 570820,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 8425,
@@ -7399,9 +7399,9 @@
       {
         "price": 8425,
         "station": "Saturn Ascending",
-        "demand": 118539,
+        "demand": 118785,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 8425,
@@ -7464,9 +7464,9 @@
       {
         "price": 7397,
         "station": "Saturn Ascending",
-        "demand": 17855,
+        "demand": 17894,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 6561,
@@ -7522,9 +7522,9 @@
       {
         "price": 13650,
         "station": "Saturn Ascending",
-        "demand": 341919,
+        "demand": 342628,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 13650,
@@ -7608,9 +7608,9 @@
       {
         "price": 39443,
         "station": "Gao Base",
-        "demand": 372409,
+        "demand": 374110,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 39443,
@@ -7629,9 +7629,9 @@
       {
         "price": 39443,
         "station": "Saturn Ascending",
-        "demand": 5651,
+        "demand": 5662,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 39443,
@@ -7659,9 +7659,9 @@
       {
         "price": 2151,
         "station": "Saturn Ascending",
-        "demand": 40189,
+        "demand": 40272,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 2151,
@@ -7687,9 +7687,9 @@
       {
         "price": 2151,
         "station": "Gao Base",
-        "demand": 13764,
+        "demand": 13826,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 2151,
@@ -7759,9 +7759,9 @@
       {
         "price": 172464,
         "station": "Gao Base",
-        "demand": 20908,
+        "demand": 21003,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 172464,
@@ -7808,9 +7808,9 @@
       {
         "price": 172464,
         "station": "Saturn Ascending",
-        "demand": 731,
+        "demand": 732,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       }
     ],
     "Robotics": [
@@ -7831,16 +7831,16 @@
       {
         "price": 2314,
         "station": "Saturn Ascending",
-        "demand": 79455,
+        "demand": 79619,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 2301,
         "station": "Gao Base",
-        "demand": 383528,
+        "demand": 385280,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 2201,
@@ -7889,9 +7889,9 @@
       {
         "price": 82916,
         "station": "Gao Base",
-        "demand": 372409,
+        "demand": 374110,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 82916,
@@ -7910,9 +7910,9 @@
       {
         "price": 82916,
         "station": "Saturn Ascending",
-        "demand": 5651,
+        "demand": 5662,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 82916,
@@ -7975,16 +7975,16 @@
       {
         "price": 25468,
         "station": "Gao Base",
-        "demand": 361598,
+        "demand": 363250,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 25468,
         "station": "Saturn Ascending",
-        "demand": 75433,
+        "demand": 75591,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 25468,
@@ -8061,9 +8061,9 @@
       {
         "price": 93955,
         "station": "Gao Base",
-        "demand": 372409,
+        "demand": 374110,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 93955,
@@ -8082,9 +8082,9 @@
       {
         "price": 93955,
         "station": "Saturn Ascending",
-        "demand": 5651,
+        "demand": 5662,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 93955,
@@ -8140,9 +8140,9 @@
       {
         "price": 1399,
         "station": "Saturn Ascending",
-        "demand": 139493,
+        "demand": 139782,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 1387,
@@ -8184,9 +8184,9 @@
       {
         "price": 166524,
         "station": "Gao Base",
-        "demand": 24431,
+        "demand": 24541,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 166524,
@@ -8228,7 +8228,7 @@
         "station": "Saturn Ascending",
         "demand": 594,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       }
     ],
     "Steel": [
@@ -8242,9 +8242,9 @@
       {
         "price": 4836,
         "station": "Saturn Ascending",
-        "demand": 141293,
+        "demand": 141585,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 4763,
@@ -8300,9 +8300,9 @@
       {
         "price": 7400,
         "station": "Saturn Ascending",
-        "demand": 131548,
+        "demand": 131821,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 7352,
@@ -8351,9 +8351,9 @@
       {
         "price": 635,
         "station": "Saturn Ascending",
-        "demand": 960132,
+        "demand": 962125,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 630,
@@ -8416,16 +8416,16 @@
       {
         "price": 588,
         "station": "Gao Base",
-        "demand": 220602,
+        "demand": 221646,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 586,
         "station": "Saturn Ascending",
-        "demand": 44893,
+        "demand": 44987,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 252,
@@ -8474,9 +8474,9 @@
       {
         "price": 7427,
         "station": "Saturn Ascending",
-        "demand": 4578,
+        "demand": 4587,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 7405,
@@ -8525,9 +8525,9 @@
       {
         "price": 51207,
         "station": "Gao Base",
-        "demand": 95560,
+        "demand": 95997,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 51207,
@@ -8560,9 +8560,9 @@
       {
         "price": 51207,
         "station": "Saturn Ascending",
-        "demand": 19935,
+        "demand": 19977,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 51207,
@@ -8632,9 +8632,9 @@
       {
         "price": 14796,
         "station": "Saturn Ascending",
-        "demand": 110457,
+        "demand": 110686,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 14796,
@@ -8676,16 +8676,16 @@
       {
         "price": 1975,
         "station": "Gao Base",
-        "demand": 357131,
+        "demand": 358819,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 1953,
         "station": "Saturn Ascending",
-        "demand": 55251,
+        "demand": 55366,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 1844,
@@ -8720,16 +8720,16 @@
       {
         "price": 3099,
         "station": "Gao Base",
-        "demand": 50680,
+        "demand": 50911,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 3099,
         "station": "Saturn Ascending",
-        "demand": 44928,
+        "demand": 45021,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 3099,
@@ -8820,9 +8820,9 @@
       {
         "price": 4336,
         "station": "Saturn Ascending",
-        "demand": 57112,
+        "demand": 57231,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 4310,
@@ -8920,9 +8920,9 @@
       {
         "price": 12277,
         "station": "Saturn Ascending",
-        "demand": 71582,
+        "demand": 71731,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 12275,
@@ -8978,9 +8978,9 @@
       {
         "price": 149332,
         "station": "Gao Base",
-        "demand": 372409,
+        "demand": 374110,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 149332,
@@ -8999,9 +8999,9 @@
       {
         "price": 149332,
         "station": "Saturn Ascending",
-        "demand": 5651,
+        "demand": 5662,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 149332,
@@ -9036,9 +9036,9 @@
       {
         "price": 5132,
         "station": "Saturn Ascending",
-        "demand": 133959,
+        "demand": 134238,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 5060,
@@ -9080,16 +9080,16 @@
       {
         "price": 5454,
         "station": "Gao Base",
-        "demand": 157157,
+        "demand": 157885,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 5454,
         "station": "Saturn Ascending",
-        "demand": 32712,
+        "demand": 32781,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 5435,
@@ -9145,9 +9145,9 @@
       {
         "price": 53548,
         "station": "Saturn Ascending",
-        "demand": 17544,
+        "demand": 17581,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 53089,
@@ -9182,9 +9182,9 @@
       {
         "price": 4103,
         "station": "Gao Base",
-        "demand": 12280,
+        "demand": 12339,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 4103,
@@ -9196,9 +9196,9 @@
       {
         "price": 4103,
         "station": "Saturn Ascending",
-        "demand": 5197,
+        "demand": 5209,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 4103,
@@ -9254,9 +9254,9 @@
       {
         "price": 7914,
         "station": "Saturn Ascending",
-        "demand": 286136,
+        "demand": 286730,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 7911,
@@ -9305,9 +9305,9 @@
       {
         "price": 132375,
         "station": "Gao Base",
-        "demand": 14258,
+        "demand": 14323,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 132375,
@@ -9347,9 +9347,9 @@
       {
         "price": 132375,
         "station": "Saturn Ascending",
-        "demand": 1233,
+        "demand": 1235,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 132375,
@@ -9398,9 +9398,9 @@
       {
         "price": 465,
         "station": "Saturn Ascending",
-        "demand": 179098,
+        "demand": 179470,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 383,
@@ -9484,9 +9484,9 @@
       {
         "price": 686,
         "station": "Saturn Ascending",
-        "demand": 121388,
+        "demand": 121641,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 300,
@@ -9535,9 +9535,9 @@
       {
         "price": 720,
         "station": "Gao Base",
-        "demand": 1829802,
+        "demand": 1838461,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 719,
@@ -9549,9 +9549,9 @@
       {
         "price": 716,
         "station": "Saturn Ascending",
-        "demand": 377991,
+        "demand": 378776,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 683,
@@ -9586,9 +9586,9 @@
       {
         "price": 8965,
         "station": "Saturn Ascending",
-        "demand": 8349,
+        "demand": 8366,
         "marketId": 4374632451,
-        "marketUpdated": "2026-12-19T10:18:28Z"
+        "marketUpdated": "2026-12-20T02:46:42Z"
       },
       {
         "price": 8965,
@@ -9637,9 +9637,9 @@
       {
         "price": 3391,
         "station": "Gao Base",
-        "demand": 3147723,
+        "demand": 3162106,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 3376,
@@ -10355,9 +10355,9 @@
       {
         "price": 4429,
         "station": "Gao Base",
-        "demand": 34396,
+        "demand": 34560,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       }
     ],
     "Power Generators": [
@@ -10399,9 +10399,9 @@
       {
         "price": 2540,
         "station": "Gao Base",
-        "demand": 481775,
+        "demand": 483977,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 2285,
@@ -10438,9 +10438,9 @@
       {
         "price": 6571,
         "station": "Gao Base",
-        "demand": 1790118,
+        "demand": 1798297,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 6518,
@@ -10642,9 +10642,9 @@
       {
         "price": 1860,
         "station": "Gao Base",
-        "demand": 393680,
+        "demand": 395544,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 1860,
@@ -10725,9 +10725,9 @@
       {
         "price": 2361,
         "station": "Gao Base",
-        "demand": 873765,
+        "demand": 877757,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       }
     ],
     "Geological Equipment": [
@@ -10831,18 +10831,18 @@
       {
         "price": 2783,
         "station": "Gao Base",
-        "demand": 55922,
+        "demand": 56178,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       }
     ],
     "Muon Imager": [
       {
         "price": 6916,
         "station": "Gao Base",
-        "demand": 82331,
+        "demand": 82707,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       }
     ],
     "Power Transfer Bus": [
@@ -10863,9 +10863,9 @@
       {
         "price": 2639,
         "station": "Gao Base",
-        "demand": 33424,
+        "demand": 33577,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       }
     ],
     "Reinforced Mounting Plate": [
@@ -10879,9 +10879,9 @@
       {
         "price": 2936,
         "station": "Gao Base",
-        "demand": 78726,
+        "demand": 79086,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       },
       {
         "price": 2936,
@@ -10895,9 +10895,9 @@
       {
         "price": 2299,
         "station": "Gao Base",
-        "demand": 27774,
+        "demand": 27900,
         "marketId": 4375494403,
-        "marketUpdated": "2026-12-18T22:14:32Z"
+        "marketUpdated": "2026-12-20T01:56:15Z"
       }
     ]
   }
