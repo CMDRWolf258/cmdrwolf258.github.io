@@ -68,7 +68,6 @@ export async function onRequestPost({request,env}){
       latitude,
       longitude,
       radiusMeters:planetRadius,
-      thresholdMeters:1000,
     });
     if(duplicate){
       phase('write.duplicate-review');

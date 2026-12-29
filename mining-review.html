@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Mining Review · Mongrels</title>
+<style>
+:root{color-scheme:dark;--bg:#08101a;--panel:#101e2c;--card:#0c1825;--line:#2a4055;--text:#e8f1fb;--muted:#a0b5c9;--accent:#70c9f7;--amber:#efba79;--green:#76dfb3;--red:#f5a6a6}
+*{box-sizing:border-box}body{margin:0;font:15px/1.55 system-ui,sans-serif;background:radial-gradient(ellipse at 80% 0,#152d44 0,transparent 55%),var(--bg);color:var(--text)}
+main{max-width:1160px;margin:auto;padding:24px clamp(14px,4vw,32px) 60px}h1,h2,h3,p{margin:0}h1{font-size:clamp(27px,5vw,42px);letter-spacing:-.9px;line-height:1.15}h2{font-size:19px}h3{font-size:15px}a{color:var(--accent)}nav{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:24px;font-size:13px}
+.hero{display:flex;justify-content:space-between;align-items:start;gap:20px;flex-wrap:wrap;margin-bottom:20px}.muted{color:var(--muted)}.access{padding:12px 16px;border:1px solid var(--line);border-radius:9px;background:var(--card);min-width:min(100%,210px)}
+.summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0}.stat{border:1px solid var(--line);border-radius:10px;background:var(--panel);padding:12px 16px}.stat strong{display:block;font-size:24px;line-height:1.25;font-variant-numeric:tabular-nums}.stat span{color:var(--muted);font-size:12px}.stat.warning strong{color:var(--amber)}
+.toolbar{display:flex;align-items:end;gap:10px;flex-wrap:wrap;padding:12px 0 16px;border-bottom:1px solid var(--line)}label{display:flex;flex-direction:column;gap:4px;color:var(--muted);font-size:12px;min-width:0}
+select,input,textarea,button{font:inherit;color:var(--text);background:#11253a;border:1px solid #38566f;border-radius:7px;padding:9px 12px;min-height:42px;max-width:100%}button{cursor:pointer;font-weight:650;white-space:normal}button:hover:not(:disabled){border-color:var(--accent);background:#1b3952}button:focus-visible,a:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:3px}button:disabled{opacity:.5;cursor:not-allowed}.priority{border-color:#599bba;color:var(--accent)}.danger{border-color:#80565b;color:var(--red)}.distinct{border-color:#458b72;color:var(--green);background:#14342d}.notice{margin:12px 0;min-height:22px;color:var(--muted);overflow-wrap:anywhere}.notice.warning{color:var(--amber)}.notice.success{color:var(--green)}
+.reports{display:grid;gap:14px}.report{border:1px solid var(--line);border-radius:12px;background:linear-gradient(135deg,#122235,#0d1825);padding:clamp(12px,2vw,20px);min-width:0}.report-head{display:flex;align-items:start;justify-content:space-between;gap:10px;flex-wrap:wrap}.report-title{overflow-wrap:anywhere}.badge{padding:3px 8px;border-radius:20px;background:#23364b;color:var(--muted);font-size:12px;white-space:normal}.badge.duplicate{background:#392b21;color:var(--amber)}.distance{margin:15px 0 10px;font-variant-numeric:tabular-nums;color:var(--amber);font-weight:700}.compare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0}.deposit{background:var(--card);padding:12px;border:1px solid var(--line);border-radius:8px;min-width:0}.deposit.incoming{border-color:#4e819a}.deposit h3{color:var(--accent);margin-bottom:8px}.deposit dl{display:grid;grid-template-columns:minmax(88px,34%) minmax(0,1fr);gap:5px 9px;margin:0;font-size:13px}.deposit dt{color:var(--muted)}.deposit dd{margin:0;overflow-wrap:anywhere}.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.actions button{flex:1 1 150px}.review-note{margin-top:10px}.review-note textarea{resize:vertical;min-height:58px}.report-meta{color:var(--muted);font-size:13px;overflow-wrap:anywhere}.empty{padding:25px;border:1px dashed var(--line);border-radius:9px}.hidden,[hidden]{display:none!important}
+@media(max-width:620px){.summary{grid-template-columns:repeat(2,minmax(0,1fr))}.summary .stat:last-child{grid-column:1/-1}.compare{grid-template-columns:1fr}.toolbar>*{flex:1 1 135px}.report-head{gap:6px}}
+</style>
+</head>
+<body><main>
+<nav><a href="/mining.html">Mining database</a><a href="/mining-admin.html">10-16 review history</a></nav>
+<header class="hero"><div><h1>Deposit Review</h1><p class="muted">All systems · Review submissions before they enter the shared archive.</p></div><div class="access" id="access" role="status">Checking Discord access…</div></header>
+<section id="workspace" hidden>
+<div class="summary"><div class="stat"><strong id="count">—</strong><span>Awaiting review</span></div><div class="stat warning"><strong id="duplicates">—</strong><span>Possible duplicates</span></div><div class="stat"><strong id="threshold">—</strong><span>New-report duplicate radius</span></div></div>
+<div class="toolbar">
+<label>System<select id="system"><option value="">All systems</option></select></label>
+<label>Report type<select id="type"><option value="">All pending</option><option value="duplicate">Possible duplicates</option><option value="other">Other reports</option></select></label>
+<button type="button" id="refresh">Refresh reviews</button>
+</div>
+<p id="notice" class="notice" role="status" aria-live="polite"></p>
+<div id="reports" class="reports"></div>
+</section>
+</main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const make=(tag,value,cls)=>{const n=document.createElement(tag);if(value!==undefined)n.textContent=String(value);if(cls)n.className=cls;return n;};
+let rows=[],busy=false,loaded=false,currentThreshold=null,queueComplete=false;
+const value=v=>v===null||v===undefined||v===''?'—':String(v);
+const ncoord=v=>typeof v==='number'&&Number.isFinite(v)?v.toFixed(6):'—';
+const distance=v=>Number.isFinite(v)?Math.round(v).toLocaleString()+' m apart':'Distance unavailable';
+const duplicate=r=>r.reportType==='duplicate'||r.status==='duplicate_review';
+const qualified=r=>r.duplicateExisting&&(r.source!=='multi'||r.duplicateExisting.status==='approved');
+function notice(message,tone=''){$('notice').textContent=message;$('notice').className='notice '+tone;}
+function details(r,title,incoming=false){
+ const panel=make('section',undefined,'deposit'+(incoming?' incoming':''));
+ const dl=make('dl');panel.append(make('h3',title),dl);
+ for(const [label,v] of [['Deposit / report ID',r.id],['Commodity',r.commodity],['Body',r.body],['Signal',r.signal],['Latitude',ncoord(r.latitude)],['Longitude',ncoord(r.longitude)],['Rigs',r.rigs],['Reporter',r.submittedBy],['Notes',r.notes]]){
+  dl.append(make('dt',label),make('dd',value(v)));
+ }
+ return panel;
+}
+function action(row,text,decision,css,notes){
+ const btn=make('button',text,css);btn.type='button';btn.disabled=busy;
+ btn.onclick=()=>resolve(row,decision,text,notes?.value||'');
+ return btn;
+}
+function render(){
+ const list=$('reports');list.replaceChildren();
+ if(!loaded)return;
+ const selected=$('system').value,filter=$('type').value;
+ const filtered=rows.filter(r=>(!selected||String(r.systemAddress)===selected)&&(!filter||((filter==='duplicate')===duplicate(r))));
+ if(!filtered.length){list.append(make('div','No loaded reports match these filters.','empty'));return;}
+ for(const row of filtered){
+  const card=make('article',undefined,'report');
+  const head=make('div',undefined,'report-head'),title=make('div',undefined,'report-title');
+  title.append(make('h2',value(row.commodity)+' · Signal #'+value(row.signal)),make('p',value(row.systemName)+' · '+value(row.body),'report-meta'));
+  head.append(title,make('span',duplicate(row)?'Possible duplicate':(row.reportType||'Pending report'),'badge'+(duplicate(row)?' duplicate':'')));
+  card.append(head,make('p','Report #'+row.id+' · '+value(row.submittedAt),'report-meta'));
+  if(duplicate(row)){
+    const d=Number.isFinite(row.duplicateDistanceMeters)?row.duplicateDistanceMeters:null;
+    card.append(make('p',distance(d)+(row.source==='legacy'&&d!==null?' · recorded at submission':'')+(d!==null&&currentThreshold!==null&&d>currentThreshold?' · flagged under a prior threshold or distance changed':''),'distance'));
+  }
+  const compare=make('div',undefined,'compare');
+  if(duplicate(row))compare.append(row.duplicateExisting?details(row.duplicateExisting,'Existing deposit'):make('div','Existing deposit unavailable — refresh before resolving.','deposit'));
+  compare.append(details(row,'Incoming report',true));card.append(compare);
+  let notes;
+  if(row.source==='legacy'){
+    const label=make('label','Review notes (optional)','review-note');notes=make('textarea');notes.maxLength=1000;label.append(notes);card.append(label);
+  }
+  const actions=make('div',undefined,'actions');
+  if(duplicate(row)){
+    const existing=action(row,'Keep existing','keep-existing','',notes),replace=action(row,'Replace existing','keep-new','danger',notes),both=action(row,'Keep both · distinct','keep-both','distinct',notes);
+    if(!qualified(row)){existing.disabled=true;replace.disabled=true;both.disabled=true;}
+    if(row.duplicateExisting&&row.latitude===row.duplicateExisting.latitude&&row.longitude===row.duplicateExisting.longitude)both.disabled=true;
+    actions.append(existing,replace,both);
+  }else actions.append(action(row,'Approve report','approve','priority',notes),action(row,'Reject report','reject','danger',notes));
+  card.append(actions);list.append(card);
+ }
+}
+async function load(){
+ if(busy)return;busy=true;loaded=false;rows=[];render();$('refresh').disabled=true;notice('Loading pending reviews…');
+ try{
+  const response=await fetch('/api/admin/mining-review',{cache:'no-store',credentials:'same-origin'});
+  const data=await response.json();if(!response.ok||data.ok!==true||!Array.isArray(data.reports))throw Error(data.error||'Review queues unavailable');
+  rows=data.reports.filter(row=>row&&Number.isSafeInteger(row.id)&&row.id>0&&['legacy','multi'].includes(row.source));
+  const complete=data.complete===true&&rows.length===data.reports.length;queueComplete=complete;
+  $('count').textContent=(complete?'':'≥ ')+rows.length;
+  $('duplicates').textContent=(complete?'':'≥ ')+rows.filter(duplicate).length;
+  currentThreshold=Number.isFinite(data.duplicateThresholdMeters)?data.duplicateThresholdMeters:null;
+  $('threshold').textContent=currentThreshold!==null?currentThreshold+' m':'—';
+  const prior=$('system').value,systems=new Map(rows.map(r=>[String(r.systemAddress),String(r.systemName)]));
+  $('system').replaceChildren(make('option','All systems'));$('system').firstChild.value='';
+  for(const [id,name] of [...systems].sort((a,b)=>a[1].localeCompare(b[1]))){const option=make('option',name);option.value=id;$('system').append(option);}
+  if(systems.has(prior))$('system').value=prior;
+  notice(complete?(rows.length?'Review each report on its own merits.':'No pending mining reports.'):'Partial queue — one source unavailable or limited. Refresh after resolving loaded reports.',''+(complete?'':'warning'));
+  loaded=true;
+ }catch(err){$('count').textContent='—';$('duplicates').textContent='—';$('threshold').textContent='—';notice('Review unavailable · '+err.message,'warning');}
+ finally{busy=false;$('refresh').disabled=false;render();}
+}
+async function resolve(row,decision,label,notes){
+ if(busy||!loaded)return;
+ const question=decision==='keep-both'?'Approve the incoming location as a distinct deposit and preserve the existing entry?':decision==='keep-new'?'Replace the existing shared deposit with the incoming report?':decision==='keep-existing'?'Keep the existing deposit and reject the incoming report?':label+'?';
+ if(!confirm(question+'\n'+value(row.systemName)+' · '+value(row.body)+' · '+value(row.commodity)+' · Report #'+row.id))return;
+ busy=true;$('refresh').disabled=true;document.querySelectorAll('.actions button').forEach(b=>b.disabled=true);
+ notice('Submitting review…');let accepted=false;
+ try{
+  let path,body;
+  if(row.source==='multi'){path='/api/admin/mining-multi-reports';body={reportId:row.id,action:decision};}
+  else if(duplicate(row)){path='/api/admin/mining-reports/'+row.id+'/duplicate';body={choice:({'keep-existing':'existing','keep-new':'new','keep-both':'distinct'})[decision],reviewNotes:notes};}
+  else{path='/api/admin/mining-reports/'+row.id+'/'+(decision==='approve'?'approve':'reject');body={reviewNotes:notes};}
+  const response=await fetch(path,{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
+  const result=await response.json();if(!response.ok||!result.ok)throw Error(result.message||result.error||'Review not accepted');
+  accepted=true;
+ }catch(err){notice('Outcome not confirmed · '+err.message+' · Refresh before retrying.','warning');}
+ finally{busy=false;$('refresh').disabled=false;}
+ if(accepted){await load();if(loaded)notice(queueComplete?'Review saved. Queue refreshed.':'Review saved. Queue refreshed, but coverage remains partial.',queueComplete?'success':'warning');}
+ else{loaded=false;render();$('reports').replaceChildren(make('p','Refresh to verify the current report status before any further decision.','empty'));}
+}
+$('refresh').onclick=load;$('system').onchange=render;$('type').onchange=render;
+(async()=>{
+ try{
+  const response=await fetch('/api/auth/session',{cache:'no-store',credentials:'same-origin'});
+  if(!response.ok)throw Error('Session unavailable');const session=await response.json();const access=$('access');access.replaceChildren();
+  if(session.authenticated!==true){access.append(make('p','Site Admin sign-in required.'),Object.assign(make('a','Sign in with Discord'),{href:'/api/auth/login?return=%2Fmining-review.html'}));return;}
+  if(session.canReviewMining!==true){access.append(make('p','Site Admin access required.'));return;}
+  access.append(make('p',value(session.displayName||session.username)+' · Site Admin'));
+  $('workspace').hidden=false;await load();
+ }catch(err){$('access').textContent='Review unavailable · '+err.message;}
+})();
+</script>
+</body></html>
