@@ -17,9 +17,9 @@
 </head>
 <body>
 <main>
-  <nav><a href="/mining-admin.html">← Existing 10-16 Mining Admin</a></nav>
+  <nav><a href="/mining-review.html">All-system Deposit Review</a> · <a href="/mining-admin.html">10-16 review history</a></nav>
   <h1>Multi-System Mining Reviews</h1>
-  <p>This queue contains submissions from systems <strong>other than 10-16</strong>. Only approved deposits are shown to other commanders. Duplicate reports require you to choose which site to keep.</p>
+  <p>This queue contains submissions from systems <strong>other than 10-16</strong>. Only approved deposits are shown to other commanders. Duplicate reports may be rejected, replaced, or accepted as distinct locations.</p>
   <p id="access">Checking Discord login…</p>
   <p id="message" aria-live="polite"></p>
   <button id="refresh" type="button" disabled>Refresh pending reports</button>
@@ -72,6 +72,7 @@
       if(row.status==='duplicate_review'){
         actions.appendChild(button('Keep existing deposit','keep-existing',row.id));
         actions.appendChild(button('Replace existing with this deposit','keep-new',row.id));
+        actions.appendChild(button('Keep both · distinct deposits','keep-both',row.id));
       }else{
         actions.appendChild(button('Approve new deposit','approve',row.id));
         actions.appendChild(button('Reject report','reject',row.id));

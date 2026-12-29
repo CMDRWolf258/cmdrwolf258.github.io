@@ -311,6 +311,7 @@
       <nav class="main-nav">
         <a href="index.html">Home</a>
         <a href="mining.html">Mining</a>
+        <a href="mining-review.html">All-system Deposit Review</a>
       </nav>
     </div>
   </header>
@@ -693,7 +694,7 @@
           const label = document.createElement("label");
           label.textContent = "Review Notes";
           const textarea = document.createElement("textarea");
-          textarea.placeholder = "Optional reason for choosing one entry...";
+          textarea.placeholder = "Optional reason for resolving the review...";
           field.append(label, textarea);
 
           const actions = document.createElement("div");
@@ -707,16 +708,24 @@
           const keepNew = document.createElement("button");
           keepNew.className = "admin-button";
           keepNew.type = "button";
-          keepNew.textContent = "Keep New Report";
+          keepNew.textContent = "Replace Existing with New";
+
+          const keepBoth = document.createElement("button");
+          keepBoth.className = "admin-button";
+          keepBoth.type = "button";
+          keepBoth.textContent = "Keep Both · Distinct";
 
           keepExisting.addEventListener("click", () => {
-            resolveDuplicate(report, "existing", textarea.value, keepExisting, keepNew);
+            resolveDuplicate(report, "existing", textarea.value, keepExisting, keepNew, keepBoth);
           });
           keepNew.addEventListener("click", () => {
-            resolveDuplicate(report, "new", textarea.value, keepExisting, keepNew);
+            resolveDuplicate(report, "new", textarea.value, keepExisting, keepNew, keepBoth);
           });
 
-          actions.append(keepExisting, keepNew);
+          keepBoth.addEventListener("click", () => {
+            resolveDuplicate(report, "distinct", textarea.value, keepExisting, keepNew, keepBoth);
+          });
+          actions.append(keepExisting, keepNew, keepBoth);
           review.append(field, actions);
           card.appendChild(review);
         }
@@ -724,12 +733,13 @@
         reportList.appendChild(card);
       }
 
-      async function resolveDuplicate(report, choice, reviewNotes, keepExisting, keepNew) {
-        const label = choice === "new" ? "new report" : "existing entry";
-        if (!window.confirm(`Keep the ${label} for duplicate report #${report.id}?`)) return;
+      async function resolveDuplicate(report, choice, reviewNotes, keepExisting, keepNew, keepBoth) {
+        const label = choice === "distinct" ? "both distinct deposits" : choice === "new" ? "new report (replace existing)" : "existing entry (reject report)";
+        if (!window.confirm(`Keep ${label} for duplicate report #${report.id}?`)) return;
 
         keepExisting.disabled = true;
         keepNew.disabled = true;
+        keepBoth.disabled = true;
         setReviewStatus(`Resolving duplicate report #${report.id}...`);
 
         try {
@@ -746,7 +756,7 @@
             throw new Error(result.message || "Unable to resolve duplicate.");
           }
           setReviewStatus(
-            `Duplicate #${report.id} resolved · kept ${choice === "new" ? "new report" : "existing entry"}.`,
+            `Duplicate #${report.id} resolved · kept ${label}.`,
             "success"
           );
           await loadReports();
@@ -755,6 +765,7 @@
           setReviewStatus(error.message || "Unable to resolve duplicate.", "error");
           keepExisting.disabled = false;
           keepNew.disabled = false;
+          keepBoth.disabled = false;
         }
       }
 

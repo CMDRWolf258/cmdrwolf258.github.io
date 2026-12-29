@@ -23,6 +23,10 @@ on:
       - 'scripts/test-mining-multi-health.mjs'
       - 'functions/api/hud/mining-center.js'
       - 'functions/api/admin/mining-multi-reports.js'
+      - 'functions/api/admin/mining-review.js'
+      - 'mining-review.html'
+      - 'mining-multi-admin.html'
+      - 'scripts/test-mining-review.mjs'
       - 'lib/curated-poi.js'
       - 'lib/mining-material.js'
       - 'curated-mining.js'
@@ -36,6 +40,10 @@ on:
       - 'functions/api/hud/mining-report.js'
       - 'functions/api/hud/mining-center.js'
       - 'functions/api/admin/mining-multi-reports.js'
+      - 'functions/api/admin/mining-review.js'
+      - 'mining-review.html'
+      - 'mining-multi-admin.html'
+      - 'scripts/test-mining-review.mjs'
       - 'functions/api/mining-centers.js'
       - 'functions/api/mining-systems.js'
       - 'functions/api/hud/mining-multi-health.js'
@@ -86,6 +94,8 @@ jobs:
         run: node --experimental-default-type=module --test scripts/test-mining-backend.mjs
       - name: Verify additive multi-system records and identity isolation
         run: node --experimental-default-type=module --test scripts/test-mining-multisystem.mjs
+      - name: Verify unified deposit review, distinct approval and 300 m threshold
+        run: node --experimental-default-type=module --test scripts/test-mining-review.mjs
       - name: Verify read-only production mining health checks
         run: node --experimental-default-type=module --test scripts/test-mining-multi-health.mjs
       - name: Verify mining output equivalence and query read cost
